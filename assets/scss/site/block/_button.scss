@@ -2,17 +2,21 @@
 ## Button
 --------------------------------------------------------------*/
 
-.wp-block-button {
-  .wp-block-button__link {
-    transition: opacity 0.2s ease-out;
-    &:hover {
-      opacity: 0.8;
-    }
-  }
+/**
+ * theme.json sets the colors; this adds a short transition between them.
+ */
+.wp-element-button,
+.wp-block-button__link {
+  transition: background-color 0.2s ease-out, border-color 0.2s ease-out, color 0.2s ease-out;
+}
 
-  &.is-style-outline {
-    .wp-block-button__link {
-      padding: calc(0.6em - 2px) calc(1em - 2px);
-    }
-  }
+/**
+ * Outline buttons fill with the text color on hover, like the default ones.
+ * The outline variation in theme.json cannot set a hover state.
+ */
+.wp-block-button.is-style-outline > .wp-block-button__link:not(.has-background):hover,
+.wp-block-button.is-style-outline > .wp-block-button__link:not(.has-background):focus {
+  background-color: var(--wp--preset--color--contrast);
+  border-color: var(--wp--preset--color--contrast);
+  color: var(--wp--preset--color--base);
 }

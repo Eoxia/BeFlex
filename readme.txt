@@ -3,7 +3,7 @@ Contributors: eoxia
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 4.2.0
+Stable tag: 5.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,13 +25,23 @@ It comes with several headers, ready-made block patterns and a dark style variat
 
 = Which fonts does the theme use? =
 
-The theme uses a system font stack by default. You can install any font from Appearance > Editor > Styles > Typography > Manage fonts: WordPress copies the files to your site, so visitors never connect to a third-party service.
+Beflex comes with Figtree, served from your own site. You can install other fonts from Appearance > Editor > Styles > Typography > Manage fonts: WordPress copies the files to your site, so visitors never connect to a third-party service.
 
 = Does the theme collect any data? =
 
 No. Beflex does not track users, does not store any data and does not load any remote resource.
 
 == Changelog ==
+
+= 5.0.0 =
+* Design: new base design, simple and modern: a neutral palette with one accent color, the Figtree font bundled with the theme, fluid font sizes and spacing, and a Dark style variation.
+* Templates: every template and template part is now built from a pattern of the patterns/ folder, so all their texts are translatable.
+* Templates: the blog and archives show posts in a grid of cards, single posts show their category, author, tags and links to the previous and next posts.
+* Removed: the front-page and author templates. The page and archive templates are used instead; templates customized in the Site Editor are kept.
+* Removed: the `beflex_block_patterns` filter. Patterns are now files in the patterns/ folder.
+* Compatibility: content made with Beflex 4.x keeps its colors, font sizes and fonts, and the sticky header still works.
+* Fixed: theme fonts hidden by the copy that the Font Library saves in Global Styles.
+* Documentation: DESIGN.md describes the presets, templates and how to write patterns.
 
 = 4.2.0 =
 * License: the theme is now distributed under the GNU GPL v2 or later (previously AGPLv3).
@@ -76,6 +86,7 @@ GNU General Public License for more details.
 
 == Resources ==
 
+* Figtree font, Copyright 2022 The Figtree Project Authors, SIL Open Font License 1.1, https://github.com/erikdkennedy/figtree
 * assets/images/banner.jpg, Natcha Boonroj, CC0, https://wordpress.org/photos/photo/512693d15a/
 * assets/images/thumbnail.jpg, gerschacon, CC0, https://wordpress.org/photos/photo/9506aed32b/
 * assets/images/paysage.jpg, Fabián González, CC0, https://wordpress.org/photos/photo/1816b10ed2/
