@@ -36,6 +36,14 @@ npm start         # Same, then rebuild on every SCSS change
 composer install  # Install PHP_CodeSniffer, WordPress Coding Standards and PHPCompatibility
 composer lint     # Check the PHP code
 composer lint:fix # Fix what can be fixed automatically
+
+npm run zip       # Build beflex.zip (WordPress.org package) from the last commit
 ```
 
+The zip leaves out the development files listed in `.gitattributes` (`export-ignore`).
+
 Translations live in `languages/` (`beflex.pot` template, `fr_FR` translation).
+
+## License
+
+Beflex is distributed under the GNU General Public License v2 or later. Bundled images are CC0 photos from the WordPress Photo Directory (see `readme.txt`).

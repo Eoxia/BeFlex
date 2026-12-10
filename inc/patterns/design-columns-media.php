@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 return array(
 	'title'      => __( 'Columns with rounded media and text', 'beflex' ),
-	'categories' => array( 'design' ),
+	'categories' => array( 'beflex-design' ),
 	'keywords'   => array( 'beflex', 'design' ),
 	'content'    => '<!-- wp:columns -->
 					<div class="wp-block-columns"><!-- wp:column -->

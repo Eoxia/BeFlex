@@ -1,5 +1,7 @@
 <!-- wp:template-part {"slug":"header","tagName":"header","className":"site-header","layout":{"inherit":false}} /-->
 
+<!-- wp:group {"tagName":"main","layout":{"type":"default"}} -->
+<main class="wp-block-group">
 <!-- wp:group {"layout":{"inherit":false,"contentSize":"1100px"}} -->
 <div class="wp-block-group"><!-- wp:query-title {"type":"archive"} /--></div>
 <!-- /wp:group -->
@@ -39,7 +41,7 @@
       <p style="font-size:20px"><strong>Search</strong></p>
       <!-- /wp:paragraph -->
 
-      <!-- wp:search {"label":"Recherche","showLabel":false,"buttonText":"Recherche","buttonPosition":"button-inside","buttonUseIcon":true} /-->
+      <!-- wp:search {"label":"Search","showLabel":false,"buttonText":"Search","buttonPosition":"button-inside","buttonUseIcon":true} /-->
 
       <!-- wp:spacer {"height":40} -->
       <div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
@@ -49,17 +51,11 @@
       <p style="font-size:20px"><strong>Categories</strong></p>
       <!-- /wp:paragraph -->
 
-      <!-- wp:categories {"showHierarchy":true,"showPostCounts":true} /-->
-
-      <!-- wp:spacer {"height":40} -->
-      <div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
-      <!-- /wp:spacer -->
-
-      <!-- wp:image {"id":221,"sizeSlug":"large","linkDestination":"none","style":{"color":[]}} -->
-      <figure class="wp-block-image size-large"><img src="http://127.0.0.1/themeblock/wp-content/uploads/2021/08/cat-323262_1280-1024x682.jpg" alt="" class="wp-image-221"/></figure>
-      <!-- /wp:image --></div>
+      <!-- wp:categories {"showHierarchy":true,"showPostCounts":true} /--></div>
     <!-- /wp:column --></div>
   <!-- /wp:columns --></div>
+<!-- /wp:group -->
+</main>
 <!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"footer","tagName":"footer","className":"site-footer","layout":{"inherit":false}} /-->

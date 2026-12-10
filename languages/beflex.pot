@@ -1,22 +1,23 @@
-# Copyright (C) 2026 the Eoxia team
-# This file is distributed under the AGPLv3.
+# Copyright (C) 2026 Eoxia
+# This file is distributed under the GNU GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Beflex 4.2.0\\n"
-"Report-Msgid-Bugs-To: https://github.com/Eoxia/BeFlex/issues\\n"
-"POT-Creation-Date: 2026-11-03 00:00+0000\\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\\n"
-"Language: \\n"
-"MIME-Version: 1.0\\n"
-"Content-Type: text/plain; charset=UTF-8\\n"
-"Content-Transfer-Encoding: 8bit\\n"
-"X-Domain: beflex\\n"
+"Project-Id-Version: Beflex 4.2.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Eoxia/BeFlex/issues\n"
+"POT-Creation-Date: 2026-12-10 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: beflex\n"
+
 #: style.css
-msgid "Beflex FSE"
+msgid "Beflex"
 msgstr ""
 
 #: style.css
-msgid "BeFlex is a free Theme Block. Imagination is the only limit."
+msgid "Beflex is a flexible block theme built for the Site Editor. Every template, header, footer, color and font can be changed from Appearance > Editor, with ready-made patterns and a dark style variation. Lightweight: no jQuery, no external requests."
 msgstr ""
 
 #: inc/block-patterns.php

@@ -1,14 +1,18 @@
 /*
-Theme Name: Beflex FSE
-Author: the Eoxia team
+Theme Name: Beflex
+Author: Eoxia
 Author URI: https://www.eoxia.com
-Description: BeFlex is a free Theme Block. Imagination is the only limit.
+Description: Beflex is a flexible block theme built for the Site Editor. Every template, header, footer, color and font can be changed from Appearance > Editor, with ready-made patterns and a dark style variation. Lightweight: no jQuery, no external requests.
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
 Version: 4.2.0
-License: AGPLv3
-License URI: https://spdx.org/licenses/AGPL-3.0-or-later.html
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: beflex
 Domain Path: /languages
+Tags: blog, one-column, right-sidebar, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-site-editing, block-patterns, block-styles, style-variations, threaded-comments, translation-ready, wide-blocks
+
+Beflex, Copyright 2026 Eoxia.
+Beflex is distributed under the terms of the GNU GPL v2 or later.
 */
