@@ -28,12 +28,6 @@
 <div class="wp-block-buttons"><!-- wp:button {"fontSize":"small"} -->
 <div class="wp-block-button"><a class="wp-block-button__link has-small-font-size has-custom-font-size wp-element-button"><?php esc_html_e( 'Contact us', 'beflex' ); ?></a></div>
 <!-- /wp:button --></div>
-<!-- /wp:buttons -->
-
-<!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button {"tagName":"button","className":"is-style-night-mode"} -->
-<div class="wp-block-button is-style-night-mode"><button type="button" class="wp-block-button__link wp-element-button"><?php echo esc_html__( 'Night mode', 'beflex' ); ?></button></div>
-<!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

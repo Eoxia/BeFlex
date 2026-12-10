@@ -98,7 +98,7 @@ The pattern is the source of truth. Each template and part file is a one-line de
 | `header-centered` | header | `beflex/header-centered`: logo, title and menu centered |
 | `header-photo` | header | `beflex/header-photo`: a cover photo with the menu and the page title |
 | `footer` | footer | `beflex/footer`: title, tagline, menu, contact details and credits on a Surface ground |
-| `navigation-overlay` | navigation-overlay | `beflex/navigation-overlay`: the full-screen mobile menu (WordPress 7.0+), with the site title, the close button, the menu in large type, the tagline and the night mode button |
+| `navigation-overlay` | navigation-overlay | `beflex/navigation-overlay`: the full-screen mobile menu (WordPress 7.0+), with the site title, the close button, the menu in large type and the tagline |
 | `single-header` | uncategorized | Kept as it is for Beflex 4.x sites that use it |
 
 -   The header part sticks to the top of the screen (`assets/scss/site/parts/_header.scss`), with a line and a shadow once the page is scrolled. The header with a photo keeps its place.
@@ -140,12 +140,6 @@ Contact patterns show contact details only: forms come from a plugin, which you 
 | `styles/typography/editorial.json` | Font set | Figtree for text, the system serif (Charter, Cambria, Georgia) for headings |
 
 Every palette keeps the six slugs and names. Primary on Base, Muted on Base and Muted on Surface stay above 4.5:1 in every palette.
-
-## Night mode
-
-The switch is a core Button with `"tagName":"button"` and the `night-mode` block style, inside a Buttons block, in every header and in the mobile menu (a theme cannot register its own blocks on WordPress.org). Its moon and sun icons are CSS masks, so the editor shows them too. When a page renders such a button, `beflex_render_night_mode_button()` adds `aria-pressed`, enqueues `assets/js/night-mode.js` and prints a small script in the head that sets `data-beflex-night` on `<html>` before the page shows: the visitor's saved choice, or else their device's color scheme. `night-mode.js` handles the button and keeps the choice in `localStorage`.
-
-Night colors are built in CSS from the day palette (`assets/scss/site/element/_night-mode.scss`): Base, Surface and Border are dark neutrals tinted by Primary, Contrast and Muted are fixed light greys, and Primary is mixed with 40% white. Contrasts stay above 4.5:1 with every palette. Cover blocks keep their day colors. Sites without the button never switch.
 
 ## Plugins
 

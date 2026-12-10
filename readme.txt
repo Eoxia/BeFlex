@@ -19,7 +19,6 @@ It stays simple and neutral, so it fits any project and works well with plugins 
 * more than 30 patterns built with core blocks: heroes, calls to action, services, pricing, testimonials, team, FAQ, contact, galleries and post lists,
 * several headers and footers, and a "Page without title" template for pages built from full-width sections,
 * a sticky header and a full-screen mobile menu,
-* a night mode that follows the visitor's device, with a button to switch it,
 * a dark style, nine color palettes (Forest, Ocean, Terracotta, Sand, and the colorful Lavender, Mint, Coral, Berry and Midnight) and two font sets.
 
 The theme is lightweight: no jQuery, no page builder and no request to external services.
@@ -40,13 +39,9 @@ Create a new page: WordPress offers the Beflex pages (home, about, services, con
 
 Beflex comes with Figtree, served from your own site. You can install other fonts from Appearance > Editor > Styles > Typography > Manage fonts: WordPress copies the files to your site, so visitors never connect to a third-party service.
 
-= How does night mode work? =
-
-The headers have a round button with the Night mode style (a Button block, style "Night mode"). Night mode follows the color scheme of the visitor's device until they press it; their choice is then kept in their browser. Night colors are built from the palette you chose. To turn night mode off, remove this button from your headers and from the Mobile menu part. You can also add it anywhere: insert a Button and pick the Night mode style.
-
 = Does the theme collect any data? =
 
-No. Beflex does not track users and does not load any remote resource. The only thing it keeps is the night mode choice of a visitor, in their own browser (localStorage); it is never sent anywhere.
+No. Beflex does not track users, does not store any data and does not load any remote resource.
 
 == Changelog ==
 
@@ -64,9 +59,8 @@ No. Beflex does not track users and does not load any remote resource. The only 
 * Pages: home, about, services and contact page patterns, offered when a page is created, and a "Page without title" template.
 * Templates: the blog page shows the title of the posts page.
 * Styles: nine color palettes (Forest, Ocean, Terracotta, Sand, Lavender, Mint, Coral, Berry, Midnight) and two font sets (System, Editorial).
-* Night mode: a Night mode button style for the Button block, used in the headers; night mode follows the visitor's device until they choose, and night colors are built from the chosen palette.
 * Header: the header stays at the top of the screen while the page scrolls.
-* Mobile menu: a full-screen menu built from the new Mobile menu template part (WordPress 7.0+), with large items, the site title and the night mode button.
+* Mobile menu: a full-screen menu built from the new Mobile menu template part (WordPress 7.0+), with large items and the site title.
 * Templates: a blog or archive page showing a single post centers it.
 * WPshop: the shop templates of WPshop get the same spacing as the theme templates.
 * Screenshot: new screenshot of the home page, compressed (JPEG).

@@ -57,17 +57,6 @@ function beflextheme_scripts() {
 			'strategy'  => 'defer',
 		)
 	);
-
-	wp_register_script(
-		'beflex-night-mode',
-		get_template_directory_uri() . '/assets/js/night-mode.js',
-		array(),
-		$version,
-		array(
-			'in_footer' => true,
-			'strategy'  => 'defer',
-		)
-	);
 }
 add_action( 'wp_enqueue_scripts', 'beflextheme_scripts' );
 
@@ -223,9 +212,6 @@ function beflex_register_block_styles() {
 		'core/group'      => array(
 			'card' => __( 'Card', 'beflex' ),
 		),
-		'core/button'     => array(
-			'night-mode' => __( 'Night mode', 'beflex' ),
-		),
 	);
 
 	foreach ( $styles as $block => $block_styles ) {
@@ -241,61 +227,3 @@ function beflex_register_block_styles() {
 	}
 }
 add_action( 'init', 'beflex_register_block_styles' );
-
-/**
- * Turn a button with the Night mode style into the night mode switch.
- *
- * The button gets aria-pressed, and the page gets the night mode script
- * (assets/js/night-mode.js) and the head script applying the visitor's
- * choice before the page shows.
- *
- * @since 5.0.0
- *
- * @param string $block_content The block content.
- * @return string The block content.
- */
-function beflex_render_night_mode_button( $block_content ) {
-	if ( false === strpos( $block_content, 'is-style-night-mode' ) ) {
-		return $block_content;
-	}
-
-	beflex_enable_night_mode();
-	wp_enqueue_script( 'beflex-night-mode' );
-
-	$tags = new WP_HTML_Tag_Processor( $block_content );
-	if ( $tags->next_tag( array( 'class_name' => 'wp-block-button__link' ) ) ) {
-		$tags->set_attribute( 'aria-pressed', 'false' );
-	}
-	return $tags->get_updated_html();
-}
-add_filter( 'render_block_core/button', 'beflex_render_night_mode_button' );
-
-/**
- * Turn night mode on for the page being displayed.
- *
- * Called when a Night mode button is rendered. Block templates are rendered before
- * the page head, so the head gets a small script that applies the visitor's
- * choice, or their device's color scheme, before the page shows.
- *
- * @since 5.0.0
- *
- * @return void
- */
-function beflex_enable_night_mode() {
-	if ( ! did_action( 'wp_head' ) && ! has_action( 'wp_head', 'beflex_print_night_mode_script' ) ) {
-		add_action( 'wp_head', 'beflex_print_night_mode_script', 1 );
-	}
-}
-
-/**
- * Print the script applying night mode before the page shows.
- *
- * @since 5.0.0
- *
- * @return void
- */
-function beflex_print_night_mode_script() {
-	wp_print_inline_script_tag(
-		"(function(){var c=null;try{c=localStorage.getItem('beflex-night-mode');}catch(e){}if(c?'on'===c:window.matchMedia('(prefers-color-scheme: dark)').matches){document.documentElement.setAttribute('data-beflex-night','');}})();"
-	);
-}

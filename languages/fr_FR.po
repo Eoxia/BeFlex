@@ -65,10 +65,6 @@ msgstr "Initiales"
 msgid "Card"
 msgstr "Carte"
 
-#: functions.php patterns/header-button.php patterns/header-centered.php patterns/header-photo.php patterns/header.php patterns/navigation-overlay.php
-msgid "Night mode"
-msgstr "Mode nuit"
-
 #: patterns/about-numbers.php
 msgid "In figures"
 msgstr "En chiffres"
@@ -1196,8 +1192,8 @@ msgstr "Menu mobile plein écran"
 
 #: patterns/navigation-overlay.php
 msgctxt "Pattern description"
-msgid "The menu shown full screen on small screens: the site logo and title with the close button, the menu in large type, then the site tagline and the night mode button."
-msgstr "Le menu affiché en plein écran sur les petits écrans : le logo et le titre du site avec le bouton de fermeture, le menu en grands caractères, puis le slogan du site et le bouton du mode nuit."
+msgid "The menu shown full screen on small screens: the site logo and title with the close button, the menu in large type, then the site tagline."
+msgstr "Le menu affiché en plein écran sur les petits écrans : le logo et le titre du site avec le bouton de fermeture, le menu en grands caractères, puis le slogan du site."
 
 #: patterns/navigation-overlay.php
 msgctxt "Pattern keyword"
