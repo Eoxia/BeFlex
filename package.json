@@ -10,14 +10,15 @@
       "email": "dev@eoxia.com"
     }
   ],
-  "license": "AGPL-3.0-or-later",
+  "license": "GPL-2.0-or-later",
   "engines": {
     "node": ">=22.13.0"
   },
   "scripts": {
     "build": "node bin/build-css.mjs",
     "start": "node bin/build-css.mjs --watch",
-    "lint:php": "composer run lint"
+    "lint:php": "composer run lint",
+    "zip": "git archive --format=zip --prefix=beflex/ -o beflex.zip HEAD"
   },
   "devDependencies": {
     "@wordpress/browserslist-config": "^7.0.0",

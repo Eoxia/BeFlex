@@ -1,24 +1,25 @@
-# Copyright (C) 2026 the Eoxia team
-# This file is distributed under the AGPLv3.
+# Copyright (C) 2026 Eoxia
+# This file is distributed under the GNU GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Beflex 4.2.0\\n"
-"Report-Msgid-Bugs-To: https://github.com/Eoxia/BeFlex/issues\\n"
-"POT-Creation-Date: 2026-11-03 00:00+0000\\n"
-"PO-Revision-Date: 2026-11-03 00:00+0000\\n"
-"Language: fr_FR\\n"
-"MIME-Version: 1.0\\n"
-"Content-Type: text/plain; charset=UTF-8\\n"
-"Content-Transfer-Encoding: 8bit\\n"
-"Plural-Forms: nplurals=2; plural=n > 1;\\n"
-"X-Domain: beflex\\n"
-#: style.css
-msgid "Beflex FSE"
-msgstr "Beflex FSE"
+"Project-Id-Version: Beflex 4.2.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Eoxia/BeFlex/issues\n"
+"POT-Creation-Date: 2026-12-10 00:00+0000\n"
+"PO-Revision-Date: 2026-12-10 00:00+0000\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Domain: beflex\n"
 
 #: style.css
-msgid "BeFlex is a free Theme Block. Imagination is the only limit."
-msgstr "BeFlex est un thème bloc gratuit. L’imagination est la seule limite."
+msgid "Beflex"
+msgstr "Beflex"
+
+#: style.css
+msgid "Beflex is a flexible block theme built for the Site Editor. Every template, header, footer, color and font can be changed from Appearance > Editor, with ready-made patterns and a dark style variation. Lightweight: no jQuery, no external requests."
+msgstr "Beflex est un thème bloc flexible conçu pour l’éditeur de site. Chaque modèle, en-tête, pied de page, couleur et police se modifie depuis Apparence > Éditeur, avec des compositions prêtes à l’emploi et une variation de style sombre. Léger : sans jQuery ni requête externe."
 
 #: inc/block-patterns.php
 msgid "Design"
