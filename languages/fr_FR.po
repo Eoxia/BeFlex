@@ -2,7 +2,7 @@
 # This file is distributed under the GNU GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Beflex 4.2.0\n"
+"Project-Id-Version: Beflex 5.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/Eoxia/BeFlex/issues\n"
 "POT-Creation-Date: 2026-12-10 00:00+0000\n"
 "PO-Revision-Date: 2026-12-10 00:00+0000\n"
@@ -13,126 +13,501 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Domain: beflex\n"
 
+#. Theme Name of the theme
 #: style.css
 msgid "Beflex"
 msgstr "Beflex"
 
+#. Description of the theme
 #: style.css
 msgid "Beflex is a flexible block theme built for the Site Editor. Every template, header, footer, color and font can be changed from Appearance > Editor, with ready-made patterns and a dark style variation. Lightweight: no jQuery, no external requests."
 msgstr "Beflex est un thème bloc flexible conçu pour l’éditeur de site. Chaque modèle, en-tête, pied de page, couleur et police se modifie depuis Apparence > Éditeur, avec des compositions prêtes à l’emploi et une variation de style sombre. Léger : sans jQuery ni requête externe."
 
-#: inc/block-patterns.php
+#. Author of the theme
+#: style.css
+msgid "Eoxia"
+msgstr "Eoxia"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.eoxia.com"
+msgstr "https://www.eoxia.com"
+
+#: functions.php
 msgid "Design"
 msgstr "Design"
 
-#: inc/block-patterns.php
-msgid "Headers"
-msgstr "En-têtes"
+#: functions.php
+msgid "Sections designed for the Beflex theme."
+msgstr "Sections conçues pour le thème Beflex."
 
-#: inc/block-patterns.php
-msgid "Footers"
-msgstr "Pieds de page"
+#: functions.php
+msgid "Pills"
+msgstr "Pastilles"
 
-#: inc/block-patterns.php
-msgid "Query"
-msgstr "Requête"
+#: patterns/design-columns-media.php
+msgid "Simple"
+msgstr "Simple"
 
-#: inc/patterns/design-columns-media.php
-msgid "Columns with rounded media and text"
-msgstr "Colonnes avec média arrondi et texte"
+#: patterns/design-columns-media.php
+msgid "Describe one of your services or one of your strengths in a few words."
+msgstr "Décrivez en quelques mots l’un de vos services ou l’un de vos points forts."
 
-#: inc/patterns/design-media-content-background.php
-msgid "Image and content with background"
-msgstr "Image et contenu avec arrière-plan"
+#: patterns/design-columns-media.php patterns/design-media-content-background.php
+msgid "Learn more"
+msgstr "En savoir plus"
 
-#: inc/patterns/header-photo.php
-msgid "Header with background banner"
-msgstr "En-tête avec bannière en arrière-plan"
+#: patterns/design-columns-media.php
+msgid "Flexible"
+msgstr "Flexible"
 
-#: inc/patterns/query-background.php
-msgid "Call To Action - Background"
-msgstr "Appel à l’action - Arrière-plan"
+#: patterns/design-columns-media.php
+msgid "Reliable"
+msgstr "Fiable"
 
-#: inc/patterns/query-standard.php
-msgid "Call To Action - Standard"
-msgstr "Appel à l’action - Standard"
+#: patterns/design-columns-media.php
+msgctxt "Name of the three columns group"
+msgid "Three columns"
+msgstr "Trois colonnes"
 
-#: inc/patterns/design-columns-media.php
-msgid "Title"
-msgstr "Titre"
+#: patterns/design-columns-media.php
+msgctxt "Alt text of the round image"
+msgid "Sunset over the sea"
+msgstr "Coucher de soleil sur la mer"
 
-#: inc/patterns/design-columns-media.php
-msgid "Button link"
-msgstr "Lien du bouton"
+#: patterns/design-columns-media.php
+msgctxt "Pattern title"
+msgid "Three columns with round images"
+msgstr "Trois colonnes avec images rondes"
 
-#: inc/patterns/query-standard.php
-msgid "Read more"
-msgstr "Lire la suite"
+#: patterns/design-columns-media.php
+msgctxt "Pattern description"
+msgid "Three columns side by side. Each one has a round image, a title, a short text and a link button."
+msgstr "Trois colonnes côte à côte. Chacune contient une image ronde, un titre, un court texte et un bouton."
 
-#: theme.json
+#: patterns/design-columns-media.php
+msgctxt "Pattern keyword"
+msgid "columns"
+msgstr "colonnes"
+
+#: patterns/design-columns-media.php
+msgctxt "Pattern keyword"
+msgid "features"
+msgstr "atouts"
+
+#: patterns/design-columns-media.php
+msgctxt "Pattern keyword"
+msgid "services"
+msgstr "services"
+
+#: patterns/design-columns-media.php
+msgctxt "Pattern keyword"
+msgid "images"
+msgstr "images"
+
+#: patterns/design-media-content-background.php
+msgid "A clear title for your section"
+msgstr "Un titre clair pour votre section"
+
+#: patterns/design-media-content-background.php
+msgid "Introduce your company, a product or a project. Keep it short: two or three sentences are enough to make people want to know more."
+msgstr "Présentez votre entreprise, un produit ou un projet. Restez bref : deux ou trois phrases suffisent pour donner envie d’en savoir plus."
+
+#: patterns/design-media-content-background.php
+msgctxt "Alt text of the landscape image"
+msgid "Hills at sunset"
+msgstr "Collines au coucher du soleil"
+
+#: patterns/design-media-content-background.php
+msgctxt "Pattern title"
+msgid "Image and text on a surface"
+msgstr "Image et texte sur un fond clair"
+
+#: patterns/design-media-content-background.php
+msgctxt "Pattern description"
+msgid "An image beside a title, a short text and a button, on a light surface with rounded corners."
+msgstr "Une image à côté d’un titre, d’un court texte et d’un bouton, sur un fond clair aux coins arrondis."
+
+#: patterns/design-media-content-background.php
+msgctxt "Pattern keyword"
+msgid "media"
+msgstr "média"
+
+#: patterns/design-media-content-background.php
+msgctxt "Pattern keyword"
+msgid "image"
+msgstr "image"
+
+#: patterns/design-media-content-background.php
+msgctxt "Pattern keyword"
+msgid "text"
+msgstr "texte"
+
+#: patterns/design-media-content-background.php
+msgctxt "Pattern keyword"
+msgid "about"
+msgstr "à propos"
+
+#: patterns/design-media-content-background.php
+msgctxt "Pattern keyword"
+msgid "presentation"
+msgstr "présentation"
+
+#: patterns/footer.php
+msgid "Links"
+msgstr "Liens"
+
+#: patterns/footer.php
+msgid "Contact"
+msgstr "Contact"
+
+#: patterns/footer.php
+msgid "12 Example Street<br>75000 Paris"
+msgstr "12 rue de l’Exemple<br>75000 Paris"
+
+#. translators: %s: WordPress link.
+#: patterns/footer.php
+msgid "Designed with %s"
+msgstr "Conçu avec %s"
+
+#. translators: %s: WordPress link.
+#: patterns/footer.php
+msgid "https://wordpress.org"
+msgstr "https://fr.wordpress.org"
+
+#: patterns/footer.php
+msgctxt "Name of the footer group"
+msgid "Footer"
+msgstr "Pied de page"
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr "Pied de page"
+
+#: patterns/footer.php
+msgctxt "Pattern description"
+msgid "The default site footer on a light surface. It has the site title and tagline, a menu, contact details and a credit line."
+msgstr "Le pied de page par défaut, sur un fond clair. Il contient le titre et le slogan du site, un menu, des coordonnées et une ligne de crédits."
+
+#: patterns/footer.php
+msgctxt "Pattern keyword"
+msgid "footer"
+msgstr "pied de page"
+
+#: patterns/footer.php patterns/header-centered.php patterns/header.php
+msgctxt "Pattern keyword"
+msgid "navigation"
+msgstr "navigation"
+
+#: patterns/footer.php
+msgctxt "Pattern keyword"
+msgid "contact"
+msgstr "contact"
+
+#: patterns/footer.php
+msgctxt "Pattern keyword"
+msgid "credits"
+msgstr "crédits"
+
+#: patterns/header-centered.php patterns/header.php
+msgctxt "Name of the header group"
+msgid "Header"
+msgstr "En-tête"
+
+#: patterns/header-centered.php
+msgctxt "Pattern title"
+msgid "Centered header"
+msgstr "En-tête centré"
+
+#: patterns/header-centered.php
+msgctxt "Pattern description"
+msgid "A centered site header. The site logo and title sit above the navigation menu."
+msgstr "Un en-tête centré. Le logo et le titre du site sont placés au-dessus du menu de navigation."
+
+#: patterns/header-centered.php patterns/header-photo.php patterns/header.php
+msgctxt "Pattern keyword"
+msgid "header"
+msgstr "en-tête"
+
+#: patterns/header-centered.php patterns/header.php
+msgctxt "Pattern keyword"
+msgid "menu"
+msgstr "menu"
+
+#: patterns/header-centered.php patterns/header.php
+msgctxt "Pattern keyword"
+msgid "logo"
+msgstr "logo"
+
+#: patterns/header-centered.php
+msgctxt "Pattern keyword"
+msgid "centered"
+msgstr "centré"
+
+#: patterns/header-photo.php
+msgctxt "Pattern title"
+msgid "Header with photo"
+msgstr "En-tête avec photo"
+
+#: patterns/header-photo.php
+msgctxt "Pattern description"
+msgid "A large header on a background photo. The site title and the navigation menu sit on top of the photo, above the title of the page."
+msgstr "Un grand en-tête sur une photo de fond. Le titre du site et le menu de navigation sont posés sur la photo, au-dessus du titre de la page."
+
+#: patterns/header-photo.php patterns/query-background.php
+msgctxt "Pattern keyword"
+msgid "cover"
+msgstr "bannière"
+
+#: patterns/header-photo.php
+msgctxt "Pattern keyword"
+msgid "banner"
+msgstr "bandeau"
+
+#: patterns/header-photo.php
+msgctxt "Pattern keyword"
+msgid "photo"
+msgstr "photo"
+
+#: patterns/header-photo.php
+msgctxt "Pattern keyword"
+msgid "hero"
+msgstr "accroche"
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header"
+msgstr "En-tête"
+
+#: patterns/header.php
+msgctxt "Pattern description"
+msgid "The default site header. It has the site logo and title on the left and the navigation menu on the right."
+msgstr "L’en-tête par défaut. Le logo et le titre du site sont à gauche, le menu de navigation à droite."
+
+#: patterns/hidden-404.php
+msgid "Error 404"
+msgstr "Erreur 404"
+
+#: patterns/hidden-404.php
+msgid "Page not found"
+msgstr "Page introuvable"
+
+#: patterns/hidden-404.php
+msgid "The page you are looking for does not exist or has moved. Try a search, or go back to the home page."
+msgstr "La page que vous cherchez n’existe pas ou a été déplacée. Faites une recherche, ou revenez à la page d’accueil."
+
+#: patterns/hidden-404.php
+msgid "Back to the home page"
+msgstr "Revenir à l’accueil"
+
+#: patterns/hidden-404.php patterns/hidden-search.php
+msgctxt "Search form label"
+msgid "Search"
+msgstr "Rechercher"
+
+#: patterns/hidden-404.php patterns/hidden-search.php
+msgctxt "Search field placeholder"
+msgid "Search…"
+msgstr "Rechercher…"
+
+#: patterns/hidden-404.php patterns/hidden-search.php
+msgctxt "Search button text"
+msgid "Search"
+msgstr "Rechercher"
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr "Page introuvable"
+
+#: patterns/hidden-404.php
+msgctxt "Pattern description"
+msgid "The content of the 404 template. It shows a large heading, a short message, a search field and a link back to the home page."
+msgstr "Le contenu du modèle 404. Il affiche un grand titre, un court message, un champ de recherche et un lien vers la page d’accueil."
+
+#: patterns/hidden-archive.php
+msgctxt "Pattern title"
+msgid "Archive"
+msgstr "Archive"
+
+#: patterns/hidden-archive.php
+msgctxt "Pattern description"
+msgid "The content of the archive template. It shows the archive title and description above a grid of posts."
+msgstr "Le contenu du modèle d’archive. Il affiche le titre et la description de l’archive au-dessus d’une grille d’articles."
+
+#: patterns/hidden-comments.php
+msgctxt "Name of the group holding a comment"
+msgid "Comment"
+msgstr "Commentaire"
+
+#: patterns/hidden-comments.php
+msgctxt "Pattern title"
+msgid "Comments"
+msgstr "Commentaires"
+
+#: patterns/hidden-comments.php
+msgctxt "Pattern description"
+msgid "The comments of a post, used by the single post template. Each comment shows the avatar, the author, the date, the text and the reply link, followed by the comment form."
+msgstr "Les commentaires d’un article, utilisés par le modèle d’article. Chaque commentaire affiche l’avatar, l’auteur, la date, le texte et le lien de réponse, suivis du formulaire de commentaire."
+
+#: patterns/hidden-index.php
+msgctxt "Pattern title"
+msgid "Blog"
+msgstr "Blog"
+
+#: patterns/hidden-index.php
+msgctxt "Pattern description"
+msgid "The content of the index template. It shows the latest posts in a grid of cards."
+msgstr "Le contenu du modèle index. Il affiche les derniers articles dans une grille de cartes."
+
+#: patterns/hidden-page.php
+msgctxt "Pattern title"
+msgid "Page"
+msgstr "Page"
+
+#: patterns/hidden-page.php
+msgctxt "Pattern description"
+msgid "The content of the page template. It shows the title, the featured image and the content of the page."
+msgstr "Le contenu du modèle de page. Il affiche le titre, l’image mise en avant et le contenu de la page."
+
+#: patterns/hidden-posts-grid.php
+msgid "There is nothing to show here yet."
+msgstr "Il n’y a encore rien à afficher ici."
+
+#: patterns/hidden-posts-grid.php patterns/query-standard.php
+msgctxt "Name of the group holding a post in a list"
+msgid "Post card"
+msgstr "Carte d’article"
+
+#: patterns/hidden-posts-grid.php
+msgctxt "Pattern title"
+msgid "Posts grid"
+msgstr "Grille d’articles"
+
+#: patterns/hidden-posts-grid.php
+msgctxt "Pattern description"
+msgid "The grid of posts used by the blog and archive templates. Each card has the featured image, the date, the title and the excerpt, followed by the pagination."
+msgstr "La grille d’articles utilisée par les modèles de blog et d’archive. Chaque carte contient l’image mise en avant, la date, le titre et l’extrait, suivis de la pagination."
+
+#: patterns/hidden-search.php
+msgid "Nothing matches your search. Try again with other words."
+msgstr "Aucun résultat ne correspond à votre recherche. Essayez avec d’autres mots."
+
+#: patterns/hidden-search.php
+msgctxt "Name of the group holding a search result"
+msgid "Search result"
+msgstr "Résultat de recherche"
+
+#: patterns/hidden-search.php
+msgctxt "Pattern title"
+msgid "Search results"
+msgstr "Résultats de recherche"
+
+#: patterns/hidden-search.php
+msgctxt "Pattern description"
+msgid "The content of the search template. It shows the search title and field, then the results as a list with their date and excerpt."
+msgstr "Le contenu du modèle de recherche. Il affiche le titre et le champ de recherche, puis la liste des résultats avec leur date et leur extrait."
+
+#: patterns/hidden-single.php
+msgctxt "Name of the group above the post content"
+msgid "Post header"
+msgstr "En-tête de l’article"
+
+#: patterns/hidden-single.php
+msgctxt "Name of the paragraph separating post meta items"
+msgid "Meta separator"
+msgstr "Séparateur de métadonnées"
+
+#: patterns/hidden-single.php
+msgctxt "Separator between post meta items"
+msgid "·"
+msgstr "·"
+
+#: patterns/hidden-single.php
+msgctxt "Name of the group holding the previous and next post links"
+msgid "Post navigation"
+msgstr "Navigation entre articles"
+
+#: patterns/hidden-single.php
+msgctxt "Pattern title"
+msgid "Single post"
+msgstr "Article"
+
+#: patterns/hidden-single.php
+msgctxt "Pattern description"
+msgid "The content of the single post template. It shows the category, title, date and author, the featured image, the content, the tags, links to the previous and next posts, and the comments."
+msgstr "Le contenu du modèle d’article. Il affiche la catégorie, le titre, la date et l’auteur, l’image mise en avant, le contenu, les étiquettes, les liens vers les articles précédent et suivant, et les commentaires."
+
+#: patterns/query-background.php
+msgctxt "Pattern title"
+msgid "Latest posts on their images"
+msgstr "Derniers articles sur leur image"
+
+#: patterns/query-background.php
+msgctxt "Pattern description"
+msgid "The two latest posts side by side, each one written on its featured image."
+msgstr "Les deux derniers articles côte à côte, chacun écrit sur son image mise en avant."
+
+#: patterns/query-background.php patterns/query-standard.php
+msgctxt "Pattern keyword"
+msgid "posts"
+msgstr "articles"
+
+#: patterns/query-background.php patterns/query-standard.php
+msgctxt "Pattern keyword"
+msgid "blog"
+msgstr "blog"
+
+#: patterns/query-background.php patterns/query-standard.php
+msgctxt "Pattern keyword"
+msgid "news"
+msgstr "actualités"
+
+#: patterns/query-background.php patterns/query-standard.php
+msgctxt "Pattern keyword"
+msgid "latest"
+msgstr "derniers"
+
+#: patterns/query-standard.php
+msgctxt "Pattern title"
+msgid "Latest posts"
+msgstr "Derniers articles"
+
+#: patterns/query-standard.php
+msgctxt "Pattern description"
+msgid "The three latest posts in a row of cards. Each card has the featured image, the date, the title and the excerpt."
+msgstr "Les trois derniers articles sur une ligne de cartes. Chaque carte contient l’image mise en avant, la date, le titre et l’extrait."
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Base"
+msgstr "Fond"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr "Contraste"
+
+#: theme.json styles/dark.json
 msgctxt "Color name"
 msgid "Primary"
 msgstr "Principale"
 
-#: theme.json
+#: theme.json styles/dark.json
 msgctxt "Color name"
-msgid "Secondary"
-msgstr "Secondaire"
+msgid "Muted"
+msgstr "Atténué"
 
-#: theme.json
+#: theme.json styles/dark.json
 msgctxt "Color name"
-msgid "Tertiary"
-msgstr "Tertiaire"
+msgid "Surface"
+msgstr "Surface"
 
-#: theme.json
+#: theme.json styles/dark.json
 msgctxt "Color name"
-msgid "Caribbean"
-msgstr "Caraïbes"
-
-#: theme.json
-msgctxt "Color name"
-msgid "White"
-msgstr "Blanc"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Light Grey"
-msgstr "Gris clair"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Grey"
-msgstr "Gris"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Anthracite"
-msgstr "Anthracite"
-
-#: theme.json
-msgctxt "Color name"
-msgid "Black"
-msgstr "Noir"
-
-#: theme.json
-msgctxt "Font family name"
-msgid "Heading (Lato)"
-msgstr "Police de titre (Lato)"
-
-#: theme.json
-msgctxt "Font family name"
-msgid "Body (Open Sans)"
-msgstr "Police de contenu (Open Sans)"
-
-#: theme.json
-msgctxt "Font family name"
-msgid "Monospace"
-msgstr "Monospace"
-
-#: theme.json
-msgctxt "Font family name"
-msgid "Serif"
-msgstr "Serif"
+msgid "Border"
+msgstr "Bordure"
 
 #: theme.json
 msgctxt "Font size name"
@@ -141,8 +516,8 @@ msgstr "Petite"
 
 #: theme.json
 msgctxt "Font size name"
-msgid "Normal"
-msgstr "Normale"
+msgid "Medium"
+msgstr "Moyenne"
 
 #: theme.json
 msgctxt "Font size name"
@@ -151,13 +526,73 @@ msgstr "Grande"
 
 #: theme.json
 msgctxt "Font size name"
-msgid "Extra large"
+msgid "X-Large"
 msgstr "Très grande"
 
 #: theme.json
+msgctxt "Font size name"
+msgid "2X-Large"
+msgstr "Énorme"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "3X-Large"
+msgstr "Gigantesque"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Figtree"
+msgstr "Figtree"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Monospace"
+msgstr "Monospace"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2X-Small"
+msgstr "Minuscule"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Small"
+msgstr "Très petit"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr "Petit"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Regular"
+msgstr "Normal"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr "Grand"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Large"
+msgstr "Très grand"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2X-Large"
+msgstr "Énorme"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Soft"
+msgstr "Douce"
+
+#: theme.json
 msgctxt "Template part name"
-msgid "Header (default)"
-msgstr "Entête (défaut)"
+msgid "Header"
+msgstr "En-tête"
 
 #: theme.json
 msgctxt "Template part name"
@@ -166,13 +601,18 @@ msgstr "Entête centré"
 
 #: theme.json
 msgctxt "Template part name"
-msgid "Large header with photo"
-msgstr "Entête large avec photo"
+msgid "Header with photo"
+msgstr "En-tête avec photo"
 
 #: theme.json
 msgctxt "Template part name"
-msgid "Footer (default)"
-msgstr "Pied de page (défaut)"
+msgid "Footer"
+msgstr "Pied de page"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Post header with background (legacy)"
+msgstr "En-tête d’article avec fond (ancien)"
 
 #: styles/dark.json
 msgctxt "Style variation name"

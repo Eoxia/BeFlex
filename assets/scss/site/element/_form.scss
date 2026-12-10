@@ -1,0 +1,90 @@
+/*--------------------------------------------------------------
+# Forms
+Form fields of core blocks (search, comments) and of plugins.
+--------------------------------------------------------------*/
+
+/**
+ * Text fields. :where() keeps the specificity at zero, so plugins and
+ * blocks can still style their own fields.
+ * The border is the Muted color mixed with the background: light, but
+ * still above the 3:1 contrast that WCAG asks for field boundaries.
+ */
+:where(
+  input:not([type="checkbox"], [type="radio"], [type="submit"], [type="button"], [type="reset"], [type="range"], [type="color"], [type="file"], [type="image"], [type="hidden"]),
+  select,
+  textarea
+) {
+  background-color: var(--wp--preset--color--base);
+  border: 1px solid color-mix(in srgb, var(--wp--preset--color--accent-4) 80%, var(--wp--preset--color--base));
+  border-radius: var(--wp--custom--radius--medium);
+  color: var(--wp--preset--color--contrast);
+  font: inherit;
+  line-height: 1.4;
+  padding: 0.75rem 1rem;
+  transition: border-color 0.2s ease-out;
+
+  &:hover {
+    border-color: var(--wp--preset--color--contrast);
+  }
+
+  &:focus {
+    border-color: var(--wp--preset--color--primary);
+  }
+
+  &::placeholder {
+    color: var(--wp--preset--color--accent-4);
+    opacity: 1;
+  }
+}
+
+:where(input[type="checkbox"], input[type="radio"]) {
+  accent-color: var(--wp--preset--color--primary);
+}
+
+/**
+ * Inside forms, fields take the full width, as they did in Beflex 4.x.
+ */
+form :where(
+  input:not([type="checkbox"], [type="radio"], [type="submit"], [type="button"], [type="reset"], [type="range"], [type="color"], [type="file"], [type="image"], [type="hidden"]),
+  select,
+  textarea
+) {
+  width: 100%;
+}
+
+form label {
+  font-weight: 600;
+}
+
+/**
+ * Submit buttons of plugin forms look like the theme buttons.
+ * Core buttons already carry the .wp-element-button class.
+ */
+form :where(input[type="submit"], button[type="submit"]):not(.wp-element-button) {
+  background-color: var(--wp--preset--color--primary);
+  border: 0;
+  border-radius: var(--wp--custom--radius--medium);
+  color: var(--wp--preset--color--base);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 0.75rem 1.375rem;
+  transition: background-color 0.2s ease-out;
+
+  &:hover,
+  &:focus {
+    background-color: var(--wp--preset--color--contrast);
+  }
+}
+
+/**
+ * Search block: some room between the field and the button.
+ */
+.wp-block-search__inside-wrapper {
+  gap: var(--wp--preset--spacing--20);
+}
+
+.wp-block-search__button {
+  margin-left: 0;
+}

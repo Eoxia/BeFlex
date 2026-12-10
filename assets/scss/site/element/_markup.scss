@@ -1,26 +1,30 @@
-@use "bf-button";
-
 /*--------------------------------------------------------------
 # Markup
+What theme.json cannot express yet.
 --------------------------------------------------------------*/
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
 
 body {
   margin: 0;
+}
 
-  * {
-    box-sizing: border-box;
-  }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 img {
   height: auto;
 }
 
-a {
-  text-decoration: none;
-}
-
-ul, ol {
+ul,
+ol {
   padding-left: 1.2em;
 }
 
@@ -28,37 +32,57 @@ figure {
   margin: 0;
 }
 
-form {
-  input[type="text"],
-  input[type="email"],
-  input[type="url"],
-  input[type="password"],
-  input[type="search"],
-  input[type="number"],
-  input[type="tel"],
-  input[type="range"],
-  input[type="date"],
-  input[type="month"],
-  input[type="week"],
-  input[type="time"],
-  input[type="datetime"],
-  input[type="datetime-local"],
-  input[type="color"],
-  select,
-  textarea {
-    width: 100%;
-    color: #666;
-    border: 1px solid rgba(0,0,0,0.3);
-    border-radius: 3px;
-    padding: 1em;
+/**
+ * theme.json can underline links but not set the line thickness or offset.
+ * A thin line set slightly below the text reads better.
+ */
+a:where(:not(.wp-element-button)) {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+/**
+ * A visible focus ring on every interactive element, for keyboard users.
+ * theme.json only covers links and buttons.
+ */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--wp--preset--color--primary);
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--wp--preset--color--primary) 22%, transparent);
+}
+
+/**
+ * Tables: light lines from the palette instead of core's black borders.
+ */
+.wp-block-table {
+  th,
+  td {
+    border-color: var(--wp--preset--color--accent-6);
+    padding: 0.625em 0.75em;
   }
-  input[type="submit"] {
-    @extend .bf-button;
+
+  thead {
+    border-bottom: 2px solid var(--wp--preset--color--contrast);
   }
-  label {
+
+  th {
     font-weight: 600;
+    text-align: left;
   }
-  req {
-    color: red;
+}
+
+/**
+ * Details: a bold summary and a separator line, like an FAQ item.
+ */
+.wp-block-details {
+  border-bottom: 1px solid var(--wp--preset--color--accent-6);
+  padding-bottom: var(--wp--preset--spacing--30);
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
   }
 }

@@ -2,10 +2,40 @@
 	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
 	"version": 3,
 	"title": "Dark",
-	"styles": {
+	"settings": {
 		"color": {
-			"background": "var(--wp--preset--color--anthracite)",
-			"text": "var(--wp--preset--color--light-grey)"
+			"palette": [
+				{
+					"slug": "base",
+					"color": "#121318",
+					"name": "Base"
+				},
+				{
+					"slug": "contrast",
+					"color": "#ECECF1",
+					"name": "Contrast"
+				},
+				{
+					"slug": "primary",
+					"color": "#A5A8FF",
+					"name": "Primary"
+				},
+				{
+					"slug": "accent-4",
+					"color": "#9EA0AE",
+					"name": "Muted"
+				},
+				{
+					"slug": "accent-5",
+					"color": "#1C1D24",
+					"name": "Surface"
+				},
+				{
+					"slug": "accent-6",
+					"color": "#2E3039",
+					"name": "Border"
+				}
+			]
 		}
 	}
 }

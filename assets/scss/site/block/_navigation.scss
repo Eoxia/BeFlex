@@ -1,0 +1,39 @@
+/*--------------------------------------------------------------
+## Navigation
+--------------------------------------------------------------*/
+
+/**
+ * Submenus: a card from the palette instead of core's black border.
+ */
+.wp-block-navigation:not(.has-background) .wp-block-navigation__submenu-container {
+  background-color: var(--wp--preset--color--base);
+  border: 1px solid var(--wp--preset--color--accent-6);
+  border-radius: var(--wp--custom--radius--medium);
+  box-shadow: var(--wp--preset--shadow--soft);
+  padding: var(--wp--preset--spacing--20);
+}
+
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
+  border-radius: var(--wp--custom--radius--small);
+  padding: 0.5em 0.75em;
+}
+
+/**
+ * The page of the current menu item is marked by a line under it.
+ */
+.wp-block-navigation .current-menu-item > .wp-block-navigation-item__content {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4em;
+}
+
+/**
+ * Mobile menu: more room around the items.
+ */
+.wp-block-navigation__responsive-container.is-menu-open {
+  padding: var(--wp--preset--spacing--40);
+
+  .wp-block-navigation__responsive-container-content {
+    gap: var(--wp--preset--spacing--30);
+  }
+}

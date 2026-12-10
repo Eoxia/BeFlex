@@ -1,0 +1,132 @@
+# DESIGN.md
+
+How Beflex is designed and how to extend it: what each preset is for, how templates and parts are built, and what a new pattern needs.
+
+## Principles
+
+-   **Discreet.** Beflex is a base for building sites: a neutral palette, one accent color, one font, generous spacing. It should never fight the content or the brand of the site built on it.
+-   **Native first.** Everything that `theme.json` or core blocks can do is done there. `assets/scss` only holds what they cannot express yet, each rule with a comment saying why.
+-   **Presets, never literal values.** Patterns use the color, font size and spacing presets, so a style variation or Global Styles changes the whole site in one place.
+
+## Color
+
+Six palette colors. The slugs follow Twenty Twenty-Five (`base`, `contrast`, `accent-*`) so patterns written for default themes find matching colors, plus `primary`, which plugins such as WPshop read.
+
+| Slug | Name | Light | Dark | Role |
+| --- | --- | --- | --- | --- |
+| `base` | Base | `#FFFFFF` | `#121318` | Page background, text on Primary and Contrast grounds |
+| `contrast` | Contrast | `#16171D` | `#ECECF1` | Body text, headings, hover state of buttons |
+| `primary` | Primary | `#5558D9` | `#A5A8FF` | The accent: links, buttons, focus rings, the category above post titles |
+| `accent-4` | Muted | `#62646F` | `#9EA0AE` | Secondary text: dates, excerpts, captions, tagline |
+| `accent-5` | Surface | `#F5F5F8` | `#1C1D24` | Light grounds: footer, cards, code, tag pills |
+| `accent-6` | Border | `#E4E4EA` | `#2E3039` | Lines: separators, table borders, card borders |
+
+-   Primary on Base and Base on Primary are both above 5:1 (WCAG AA). Muted on Base is above 6:1.
+-   `accent-1`, `accent-2` and `accent-3` are not defined.
+-   Core's default palette, gradients and duotones are off.
+-   The Dark style variation (`styles/dark.json`) redefines the six colors; it changes nothing else.
+
+## Typography
+
+One variable font, **Figtree** (weights 300 to 900, normal and italic), bundled in `assets/fonts/figtree/` and served from the site. A system monospace stack is used for code.
+
+| Slug | Name | Size | Used for |
+| --- | --- | --- | --- |
+| `small` | Small | 0.875rem | Meta (dates, terms, author), captions, h6 |
+| `medium` | Medium | 1.0625rem | Body text, h4, h5, navigation, buttons |
+| `large` | Large | 1.125 → 1.25rem | h3, post titles in lists, intro paragraphs |
+| `x-large` | X-Large | 1.5 → 2rem | h2, pullquotes |
+| `xx-large` | 2X-Large | 2 → 3rem | h1, archive titles |
+| `xxx-large` | 3X-Large | 2.5 → 4.5rem | Hero headings, the 404 heading |
+
+Sizes with an arrow are fluid: smaller on narrow screens.
+
+-   **Weights:** text 400, headings 650, buttons and meta labels 600, navigation 500, site title 700.
+-   **Line height:** body 1.6, headings 1.2 (h1 1.1, h2 1.15).
+-   **Letter spacing:** h1 -0.025em, h2 -0.02em, h3 -0.01em; h6 is uppercase with 0.06em.
+
+## Spacing and layout
+
+| Slug | Name | Size | Typical use |
+| --- | --- | --- | --- |
+| `20` | 2X-Small | 0.5rem | Gaps inside a card or a meta row |
+| `30` | X-Small | 1rem | Gaps between small items, header padding |
+| `40` | Small | 1.25 → 2rem | Side padding of the site (root padding), card padding |
+| `50` | Regular | 2 → 3rem | Gaps between cards, between the title and the content |
+| `60` | Large | 2.5 → 4.5rem | Top padding of templates, section padding |
+| `70` | X-Large | 3.5 → 7rem | Bottom padding of templates, large sections |
+| `80` | 2X-Large | 5 → 10rem | Hero sections |
+
+-   **Widths:** content 720px, wide 1200px.
+-   **Root padding:** spacing `40` on each side, with root-padding-aware alignments, so full-width blocks reach the edges of the screen.
+-   **Corners:** `--wp--custom--radius--small` (4px), `--medium` (8px: buttons, fields, featured images, cards), `--large` (16px: large surfaces).
+-   **Shadow:** one preset, `soft`, used by navigation submenus.
+
+## Elements and blocks
+
+-   **Links** are Primary, underlined with a thin line set below the text; on hover they turn Contrast. Navigation, site title, post titles and pagination links have no underline.
+-   **Buttons** fill with Primary and Base text, and turn Contrast on hover. The Outline style has a 1px border in the text color and fills with Contrast on hover.
+-   **Focus** is a 2px Primary ring with a 2px offset on every interactive element.
+-   **Form fields** have a Muted border (above 3:1 against Base), 8px corners and turn Primary on focus.
+-   **Pills** (`is-style-pills`) is a block style for Post Terms, registered in `functions.php`: each term in a rounded Surface pill. The single post template uses it for tags.
+
+## Templates and parts
+
+The pattern is the source of truth. Each template and part file is a one-line delegate to a pattern in `patterns/`; edit the pattern, not the delegate. This keeps every text of the templates translatable.
+
+| Template | Pattern | Shows |
+| --- | --- | --- |
+| `index` | `beflex/hidden-index` | The latest posts in a grid of cards |
+| `archive` | `beflex/hidden-archive` | The archive title and description above the grid |
+| `search` | `beflex/hidden-search` | The search title and field, then a list of results |
+| `single` | `beflex/hidden-single` | Category, title, meta, featured image, content, tags, post navigation, comments |
+| `page` | `beflex/hidden-page` | Title, featured image, content |
+| `404` | `beflex/hidden-404` | A large heading, a message, search and a link home |
+
+-   Every template pattern starts with the Header part and ends with the Footer part, and wraps its content in a `main` group with a constrained layout, so WordPress adds the skip link.
+-   `beflex/hidden-posts-grid` is the shared post grid of `index` and `archive`; `beflex/hidden-comments` is inserted by `single`.
+
+| Part | Area | Pattern |
+| --- | --- | --- |
+| `header` | header | `beflex/header`: logo and title on the left, menu on the right |
+| `header-centered` | header | `beflex/header-centered`: logo, title and menu centered |
+| `header-photo` | header | `beflex/header-photo`: a cover photo with the menu and the page title |
+| `footer` | footer | `beflex/footer`: title, tagline, menu, contact details and credits on a Surface ground |
+| `single-header` | uncategorized | Kept as it is for Beflex 4.x sites that use it |
+
+## Writing patterns
+
+### Files and headers
+
+-   One pattern per file in `patterns/`. WordPress registers them on its own.
+-   Patterns that only fill a template take the `hidden-` prefix and ` * Inserter: no`; template patterns also carry ` * Template Types:`.
+-   Header and footer patterns carry ` * Block Types: core/template-part/header` (or `footer`), so the Site Editor offers them as replacements.
+-   Every pattern has a **Title** and a **Description** written as full sentences: what it is, then what is in it.
+-   Categories: the core ones (`header`, `footer`, `query`, `posts`, `columns`, `media`…) plus `beflex-design`, registered in `functions.php`.
+-   Keep the slugs of existing patterns: sites may reference them.
+
+### Strings
+
+Every visible string goes through an i18n function with the `beflex` text domain: `esc_html_e()` / `esc_html__()` for text, `esc_attr__()` / `esc_attr_x()` for attributes such as alt text, labels or block names in `metadata`. Simple HTML inside a string goes through `wp_kses_post( __( … ) )`.
+
+### Images
+
+-   Build URLs with `get_parent_theme_file_uri( 'assets/images/…' )`, so they work from a child theme too.
+-   Give every image a translated alt text, and no attachment ID (`id` attribute or `wp-image-*` class).
+-   Only images with a GPL-compatible license (CC0 from the WordPress Photo Directory, for example), credited under `== Resources ==` in `readme.txt`.
+
+### Markup
+
+-   Write the markup as the editor saves it: one delimiter per line, a blank line between sibling blocks, the wrapper element on the same line as the opening delimiter of its first child. Do not reindent it.
+-   Remove `queryId`, attachment IDs, and `theme` / `area` on template part blocks.
+-   Check that the editor accepts the markup (no "unexpected content" warning) before committing: build it in the editor, or parse it with `@wordpress/blocks`.
+
+## Beflex 4.x compatibility
+
+Beflex 5 changes the palette, the font size scale and the font. Sites built with Beflex 4.x keep working:
+
+-   `assets/scss/site/legacy/_legacy.scss` keeps the old color presets (`secondary`, `tertiary`, `caribbean`, `white`, `light-grey`, `grey`, `anthracite`, `black`), font sizes (`normal`, `extra-large`) and font families (`lato`, `open-sans` now point to Figtree) for the content that uses them. `primary` keeps its slug with the new color.
+-   The part slugs (`header`, `header-centered`, `header-photo`, `footer`, `single-header`) and the pattern slugs (`beflex/header-photo`, `beflex/design-*`, `beflex/query-*`) are unchanged.
+-   Headers with the `header-sticky` class still stick to the top: `assets/js/theme.js` is loaded only on pages that display one.
+-   When fonts were installed with the Font Library, WordPress saved a copy of the Beflex 4.x theme fonts in Global Styles, which would hide Figtree. `beflex_restore_theme_font_families()` adds the missing theme fonts back.
+-   Templates and parts customized in the Site Editor stay as they were saved.

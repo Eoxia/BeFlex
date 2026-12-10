@@ -36,7 +36,7 @@ endif;
 add_action( 'after_setup_theme', 'beflextheme_support' );
 
 /**
- * Enqueue scripts and styles.
+ * Enqueue the theme stylesheet and register the front-end script.
  *
  * @since 4.0.0
  *
@@ -47,7 +47,7 @@ function beflextheme_scripts() {
 
 	wp_enqueue_style( 'beflex-style', get_template_directory_uri() . '/assets/css/style.min.css', array(), $version );
 
-	wp_enqueue_script(
+	wp_register_script(
 		'beflex-script',
 		get_template_directory_uri() . '/assets/js/theme.js',
 		array(),
@@ -59,6 +59,74 @@ function beflextheme_scripts() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'beflextheme_scripts' );
+
+/**
+ * Load the front-end script only where a legacy sticky header is displayed.
+ *
+ * Beflex 4.x headers carry the `header-sticky` class, fixed to the top of the
+ * screen by assets/js/theme.js. Headers from Beflex 5 do not need any script.
+ *
+ * @since 5.0.0
+ *
+ * @param string $block_content The block content.
+ * @return string The block content, unchanged.
+ */
+function beflex_enqueue_legacy_header_script( $block_content ) {
+	if ( false !== strpos( $block_content, 'header-sticky' ) ) {
+		wp_enqueue_script( 'beflex-script' );
+	}
+	return $block_content;
+}
+add_filter( 'render_block_core/group', 'beflex_enqueue_legacy_header_script' );
+add_filter( 'render_block_core/columns', 'beflex_enqueue_legacy_header_script' );
+
+/**
+ * Bring back the theme fonts hidden by an old copy saved in Global Styles.
+ *
+ * When fonts are installed with the Font Library, WordPress saves a copy of
+ * the theme fonts of that time in the site's Global Styles. That copy then
+ * hides the fonts of later theme versions: sites that installed Lato and Open
+ * Sans with Beflex 4.2 would lose Figtree. The fonts of the site are kept;
+ * the theme fonts missing from them are added back.
+ *
+ * @since 5.0.0
+ *
+ * @param WP_Theme_JSON_Data $theme_json The site's Global Styles data.
+ * @return WP_Theme_JSON_Data The data, with the missing theme fonts.
+ */
+function beflex_restore_theme_font_families( $theme_json ) {
+	$data       = $theme_json->get_data();
+	$site_fonts = $data['settings']['typography']['fontFamilies'] ?? array();
+
+	if ( empty( $site_fonts ) ) {
+		return $theme_json;
+	}
+
+	// The fonts may be grouped by origin (theme, custom): flatten them.
+	if ( ! wp_is_numeric_array( $site_fonts ) ) {
+		$site_fonts = array_merge( ...array_values( array_filter( $site_fonts, 'is_array' ) ) );
+	}
+
+	$theme_settings = WP_Theme_JSON_Resolver::get_theme_data()->get_settings();
+	$theme_fonts    = $theme_settings['typography']['fontFamilies']['theme'] ?? array();
+	$site_slugs     = wp_list_pluck( $site_fonts, 'slug' );
+	$missing_fonts  = array();
+
+	foreach ( $theme_fonts as $font ) {
+		if ( ! in_array( $font['slug'], $site_slugs, true ) ) {
+			$missing_fonts[] = $font;
+		}
+	}
+
+	if ( empty( $missing_fonts ) ) {
+		return $theme_json;
+	}
+
+	$data['settings']['typography']['fontFamilies'] = array_merge( $missing_fonts, $site_fonts );
+
+	return new WP_Theme_JSON_Data( $data, 'custom' );
+}
+add_filter( 'wp_theme_json_data_user', 'beflex_restore_theme_font_families' );
 
 /**
  * Add class to body.
@@ -76,5 +144,65 @@ function beflex_add_custom_classes_to_body( $classes ) {
 }
 add_filter( 'body_class', 'beflex_add_custom_classes_to_body' );
 
-// Block patterns.
-require_once get_template_directory() . '/inc/block-patterns.php';
+/**
+ * Register the theme block pattern categories.
+ *
+ * The patterns themselves live in the patterns/ folder, which WordPress
+ * registers on its own.
+ *
+ * @since 4.0.0
+ *
+ * @return void
+ */
+function beflex_register_block_pattern_categories() {
+	$block_pattern_categories = array(
+		'beflex-design' => array(
+			'label'       => __( 'Design', 'beflex' ),
+			'description' => __( 'Sections designed for the Beflex theme.', 'beflex' ),
+		),
+	);
+
+	/**
+	 * Filters the theme block pattern categories.
+	 *
+	 * @since 4.0.0
+	 *
+	 * @param array[] $block_pattern_categories {
+	 *     An associative array of block pattern categories, keyed by category name.
+	 *
+	 *     @type array[] $properties {
+	 *         An array of block category properties.
+	 *
+	 *         @type string $label A human-readable label for the pattern category.
+	 *     }
+	 * }
+	 */
+	$block_pattern_categories = apply_filters( 'beflex_block_pattern_categories', $block_pattern_categories );
+
+	foreach ( $block_pattern_categories as $name => $properties ) {
+		if ( ! WP_Block_Pattern_Categories_Registry::get_instance()->is_registered( $name ) ) {
+			register_block_pattern_category( $name, $properties );
+		}
+	}
+}
+add_action( 'init', 'beflex_register_block_pattern_categories', 9 );
+
+/**
+ * Register the theme block styles.
+ *
+ * Their CSS is in assets/scss/site/block/.
+ *
+ * @since 5.0.0
+ *
+ * @return void
+ */
+function beflex_register_block_styles() {
+	register_block_style(
+		'core/post-terms',
+		array(
+			'name'  => 'pills',
+			'label' => __( 'Pills', 'beflex' ),
+		)
+	);
+}
+add_action( 'init', 'beflex_register_block_styles' );

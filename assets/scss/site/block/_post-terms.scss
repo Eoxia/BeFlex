@@ -2,14 +2,31 @@
 ## Post Terms
 --------------------------------------------------------------*/
 
+/**
+ * Pills block style, registered in functions.php. Tags lists from
+ * Beflex 4.x templates get the same look.
+ */
+.wp-block-post-terms.is-style-pills,
 .taxonomy-post_tag.wp-block-post-terms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--wp--preset--spacing--20);
+
   a {
-    background: rgba(0,0,0,0.1);
-    color: rgba(0,0,0,0.6);
-    padding: 0.2em 0.6em;
-    border-radius: 4px;
-    margin: 0 0.2em;
+    background-color: var(--wp--preset--color--accent-5);
+    border: 1px solid var(--wp--preset--color--accent-6);
+    border-radius: 9999px;
+    color: var(--wp--preset--color--contrast);
+    display: inline-block;
+    font-weight: 500;
+    padding: 0.25em 0.875em;
+    transition: border-color 0.2s ease-out;
+
+    &:hover {
+      border-color: var(--wp--preset--color--contrast);
+    }
   }
+
   .wp-block-post-terms__separator {
     display: none;
   }

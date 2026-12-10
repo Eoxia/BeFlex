@@ -2,48 +2,33 @@
 ## Query Pagination
 --------------------------------------------------------------*/
 
-.wp-block-query-pagination {
-  .wp-block-query-pagination-previous,
-  .wp-block-query-pagination-next,
+/**
+ * Page numbers in round buttons; the current page is filled.
+ */
+.wp-block-query-pagination-numbers,
+.wp-block-comments-pagination-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+
   .page-numbers {
-    display: inline-block;
-    width: 35px;
-    height: 35px;
-    line-height: 35px;
-    text-align: center;
-  }
+    align-items: center;
+    border-radius: 9999px;
+    display: inline-flex;
+    justify-content: center;
+    min-height: 2.5rem;
+    min-width: 2.5rem;
+    padding: 0 0.5rem;
+    text-decoration: none;
+    transition: background-color 0.2s ease-out;
 
-  .wp-block-query-pagination-previous,
-  .wp-block-query-pagination-next {
-    transition: opacity 0.2s ease-out;
-    background: var(--wp--preset--color--anthracite);
-    color: #fff;
-    font-weight: 900;
-    border-radius: 4px;
-
-    &:hover {
-      opacity: 0.8;
+    &:not(.current, .dots):hover {
+      background-color: var(--wp--preset--color--accent-5);
     }
-  }
-  .wp-block-query-pagination-previous {
-    margin-left: auto;
-  }
-
-  .page-numbers {
-    transition: background 0.2s ease-out;
-    border-radius: 50%;
 
     &.current {
-      font-weight: 400;
-      background: var(--wp--preset--color--secondary);
-      color: #fff;
-    }
-    &:not(.current) {
-      color: var(--wp--preset-color--anthracite);
-
-      &:hover {
-        background: var(--wp--preset--color--light-grey);
-      }
+      background-color: var(--wp--preset--color--contrast);
+      color: var(--wp--preset--color--base);
     }
   }
 }
