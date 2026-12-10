@@ -3,7 +3,7 @@
  * Title: Blog
  * Slug: beflex/hidden-index
  * Inserter: no
- * Template Types: index, home
+ * Template Types: index
  * Description: The content of the index template. It shows the latest posts in a grid of cards.
  *
  * @package Beflex

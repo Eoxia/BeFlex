@@ -1,0 +1,13 @@
+/*--------------------------------------------------------------
+## WPshop
+--------------------------------------------------------------*/
+
+/**
+ * The WPshop block templates (cart, checkout, account, product, category)
+ * wrap their blocks in a bare main element: give it the same spacing as
+ * the main element of the Beflex templates.
+ */
+main.wps-main {
+  margin-block-start: 0;
+  padding-block: var(--wp--preset--spacing--60) var(--wp--preset--spacing--70);
+}

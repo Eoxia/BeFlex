@@ -42,6 +42,14 @@ msgid "Sections designed for the Beflex theme."
 msgstr "Sections conçues pour le thème Beflex."
 
 #: functions.php
+msgid "Pages"
+msgstr "Pages"
+
+#: functions.php
+msgid "Complete pages ready to fill in: home, about, services and contact."
+msgstr "Des pages complètes prêtes à remplir : accueil, à propos, services et contact."
+
+#: functions.php
 msgid "Pills"
 msgstr "Pastilles"
 
@@ -136,12 +144,12 @@ msgctxt "Pattern keyword"
 msgid "results"
 msgstr "résultats"
 
-#: patterns/about-numbers.php patterns/about-split.php patterns/design-media-content-background.php patterns/team-grid.php patterns/text-intro.php
+#: patterns/about-numbers.php patterns/about-split.php patterns/design-media-content-background.php patterns/page-about.php patterns/team-grid.php patterns/text-intro.php
 msgctxt "Pattern keyword"
 msgid "about"
 msgstr "à propos"
 
-#: patterns/about-split.php patterns/text-intro.php
+#: patterns/about-split.php patterns/page-about.php patterns/text-intro.php
 msgid "About us"
 msgstr "À propos"
 
@@ -177,12 +185,12 @@ msgctxt "Pattern description"
 msgid "A tall image on the left. On the right, a title, two paragraphs and two key figures."
 msgstr "Une image en hauteur à gauche. À droite, un titre, deux paragraphes et deux chiffres clés."
 
-#: patterns/about-split.php patterns/design-media-content-background.php patterns/text-intro.php
+#: patterns/about-split.php patterns/design-media-content-background.php patterns/page-about.php patterns/text-intro.php
 msgctxt "Pattern keyword"
 msgid "presentation"
 msgstr "présentation"
 
-#: patterns/about-split.php
+#: patterns/about-split.php patterns/page-about.php
 msgctxt "Pattern keyword"
 msgid "company"
 msgstr "entreprise"
@@ -192,7 +200,7 @@ msgctxt "Pattern keyword"
 msgid "image"
 msgstr "image"
 
-#: patterns/contact-details.php patterns/contact-split.php patterns/footer.php
+#: patterns/contact-details.php patterns/contact-split.php patterns/footer.php patterns/page-contact.php
 msgid "Contact"
 msgstr "Contact"
 
@@ -245,27 +253,27 @@ msgctxt "Pattern description"
 msgid "A centered title and three cards with the address, the phone number and the email address."
 msgstr "Un titre centré et trois cartes avec l’adresse, le numéro de téléphone et l’adresse e-mail."
 
-#: patterns/contact-details.php patterns/contact-split.php patterns/cta-centered.php patterns/faq-split.php patterns/footer.php
+#: patterns/contact-details.php patterns/contact-split.php patterns/cta-centered.php patterns/faq-split.php patterns/footer.php patterns/page-contact.php
 msgctxt "Pattern keyword"
 msgid "contact"
 msgstr "contact"
 
-#: patterns/contact-details.php patterns/contact-split.php
+#: patterns/contact-details.php patterns/contact-split.php patterns/page-contact.php
 msgctxt "Pattern keyword"
 msgid "address"
 msgstr "adresse"
 
-#: patterns/contact-details.php patterns/contact-split.php
+#: patterns/contact-details.php patterns/contact-split.php patterns/page-contact.php
 msgctxt "Pattern keyword"
 msgid "phone"
 msgstr "téléphone"
 
-#: patterns/contact-details.php patterns/contact-split.php
+#: patterns/contact-details.php patterns/contact-split.php patterns/page-contact.php
 msgctxt "Pattern keyword"
 msgid "email"
 msgstr "e-mail"
 
-#: patterns/contact-details.php
+#: patterns/contact-details.php patterns/page-contact.php
 msgctxt "Pattern keyword"
 msgid "hours"
 msgstr "horaires"
@@ -466,12 +474,12 @@ msgctxt "Pattern keyword"
 msgid "columns"
 msgstr "colonnes"
 
-#: patterns/design-columns-media.php patterns/features-grid.php patterns/services-cards.php patterns/services-list.php
+#: patterns/design-columns-media.php patterns/features-grid.php patterns/page-services.php patterns/services-cards.php patterns/services-list.php
 msgctxt "Pattern keyword"
 msgid "features"
 msgstr "atouts"
 
-#: patterns/design-columns-media.php patterns/services-cards.php patterns/services-list.php
+#: patterns/design-columns-media.php patterns/page-services.php patterns/services-cards.php patterns/services-list.php
 msgctxt "Pattern keyword"
 msgid "services"
 msgstr "services"
@@ -969,7 +977,7 @@ msgctxt "Pattern keyword"
 msgid "introduction"
 msgstr "introduction"
 
-#: patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php
+#: patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php patterns/page-home.php
 msgctxt "Pattern keyword"
 msgid "home"
 msgstr "accueil"
@@ -1060,6 +1068,20 @@ msgctxt "Pattern description"
 msgid "The comments of a post, used by the single post template. Each comment shows the avatar, the author, the date, the text and the reply link, followed by the comment form."
 msgstr "Les commentaires d’un article, utilisés par le modèle d’article. Chaque commentaire affiche l’avatar, l’auteur, la date, le texte et le lien de réponse, suivis du formulaire de commentaire."
 
+#: patterns/hidden-home.php
+msgid "Latest posts"
+msgstr "Derniers articles"
+
+#: patterns/hidden-home.php
+msgctxt "Pattern title"
+msgid "Blog home"
+msgstr "Accueil du blog"
+
+#: patterns/hidden-home.php
+msgctxt "Pattern description"
+msgid "The content of the blog home template. It shows the title of the posts page, then the latest posts in a grid of cards."
+msgstr "Le contenu du modèle d’accueil du blog. Il affiche le titre de la page des articles, puis les derniers articles en grille de cartes."
+
 #: patterns/hidden-index.php
 msgctxt "Pattern title"
 msgid "Blog"
@@ -1069,6 +1091,16 @@ msgstr "Blog"
 msgctxt "Pattern description"
 msgid "The content of the index template. It shows the latest posts in a grid of cards."
 msgstr "Le contenu du modèle index. Il affiche les derniers articles dans une grille de cartes."
+
+#: patterns/hidden-page-no-title.php
+msgctxt "Pattern title"
+msgid "Page without title"
+msgstr "Page sans titre"
+
+#: patterns/hidden-page-no-title.php
+msgctxt "Pattern description"
+msgid "The content of the \"Page without title\" template. The page content starts right below the header, with no title and no space, for pages built from full-width sections."
+msgstr "Le contenu du modèle « Page sans titre ». Le contenu de la page commence juste sous l’en-tête, sans titre ni espace, pour les pages construites avec des sections pleine largeur."
 
 #: patterns/hidden-page.php
 msgctxt "Pattern title"
@@ -1147,6 +1179,119 @@ msgstr "Article"
 msgctxt "Pattern description"
 msgid "The content of the single post template. It shows the category, title, date and author, the featured image, the content, the tags, links to the previous and next posts, and the comments."
 msgstr "Le contenu du modèle d’article. Il affiche la catégorie, le titre, la date et l’auteur, l’image mise en avant, le contenu, les étiquettes, les liens vers les articles précédent et suivant, et les commentaires."
+
+#: patterns/page-about.php
+msgid "We are here to make your website simple"
+msgstr "Nous sommes là pour vous simplifier le web"
+
+#: patterns/page-about.php
+msgid "A small team of designers and developers who help businesses build sites they enjoy keeping alive."
+msgstr "Une petite équipe de designers et de développeurs qui aide les entreprises à créer des sites qu’elles prennent plaisir à faire vivre."
+
+#: patterns/page-about.php patterns/page-contact.php patterns/page-services.php
+msgctxt "Name of the page introduction group"
+msgid "Page introduction"
+msgstr "Introduction de la page"
+
+#: patterns/page-about.php
+msgctxt "Pattern title"
+msgid "About page"
+msgstr "Page À propos"
+
+#: patterns/page-about.php
+msgctxt "Pattern description"
+msgid "An about page: an introduction, the company story with an image, a statement, the working method, the team and a call to action. Use it with the \"Page without title\" template."
+msgstr "Une page À propos : une introduction, l’histoire de l’entreprise avec une image, une déclaration, la méthode de travail, l’équipe et un appel à l’action. À utiliser avec le modèle « Page sans titre »."
+
+#: patterns/page-about.php patterns/team-grid.php
+msgctxt "Pattern keyword"
+msgid "team"
+msgstr "équipe"
+
+#: patterns/page-about.php
+msgctxt "Pattern keyword"
+msgid "story"
+msgstr "histoire"
+
+#: patterns/page-contact.php
+msgid "Let’s get in touch"
+msgstr "Restons en contact"
+
+#: patterns/page-contact.php
+msgid "A question, a project, a quote? Write to us or call us: we answer every message within two working days."
+msgstr "Une question, un projet, un devis ? Écrivez-nous ou appelez-nous : nous répondons à chaque message sous deux jours ouvrés."
+
+#: patterns/page-contact.php
+msgctxt "Pattern title"
+msgid "Contact page"
+msgstr "Page Contact"
+
+#: patterns/page-contact.php
+msgctxt "Pattern description"
+msgid "A contact page: an introduction, the contact details with the opening hours, and frequently asked questions. Add a form from your form plugin where you need it. Use it with the \"Page without title\" template."
+msgstr "Une page Contact : une introduction, les coordonnées avec les horaires d’ouverture, et les questions fréquentes. Ajoutez un formulaire de votre extension de formulaires là où vous en avez besoin. À utiliser avec le modèle « Page sans titre »."
+
+#: patterns/page-contact.php
+msgctxt "Pattern keyword"
+msgid "map"
+msgstr "plan"
+
+#: patterns/page-home.php
+msgctxt "Pattern title"
+msgid "Home page"
+msgstr "Page d’accueil"
+
+#: patterns/page-home.php
+msgctxt "Pattern description"
+msgid "A complete home page: a hero with an image, three services, key figures, testimonials, the latest posts and a call to action. Use it with the \"Page without title\" template."
+msgstr "Une page d’accueil complète : une bannière avec image, trois services, des chiffres clés, des témoignages, les derniers articles et un appel à l’action. À utiliser avec le modèle « Page sans titre »."
+
+#: patterns/page-home.php
+msgctxt "Pattern keyword"
+msgid "landing"
+msgstr "page d’atterrissage"
+
+#: patterns/page-home.php
+msgctxt "Pattern keyword"
+msgid "front page"
+msgstr "page d’accueil"
+
+#: patterns/page-home.php
+msgctxt "Pattern keyword"
+msgid "business"
+msgstr "entreprise"
+
+#: patterns/page-services.php patterns/services-cards.php patterns/services-list.php
+msgid "Services"
+msgstr "Services"
+
+#: patterns/page-services.php
+msgid "Everything you need to be online"
+msgstr "Tout ce qu’il faut pour être en ligne"
+
+#: patterns/page-services.php
+msgid "From the first sketch to daily support, we take care of your site so you can focus on your business."
+msgstr "Du premier croquis à l’accompagnement au quotidien, nous prenons soin de votre site pour que vous vous concentriez sur votre activité."
+
+#: patterns/page-services.php
+msgctxt "Pattern title"
+msgid "Services page"
+msgstr "Page Services"
+
+#: patterns/page-services.php
+msgctxt "Pattern description"
+msgid "A services page: an introduction, the list of services, six strengths, three pricing plans, frequently asked questions and a call to action. Use it with the \"Page without title\" template."
+msgstr "Une page Services : une introduction, la liste des services, six points forts, trois formules tarifaires, les questions fréquentes et un appel à l’action. À utiliser avec le modèle « Page sans titre »."
+
+#: patterns/page-services.php patterns/pricing-columns.php patterns/services-cards.php patterns/services-list.php
+msgctxt "Pattern keyword"
+msgid "offers"
+msgstr "offres"
+
+#: patterns/page-services.php patterns/pricing-columns.php
+msgctxt "Pattern keyword"
+msgid "pricing"
+msgstr "tarifs"
 
 #: patterns/posts-featured.php patterns/posts-list.php
 msgctxt "Name of the latest posts group"
@@ -1329,11 +1474,6 @@ msgstr "Un titre centré et trois formules côte à côte. Chaque formule a un n
 
 #: patterns/pricing-columns.php
 msgctxt "Pattern keyword"
-msgid "pricing"
-msgstr "tarifs"
-
-#: patterns/pricing-columns.php
-msgctxt "Pattern keyword"
 msgid "plans"
 msgstr "formules"
 
@@ -1341,11 +1481,6 @@ msgstr "formules"
 msgctxt "Pattern keyword"
 msgid "prices"
 msgstr "prix"
-
-#: patterns/pricing-columns.php patterns/services-cards.php patterns/services-list.php
-msgctxt "Pattern keyword"
-msgid "offers"
-msgstr "offres"
 
 #: patterns/pricing-columns.php
 msgctxt "Pattern keyword"
@@ -1376,10 +1511,6 @@ msgstr "Derniers articles"
 msgctxt "Pattern description"
 msgid "The three latest posts in a row of cards. Each card has the featured image, the date, the title and the excerpt."
 msgstr "Les trois derniers articles sur une ligne de cartes. Chaque carte contient l’image mise en avant, la date, le titre et l’extrait."
-
-#: patterns/services-cards.php patterns/services-list.php
-msgid "Services"
-msgstr "Services"
 
 #: patterns/services-cards.php
 msgid "What we can do for you"
@@ -1557,11 +1688,6 @@ msgstr "Membres de l’équipe"
 msgctxt "Pattern description"
 msgid "A title and a grid of four people. Each has round initials, a name and a role. Replace the initials with a photo if you like."
 msgstr "Un titre et une grille de quatre personnes. Chacune a ses initiales dans un rond, un nom et un rôle. Remplacez les initiales par une photo si vous le souhaitez."
-
-#: patterns/team-grid.php
-msgctxt "Pattern keyword"
-msgid "team"
-msgstr "équipe"
 
 #: patterns/team-grid.php
 msgctxt "Pattern keyword"
@@ -1861,32 +1987,32 @@ msgctxt "Pattern keyword"
 msgid "method"
 msgstr "méthode"
 
-#: theme.json styles/dark.json
+#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Base"
 msgstr "Fond"
 
-#: theme.json styles/dark.json
+#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Contrast"
 msgstr "Contraste"
 
-#: theme.json styles/dark.json
+#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Primary"
 msgstr "Principale"
 
-#: theme.json styles/dark.json
+#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Muted"
 msgstr "Atténué"
 
-#: theme.json styles/dark.json
+#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Surface"
 msgstr "Surface"
 
-#: theme.json styles/dark.json
+#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Border"
 msgstr "Bordure"
@@ -1921,12 +2047,12 @@ msgctxt "Font size name"
 msgid "3X-Large"
 msgstr "Gigantesque"
 
-#: theme.json
+#: theme.json styles/typography/editorial.json
 msgctxt "Font family name"
 msgid "Figtree"
 msgstr "Figtree"
 
-#: theme.json
+#: theme.json styles/typography/editorial.json styles/typography/system.json
 msgctxt "Font family name"
 msgid "Monospace"
 msgstr "Monospace"
@@ -1996,7 +2122,52 @@ msgctxt "Template part name"
 msgid "Post header with background (legacy)"
 msgstr "En-tête d’article avec fond (ancien)"
 
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr "Page sans titre"
+
+#: styles/colors/forest.json
+msgctxt "Style variation name"
+msgid "Forest"
+msgstr "Forêt"
+
+#: styles/colors/ocean.json
+msgctxt "Style variation name"
+msgid "Ocean"
+msgstr "Océan"
+
+#: styles/colors/sand.json
+msgctxt "Style variation name"
+msgid "Sand"
+msgstr "Sable"
+
+#: styles/colors/terracotta.json
+msgctxt "Style variation name"
+msgid "Terracotta"
+msgstr "Terre cuite"
+
 #: styles/dark.json
 msgctxt "Style variation name"
 msgid "Dark"
 msgstr "Sombre"
+
+#: styles/typography/editorial.json
+msgctxt "Style variation name"
+msgid "Editorial"
+msgstr "Éditorial"
+
+#: styles/typography/editorial.json
+msgctxt "Font family name"
+msgid "System serif"
+msgstr "Serif système"
+
+#: styles/typography/system.json
+msgctxt "Style variation name"
+msgid "System"
+msgstr "Système"
+
+#: styles/typography/system.json
+msgctxt "Font family name"
+msgid "System sans-serif"
+msgstr "Sans-serif système"

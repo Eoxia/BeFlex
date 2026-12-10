@@ -81,10 +81,12 @@ The pattern is the source of truth. Each template and part file is a one-line de
 | Template | Pattern | Shows |
 | --- | --- | --- |
 | `index` | `beflex/hidden-index` | The latest posts in a grid of cards |
+| `home` | `beflex/hidden-home` | The title of the posts page (or "Latest posts"), then the grid |
 | `archive` | `beflex/hidden-archive` | The archive title and description above the grid |
 | `search` | `beflex/hidden-search` | The search title and field, then a list of results |
 | `single` | `beflex/hidden-single` | Category, title, meta, featured image, content, tags, post navigation, comments |
 | `page` | `beflex/hidden-page` | Title, featured image, content |
+| `page-no-title` | `beflex/hidden-page-no-title` | "Page without title": the content right below the header, with no title and no space, for pages built from full-width sections |
 | `404` | `beflex/hidden-404` | A large heading, a message, search and a link home |
 
 -   Every template pattern starts with the Header part and ends with the Footer part, and wraps its content in a `main` group with a constrained layout, so WordPress adds the skip link.
@@ -116,6 +118,25 @@ Insertable patterns use the core categories, so they show up where users look fo
 | Header, footer | `header`, `header-centered`, `header-photo`, `header-button`, `footer`, `footer-centered` |
 
 Contact patterns show contact details only: forms come from a plugin, which you insert where you need it.
+
+### Pages
+
+`page-home`, `page-about`, `page-services` and `page-contact` are complete pages in the `beflex-pages` category. They carry ` * Block Types: core/post-content` and ` * Post Types: page, wp_template`, so WordPress offers them when a page is created. They are made of `wp:pattern` blocks pointing to the section patterns (the editor replaces them with their content on insertion), plus an introduction section written for each page. They are meant for the `page-no-title` template.
+
+## Style variations
+
+| File | Kind | Content |
+| --- | --- | --- |
+| `styles/dark.json` | Full style | Dark palette, same structure |
+| `styles/colors/forest.json`, `ocean.json`, `terracotta.json`, `sand.json` | Color palette | The six colors, with another accent (and warm neutrals for Sand) |
+| `styles/typography/system.json` | Font set | The system sans-serif for everything, nothing to download |
+| `styles/typography/editorial.json` | Font set | Figtree for text, the system serif (Charter, Cambria, Georgia) for headings |
+
+Every palette keeps the six slugs and names. Primary on Base, Muted on Base and Muted on Surface stay above 4.5:1 in every palette.
+
+## Plugins
+
+-   **WPshop**: in the "New templates" display mode, WPshop registers its own block templates (product, category, cart, checkout, account). They use the `header` and `footer` parts of the theme and read the `base`, `contrast` and `primary` colors. Beflex gives their `main.wps-main` element the spacing of its own templates (`assets/scss/site/plugin/_wpshop.scss`).
 
 ## Writing patterns
 

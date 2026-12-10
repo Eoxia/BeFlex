@@ -160,6 +160,10 @@ function beflex_register_block_pattern_categories() {
 			'label'       => __( 'Design', 'beflex' ),
 			'description' => __( 'Sections designed for the Beflex theme.', 'beflex' ),
 		),
+		'beflex-pages'  => array(
+			'label'       => __( 'Pages', 'beflex' ),
+			'description' => __( 'Complete pages ready to fill in: home, about, services and contact.', 'beflex' ),
+		),
 	);
 
 	/**

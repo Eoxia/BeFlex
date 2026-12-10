@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Terracotta",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#FFFFFF",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#221A17",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#AE4526",
+					"name": "Primary",
+					"slug": "primary"
+				},
+				{
+					"color": "#6B625E",
+					"name": "Muted",
+					"slug": "accent-4"
+				},
+				{
+					"color": "#F8F4F2",
+					"name": "Surface",
+					"slug": "accent-5"
+				},
+				{
+					"color": "#EBE3DF",
+					"name": "Border",
+					"slug": "accent-6"
+				}
+			]
+		}
+	}
+}
