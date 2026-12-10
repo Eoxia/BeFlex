@@ -715,6 +715,11 @@
 			"title": "Footer"
 		},
 		{
+			"area": "navigation-overlay",
+			"name": "navigation-overlay",
+			"title": "Mobile menu"
+		},
+		{
 			"area": "uncategorized",
 			"name": "single-header",
 			"title": "Post header with background (legacy)"

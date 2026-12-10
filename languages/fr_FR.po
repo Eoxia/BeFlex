@@ -65,6 +65,10 @@ msgstr "Initiales"
 msgid "Card"
 msgstr "Carte"
 
+#: functions.php patterns/header-button.php patterns/header-centered.php patterns/header-photo.php patterns/header.php patterns/navigation-overlay.php
+msgid "Night mode"
+msgstr "Mode nuit"
+
 #: patterns/about-numbers.php
 msgid "In figures"
 msgstr "En chiffres"
@@ -759,7 +763,7 @@ msgctxt "Pattern keyword"
 msgid "centered"
 msgstr "centré"
 
-#: patterns/footer-centered.php patterns/footer.php patterns/header-button.php patterns/header-centered.php patterns/header.php
+#: patterns/footer-centered.php patterns/footer.php patterns/header-button.php patterns/header-centered.php patterns/header.php patterns/navigation-overlay.php
 msgctxt "Pattern keyword"
 msgid "navigation"
 msgstr "navigation"
@@ -891,7 +895,7 @@ msgctxt "Pattern keyword"
 msgid "header"
 msgstr "en-tête"
 
-#: patterns/header-button.php patterns/header-centered.php patterns/header.php
+#: patterns/header-button.php patterns/header-centered.php patterns/header.php patterns/navigation-overlay.php
 msgctxt "Pattern keyword"
 msgid "menu"
 msgstr "menu"
@@ -1179,6 +1183,31 @@ msgstr "Article"
 msgctxt "Pattern description"
 msgid "The content of the single post template. It shows the category, title, date and author, the featured image, the content, the tags, links to the previous and next posts, and the comments."
 msgstr "Le contenu du modèle d’article. Il affiche la catégorie, le titre, la date et l’auteur, l’image mise en avant, le contenu, les étiquettes, les liens vers les articles précédent et suivant, et les commentaires."
+
+#: patterns/navigation-overlay.php
+msgctxt "Name of the navigation overlay group"
+msgid "Mobile menu"
+msgstr "Menu mobile"
+
+#: patterns/navigation-overlay.php
+msgctxt "Pattern title"
+msgid "Mobile menu overlay"
+msgstr "Menu mobile plein écran"
+
+#: patterns/navigation-overlay.php
+msgctxt "Pattern description"
+msgid "The menu shown full screen on small screens: the site logo and title with the close button, the menu in large type, then the site tagline and the night mode button."
+msgstr "Le menu affiché en plein écran sur les petits écrans : le logo et le titre du site avec le bouton de fermeture, le menu en grands caractères, puis le slogan du site et le bouton du mode nuit."
+
+#: patterns/navigation-overlay.php
+msgctxt "Pattern keyword"
+msgid "mobile"
+msgstr "mobile"
+
+#: patterns/navigation-overlay.php
+msgctxt "Pattern keyword"
+msgid "overlay"
+msgstr "superposition"
 
 #: patterns/page-about.php
 msgid "We are here to make your website simple"
@@ -1987,32 +2016,32 @@ msgctxt "Pattern keyword"
 msgid "method"
 msgstr "méthode"
 
-#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
+#: theme.json styles/colors/berry.json styles/colors/coral.json styles/colors/forest.json styles/colors/lavender.json styles/colors/midnight.json styles/colors/mint.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Base"
 msgstr "Fond"
 
-#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
+#: theme.json styles/colors/berry.json styles/colors/coral.json styles/colors/forest.json styles/colors/lavender.json styles/colors/midnight.json styles/colors/mint.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Contrast"
 msgstr "Contraste"
 
-#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
+#: theme.json styles/colors/berry.json styles/colors/coral.json styles/colors/forest.json styles/colors/lavender.json styles/colors/midnight.json styles/colors/mint.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Primary"
 msgstr "Principale"
 
-#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
+#: theme.json styles/colors/berry.json styles/colors/coral.json styles/colors/forest.json styles/colors/lavender.json styles/colors/midnight.json styles/colors/mint.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Muted"
 msgstr "Atténué"
 
-#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
+#: theme.json styles/colors/berry.json styles/colors/coral.json styles/colors/forest.json styles/colors/lavender.json styles/colors/midnight.json styles/colors/mint.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Surface"
 msgstr "Surface"
 
-#: theme.json styles/colors/forest.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
+#: theme.json styles/colors/berry.json styles/colors/coral.json styles/colors/forest.json styles/colors/lavender.json styles/colors/midnight.json styles/colors/mint.json styles/colors/ocean.json styles/colors/sand.json styles/colors/terracotta.json styles/dark.json
 msgctxt "Color name"
 msgid "Border"
 msgstr "Bordure"
@@ -2119,6 +2148,11 @@ msgstr "Pied de page"
 
 #: theme.json
 msgctxt "Template part name"
+msgid "Mobile menu"
+msgstr "Menu mobile"
+
+#: theme.json
+msgctxt "Template part name"
 msgid "Post header with background (legacy)"
 msgstr "En-tête d’article avec fond (ancien)"
 
@@ -2127,10 +2161,35 @@ msgctxt "Custom template name"
 msgid "Page without title"
 msgstr "Page sans titre"
 
+#: styles/colors/berry.json
+msgctxt "Style variation name"
+msgid "Berry"
+msgstr "Framboise"
+
+#: styles/colors/coral.json
+msgctxt "Style variation name"
+msgid "Coral"
+msgstr "Corail"
+
 #: styles/colors/forest.json
 msgctxt "Style variation name"
 msgid "Forest"
 msgstr "Forêt"
+
+#: styles/colors/lavender.json
+msgctxt "Style variation name"
+msgid "Lavender"
+msgstr "Lavande"
+
+#: styles/colors/midnight.json
+msgctxt "Style variation name"
+msgid "Midnight"
+msgstr "Minuit"
+
+#: styles/colors/mint.json
+msgctxt "Style variation name"
+msgid "Mint"
+msgstr "Menthe"
 
 #: styles/colors/ocean.json
 msgctxt "Style variation name"
