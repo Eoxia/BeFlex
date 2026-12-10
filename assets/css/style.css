@@ -629,15 +629,111 @@ Kept for child themes and content made with Beflex 4.x.
 }
 
 /**
- * Mobile menu: more room around the items.
+ * Mobile menu without the overlay template part (WordPress before 7.0, or
+ * a menu set back to the default overlay): large items on the left.
  */
-.wp-block-navigation__responsive-container.is-menu-open {
-  padding: var(--wp--preset--spacing--40);
+.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) {
+  padding: var(--wp--preset--spacing--30) var(--wp--preset--spacing--40);
 }
-.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content {
+.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) .wp-block-navigation__responsive-container-content,
+.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) .wp-block-navigation__responsive-container-content .wp-block-navigation__container {
+  align-items: flex-start;
   gap: var(--wp--preset--spacing--30);
 }
+.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) .wp-block-navigation__container > .wp-block-navigation-item {
+  font-size: var(--wp--preset--font-size--x-large);
+  font-weight: 500;
+}
 
+/**
+ * Mobile menu overlay (parts/navigation-overlay.html, WordPress 7.0+).
+ */
+.beflex-overlay .wp-block-navigation-overlay-close {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--wp--preset--color--accent-6);
+  border-radius: 999px;
+  transition: border-color 0.2s ease;
+}
+.beflex-overlay .wp-block-navigation-overlay-close:hover {
+  border-color: currentColor;
+}
+.beflex-overlay .wp-block-navigation-overlay-close svg {
+  width: 20px;
+  height: 20px;
+}
+
+.beflex-overlay__menu .wp-block-navigation-item__content {
+  transition: color 0.2s ease;
+}
+.beflex-overlay__menu .wp-block-navigation-item__content:hover, .beflex-overlay__menu .wp-block-navigation-item__content:focus-visible {
+  color: var(--wp--preset--color--primary);
+}
+.beflex-overlay__menu .current-menu-item > .wp-block-navigation-item__content {
+  color: var(--wp--preset--color--primary);
+  text-decoration: none;
+}
+.beflex-overlay__menu.wp-block-navigation .wp-block-navigation__submenu-container {
+  position: static;
+  gap: var(--wp--preset--spacing--20);
+  min-width: 0;
+  padding: var(--wp--preset--spacing--30) 0 0 var(--wp--preset--spacing--30);
+  border: 0;
+  border-left: 1px solid var(--wp--preset--color--accent-6);
+  margin-top: var(--wp--preset--spacing--30);
+  background: transparent;
+  box-shadow: none;
+  color: var(--wp--preset--color--accent-4);
+  font-size: var(--wp--preset--font-size--large);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.beflex-overlay__menu.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
+  padding: 0;
+}
+
+/**
+ * The items come in one after the other when the menu opens.
+ */
+@media not (prefers-reduced-motion) {
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item,
+  .is-menu-open .beflex-overlay__footer {
+    animation: beflex-overlay-item 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(1) {
+    animation-delay: 0.07s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(2) {
+    animation-delay: 0.11s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(3) {
+    animation-delay: 0.15s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(4) {
+    animation-delay: 0.19s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(5) {
+    animation-delay: 0.23s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(6) {
+    animation-delay: 0.27s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(7) {
+    animation-delay: 0.31s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(8) {
+    animation-delay: 0.35s;
+  }
+  .is-menu-open .beflex-overlay__footer {
+    animation-delay: 0.4s;
+  }
+}
+@keyframes beflex-overlay-item {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
 /*--------------------------------------------------------------
 ## Site Title
 --------------------------------------------------------------*/
@@ -797,6 +893,30 @@ Kept for child themes and content made with Beflex 4.x.
 }
 
 /*--------------------------------------------------------------
+## Post Template
+--------------------------------------------------------------*/
+/**
+ * A grid of posts holding a single post: the card is centered, at the width
+ * of the text, instead of sitting alone in the first column.
+ */
+.wp-block-post-template.is-layout-grid:has(> li:only-child) {
+  grid-template-columns: minmax(0, var(--wp--style--global--content-size, 720px));
+  justify-content: center;
+}
+
+/**
+ * Blog and archive pages showing a single post: the title above the posts
+ * takes the width of the card, so both line up.
+ */
+main:has(> .wp-block-query .wp-block-post-template.is-layout-grid > li:only-child) > .alignwide:not(.wp-block-query) {
+  max-width: var(--wp--style--global--content-size, 720px);
+}
+
+.wp-block-post-template.is-layout-grid > li:only-child .wp-block-post-title {
+  font-size: var(--wp--preset--font-size--x-large);
+}
+
+/*--------------------------------------------------------------
 ## Block styles
 --------------------------------------------------------------*/
 /**
@@ -899,6 +1019,46 @@ body.admin-bar .header-sticky {
   top: 32px;
 }
 
+/**
+ * Beflex 5 headers stay at the top of the screen while the page scrolls.
+ *
+ * Only CSS: the header part sticks to the top of the page. A thin line and
+ * a soft shadow appear once the page is scrolled, where the browser supports
+ * scroll-driven animations. The header with a photo keeps its place, as it
+ * is the top of the page itself.
+ */
+.wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--wp--preset--color--base);
+  color: var(--wp--preset--color--contrast);
+}
+
+body.admin-bar .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+  top: var(--wp-admin--admin-bar--height, 0px);
+}
+@media (max-width: 600px) {
+  body.admin-bar .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+    top: 0;
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+    animation: beflex-header-scrolled linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 6rem;
+  }
+}
+@keyframes beflex-header-scrolled {
+  from {
+    box-shadow: 0 1px 0 transparent;
+  }
+  to {
+    box-shadow: 0 1px 0 var(--wp--preset--color--accent-6), 0 12px 24px -20px rgba(0, 0, 0, 0.35);
+  }
+}
 .single-header .wp-block-post-featured-image img {
   position: absolute;
   width: 100%;
@@ -1074,4 +1234,20 @@ html {
 
 .has-hoefler-times-new-roman-font-family {
   font-family: var(--wp--preset--font-family--hoefler-times-new-roman) !important;
+}
+
+/*--------------------------------------------------------------
+# Plugins
+--------------------------------------------------------------*/
+/*--------------------------------------------------------------
+## WPshop
+--------------------------------------------------------------*/
+/**
+ * The WPshop block templates (cart, checkout, account, product, category)
+ * wrap their blocks in a bare main element: give it the same spacing as
+ * the main element of the Beflex templates.
+ */
+main.wps-main {
+  margin-block-start: 0;
+  padding-block: var(--wp--preset--spacing--60) var(--wp--preset--spacing--70);
 }

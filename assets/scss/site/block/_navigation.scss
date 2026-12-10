@@ -28,12 +28,106 @@
 }
 
 /**
- * Mobile menu: more room around the items.
+ * Mobile menu without the overlay template part (WordPress before 7.0, or
+ * a menu set back to the default overlay): large items on the left.
  */
-.wp-block-navigation__responsive-container.is-menu-open {
-  padding: var(--wp--preset--spacing--40);
+.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) {
+  padding: var(--wp--preset--spacing--30) var(--wp--preset--spacing--40);
 
-  .wp-block-navigation__responsive-container-content {
+  .wp-block-navigation__responsive-container-content,
+  .wp-block-navigation__responsive-container-content .wp-block-navigation__container {
+    align-items: flex-start;
     gap: var(--wp--preset--spacing--30);
+  }
+
+  .wp-block-navigation__container > .wp-block-navigation-item {
+    font-size: var(--wp--preset--font-size--x-large);
+    font-weight: 500;
+  }
+}
+
+/**
+ * Mobile menu overlay (parts/navigation-overlay.html, WordPress 7.0+).
+ */
+.beflex-overlay {
+  .wp-block-navigation-overlay-close {
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1px solid var(--wp--preset--color--accent-6);
+    border-radius: 999px;
+    transition: border-color 0.2s ease;
+
+    &:hover {
+      border-color: currentColor;
+    }
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+}
+
+.beflex-overlay__menu {
+  .wp-block-navigation-item__content {
+    transition: color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--wp--preset--color--primary);
+    }
+  }
+
+  .current-menu-item > .wp-block-navigation-item__content {
+    color: var(--wp--preset--color--primary);
+    text-decoration: none;
+  }
+
+  // Sub-items: a smaller list under their parent, without the card.
+  &.wp-block-navigation .wp-block-navigation__submenu-container {
+    position: static;
+    gap: var(--wp--preset--spacing--20);
+    min-width: 0;
+    padding: var(--wp--preset--spacing--30) 0 0 var(--wp--preset--spacing--30);
+    border: 0;
+    border-left: 1px solid var(--wp--preset--color--accent-6);
+    margin-top: var(--wp--preset--spacing--30);
+    background: transparent;
+    box-shadow: none;
+    color: var(--wp--preset--color--accent-4);
+    font-size: var(--wp--preset--font-size--large);
+    font-weight: 400;
+    letter-spacing: 0;
+
+    .wp-block-navigation-item__content {
+      padding: 0;
+    }
+  }
+}
+
+/**
+ * The items come in one after the other when the menu opens.
+ */
+@media not (prefers-reduced-motion) {
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item,
+  .is-menu-open .beflex-overlay__footer {
+    animation: beflex-overlay-item 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  @for $i from 1 through 8 {
+    .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(#{$i}) {
+      animation-delay: #{0.03 + $i * 0.04}s;
+    }
+  }
+
+  .is-menu-open .beflex-overlay__footer {
+    animation-delay: 0.4s;
+  }
+}
+
+@keyframes beflex-overlay-item {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
   }
 }

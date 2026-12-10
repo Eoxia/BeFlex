@@ -7,13 +7,21 @@ Stable tag: 5.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A flexible block theme for the Site Editor, with ready-made patterns and a dark style variation.
+A simple, modern block theme with ready-made pages, a library of patterns and style variations.
 
 == Description ==
 
 Beflex is a block theme built for the WordPress Site Editor. Every part of the site (templates, headers, footers, colors, fonts) can be edited from Appearance > Editor.
 
-It comes with several headers, ready-made block patterns and a dark style variation. The theme is lightweight: no jQuery, no page builder and no request to external services.
+It stays simple and neutral, so it fits any project and works well with plugins such as online shops. It comes with:
+
+* ready-made pages (home, about, services, contact) to pick when you create a page,
+* more than 30 patterns built with core blocks: heroes, calls to action, services, pricing, testimonials, team, FAQ, contact, galleries and post lists,
+* several headers and footers, and a "Page without title" template for pages built from full-width sections,
+* a sticky header and a full-screen mobile menu,
+* a dark style, nine color palettes (Forest, Ocean, Terracotta, Sand, and the colorful Lavender, Mint, Coral, Berry and Midnight) and two font sets.
+
+The theme is lightweight: no jQuery, no page builder and no request to external services.
 
 == Installation ==
 
@@ -22,6 +30,10 @@ It comes with several headers, ready-made block patterns and a dark style variat
 3. Customize it from Appearance > Editor.
 
 == Frequently Asked Questions ==
+
+= How do I start a page from a ready-made layout? =
+
+Create a new page: WordPress offers the Beflex pages (home, about, services, contact). Pick one, then choose the "Page without title" template in the page settings, and replace the texts and images with your own. You can also insert any section from the Patterns tab of the block inserter.
 
 = Which fonts does the theme use? =
 
@@ -44,6 +56,14 @@ No. Beflex does not track users, does not store any data and does not load any r
 * Documentation: DESIGN.md describes the presets, templates and how to write patterns.
 * Patterns: 28 new patterns built with core blocks: heroes, calls to action, text sections, services, features, key figures, pricing, testimonials, team, FAQ, contact, galleries, post lists, a header with a button and a centered footer.
 * Block styles: Eyebrow and Initials for paragraphs, Card for groups.
+* Pages: home, about, services and contact page patterns, offered when a page is created, and a "Page without title" template.
+* Templates: the blog page shows the title of the posts page.
+* Styles: nine color palettes (Forest, Ocean, Terracotta, Sand, Lavender, Mint, Coral, Berry, Midnight) and two font sets (System, Editorial).
+* Header: the header stays at the top of the screen while the page scrolls.
+* Mobile menu: a full-screen menu built from the new Mobile menu template part (WordPress 7.0+), with large items and the site title.
+* Templates: a blog or archive page showing a single post centers it.
+* WPshop: the shop templates of WPshop get the same spacing as the theme templates.
+* Screenshot: new screenshot of the home page, compressed (JPEG).
 
 = 4.2.0 =
 * License: the theme is now distributed under the GNU GPL v2 or later (previously AGPLv3).
@@ -97,4 +117,4 @@ GNU General Public License for more details.
 * assets/images/studio.jpg, Rashed Hossain, CC0, https://wordpress.org/photos/photo/6369c7ef5a/
 * assets/images/plant.jpg, Rashed Hossain, CC0, https://wordpress.org/photos/photo/4916b1a3ed/
 * assets/images/ceramics.jpg, Bigul Malayi, CC0, https://wordpress.org/photos/photo/3396b0d7a7/
-* screenshot.png, Eoxia, GPLv2 or later, own work showing the theme
+* screenshot.jpg, Eoxia, GPLv2 or later, own work showing the theme with the studio-wall.jpg photo listed above

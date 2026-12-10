@@ -44,3 +44,46 @@ body.admin-bar .header-sticky {
   top: 32px;
 }
 
+
+/**
+ * Beflex 5 headers stay at the top of the screen while the page scrolls.
+ *
+ * Only CSS: the header part sticks to the top of the page. A thin line and
+ * a soft shadow appear once the page is scrolled, where the browser supports
+ * scroll-driven animations. The header with a photo keeps its place, as it
+ * is the top of the page itself.
+ */
+.wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--wp--preset--color--base);
+  color: var(--wp--preset--color--contrast);
+}
+
+body.admin-bar .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+  top: var(--wp-admin--admin-bar--height, 0px);
+
+  // Below 600px, the toolbar scrolls away with the page.
+  @media (max-width: 600px) {
+    top: 0;
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+    animation: beflex-header-scrolled linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 6rem;
+  }
+}
+
+@keyframes beflex-header-scrolled {
+  from {
+    box-shadow: 0 1px 0 transparent;
+  }
+
+  to {
+    box-shadow: 0 1px 0 var(--wp--preset--color--accent-6), 0 12px 24px -20px rgb(0 0 0 / 0.35);
+  }
+}
