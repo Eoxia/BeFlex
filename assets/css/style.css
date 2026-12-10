@@ -797,6 +797,51 @@ Kept for child themes and content made with Beflex 4.x.
 }
 
 /*--------------------------------------------------------------
+## Block styles
+--------------------------------------------------------------*/
+/**
+ * Paragraph and group block styles, registered in functions.php.
+ * Color attributes set in the editor (has-*-color) take over.
+ */
+.is-style-eyebrow {
+  color: var(--wp--preset--color--primary);
+  font-size: var(--wp--preset--font-size--small);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+p.is-style-initials {
+  align-items: center;
+  aspect-ratio: 1;
+  background-color: var(--wp--preset--color--accent-5);
+  border: 1px solid var(--wp--preset--color--accent-6);
+  border-radius: 50%;
+  color: var(--wp--preset--color--primary);
+  display: flex;
+  font-size: var(--wp--preset--font-size--large);
+  font-weight: 600;
+  justify-content: center;
+  line-height: 1;
+  width: 4.5rem;
+}
+
+.wp-block-group.is-style-card {
+  background-color: var(--wp--preset--color--base);
+  border: 1px solid var(--wp--preset--color--accent-6);
+  border-radius: var(--wp--custom--radius--large);
+  padding: var(--wp--preset--spacing--40);
+}
+
+/**
+ * Full-width sections already have their own padding: when two of them
+ * follow each other, drop the block gap so no strip shows between them.
+ */
+:where(.wp-block-post-content, main, .entry-content) > .alignfull + .alignfull {
+  margin-block-start: 0;
+}
+
+/*--------------------------------------------------------------
 # Gutenberg Blocks Attributes
 --------------------------------------------------------------*/
 /*--------------------------------------------------------------

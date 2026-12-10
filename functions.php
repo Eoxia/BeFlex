@@ -197,12 +197,29 @@ add_action( 'init', 'beflex_register_block_pattern_categories', 9 );
  * @return void
  */
 function beflex_register_block_styles() {
-	register_block_style(
-		'core/post-terms',
-		array(
-			'name'  => 'pills',
-			'label' => __( 'Pills', 'beflex' ),
-		)
+	$styles = array(
+		'core/post-terms' => array(
+			'pills' => __( 'Pills', 'beflex' ),
+		),
+		'core/paragraph'  => array(
+			'eyebrow'  => __( 'Eyebrow', 'beflex' ),
+			'initials' => __( 'Initials', 'beflex' ),
+		),
+		'core/group'      => array(
+			'card' => __( 'Card', 'beflex' ),
+		),
 	);
+
+	foreach ( $styles as $block => $block_styles ) {
+		foreach ( $block_styles as $name => $label ) {
+			register_block_style(
+				$block,
+				array(
+					'name'  => $name,
+					'label' => $label,
+				)
+			);
+		}
+	}
 }
 add_action( 'init', 'beflex_register_block_styles' );

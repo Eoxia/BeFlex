@@ -69,6 +69,10 @@ Sizes with an arrow are fluid: smaller on narrow screens.
 -   **Focus** is a 2px Primary ring with a 2px offset on every interactive element.
 -   **Form fields** have a Muted border (above 3:1 against Base), 8px corners and turn Primary on focus.
 -   **Pills** (`is-style-pills`) is a block style for Post Terms, registered in `functions.php`: each term in a rounded Surface pill. The single post template uses it for tags.
+-   **Eyebrow** (`is-style-eyebrow`) is a Paragraph style: a small uppercase Primary line above a section title.
+-   **Initials** (`is-style-initials`) is a Paragraph style: two letters in a round Surface badge. Team and testimonial patterns use it instead of portraits, because the WordPress Photo Directory does not accept photos of people.
+-   **Card** (`is-style-card`) is a Group style: a Base box with a 1px Border line, large corners and inner padding. Spacing or colors set in the editor take over.
+-   Two full-width sections that follow each other touch: the block gap between them is removed, since each one has its own padding.
 
 ## Templates and parts
 
@@ -93,6 +97,25 @@ The pattern is the source of truth. Each template and part file is a one-line de
 | `header-photo` | header | `beflex/header-photo`: a cover photo with the menu and the page title |
 | `footer` | footer | `beflex/footer`: title, tagline, menu, contact details and credits on a Surface ground |
 | `single-header` | uncategorized | Kept as it is for Beflex 4.x sites that use it |
+
+## Pattern library
+
+Insertable patterns use the core categories, so they show up where users look for them. Each one is a full-width section with vertical padding of spacing 60 (80 for heroes), wide content and, for most, an eyebrow, a title and a short text above the content.
+
+| Category | Patterns |
+| --- | --- |
+| Banner | `hero-cover`, `hero-centered`, `hero-split` |
+| Call to action | `cta-centered`, `cta-banner`, `cta-image` |
+| Text, about | `text-intro`, `text-statement`, `text-steps`, `about-split`, `about-numbers` |
+| Services | `services-cards`, `services-list`, `features-grid`, `pricing-columns` |
+| Testimonials, team | `testimonials-grid`, `testimonial-large`, `team-grid` |
+| Text (FAQ) | `faq-list`, `faq-split` |
+| Contact | `contact-details`, `contact-split` |
+| Gallery, portfolio | `gallery-grid`, `gallery-offset` |
+| Posts | `posts-featured`, `posts-list`, `query-standard`, `query-background` |
+| Header, footer | `header`, `header-centered`, `header-photo`, `header-button`, `footer`, `footer-centered` |
+
+Contact patterns show contact details only: forms come from a plugin, which you insert where you need it.
 
 ## Writing patterns
 

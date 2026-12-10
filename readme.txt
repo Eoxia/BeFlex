@@ -42,6 +42,8 @@ No. Beflex does not track users, does not store any data and does not load any r
 * Compatibility: content made with Beflex 4.x keeps its colors, font sizes and fonts, and the sticky header still works.
 * Fixed: theme fonts hidden by the copy that the Font Library saves in Global Styles.
 * Documentation: DESIGN.md describes the presets, templates and how to write patterns.
+* Patterns: 28 new patterns built with core blocks: heroes, calls to action, text sections, services, features, key figures, pricing, testimonials, team, FAQ, contact, galleries, post lists, a header with a button and a centered footer.
+* Block styles: Eyebrow and Initials for paragraphs, Card for groups.
 
 = 4.2.0 =
 * License: the theme is now distributed under the GNU GPL v2 or later (previously AGPLv3).
@@ -90,4 +92,9 @@ GNU General Public License for more details.
 * assets/images/banner.jpg, Natcha Boonroj, CC0, https://wordpress.org/photos/photo/512693d15a/
 * assets/images/thumbnail.jpg, gerschacon, CC0, https://wordpress.org/photos/photo/9506aed32b/
 * assets/images/paysage.jpg, Fabián González, CC0, https://wordpress.org/photos/photo/1816b10ed2/
+* assets/images/workspace.jpg, blorjo, CC0, https://wordpress.org/photos/photo/9296aa8112/
+* assets/images/studio-wall.jpg, rashika76, CC0, https://wordpress.org/photos/photo/75969730cd/
+* assets/images/studio.jpg, Rashed Hossain, CC0, https://wordpress.org/photos/photo/6369c7ef5a/
+* assets/images/plant.jpg, Rashed Hossain, CC0, https://wordpress.org/photos/photo/4916b1a3ed/
+* assets/images/ceramics.jpg, Bigul Malayi, CC0, https://wordpress.org/photos/photo/3396b0d7a7/
 * screenshot.png, Eoxia, GPLv2 or later, own work showing the theme

@@ -33,7 +33,7 @@ msgstr "Eoxia"
 msgid "https://www.eoxia.com"
 msgstr "https://www.eoxia.com"
 
-#: functions.php
+#: functions.php patterns/services-list.php
 msgid "Design"
 msgstr "Design"
 
@@ -45,6 +45,382 @@ msgstr "Sections conçues pour le thème Beflex."
 msgid "Pills"
 msgstr "Pastilles"
 
+#: functions.php
+msgid "Eyebrow"
+msgstr "Surtitre"
+
+#: functions.php
+msgid "Initials"
+msgstr "Initiales"
+
+#: functions.php
+msgid "Card"
+msgstr "Carte"
+
+#: patterns/about-numbers.php
+msgid "In figures"
+msgstr "En chiffres"
+
+#: patterns/about-numbers.php
+msgid "Results our clients can measure"
+msgstr "Des résultats que nos clients peuvent mesurer"
+
+#: patterns/about-numbers.php patterns/about-split.php
+msgid "years of experience"
+msgstr "ans d’expérience"
+
+#: patterns/about-numbers.php patterns/about-split.php
+msgid "projects delivered"
+msgstr "projets livrés"
+
+#: patterns/about-numbers.php
+msgid "satisfied clients"
+msgstr "clients satisfaits"
+
+#: patterns/about-numbers.php
+msgid "to answer every request"
+msgstr "pour répondre à chaque demande"
+
+#: patterns/about-numbers.php
+msgctxt "Name of the key figures group"
+msgid "Key figures"
+msgstr "Chiffres clés"
+
+#: patterns/about-numbers.php patterns/about-split.php
+msgctxt "Example of a key figure: years of experience"
+msgid "12"
+msgstr "12"
+
+#: patterns/about-numbers.php patterns/about-split.php
+msgctxt "Example of a key figure: number of projects"
+msgid "150+"
+msgstr "150+"
+
+#: patterns/about-numbers.php
+msgctxt "Example of a key figure: satisfied clients"
+msgid "98%"
+msgstr "98 %"
+
+#: patterns/about-numbers.php
+msgctxt "Example of a key figure: response time"
+msgid "48h"
+msgstr "48 h"
+
+#: patterns/about-numbers.php
+msgctxt "Pattern title"
+msgid "Key figures"
+msgstr "Chiffres clés"
+
+#: patterns/about-numbers.php
+msgctxt "Pattern description"
+msgid "A title on the left and four key figures, each with a large number and a short label."
+msgstr "Un titre à gauche et quatre chiffres clés, chacun avec un grand nombre et un court libellé."
+
+#: patterns/about-numbers.php patterns/about-split.php patterns/text-steps.php
+msgctxt "Pattern keyword"
+msgid "numbers"
+msgstr "nombres"
+
+#: patterns/about-numbers.php patterns/about-split.php
+msgctxt "Pattern keyword"
+msgid "figures"
+msgstr "chiffres"
+
+#: patterns/about-numbers.php
+msgctxt "Pattern keyword"
+msgid "statistics"
+msgstr "statistiques"
+
+#: patterns/about-numbers.php
+msgctxt "Pattern keyword"
+msgid "results"
+msgstr "résultats"
+
+#: patterns/about-numbers.php patterns/about-split.php patterns/design-media-content-background.php patterns/team-grid.php patterns/text-intro.php
+msgctxt "Pattern keyword"
+msgid "about"
+msgstr "à propos"
+
+#: patterns/about-split.php patterns/text-intro.php
+msgid "About us"
+msgstr "À propos"
+
+#: patterns/about-split.php
+msgid "A small team with a big attention to detail"
+msgstr "Une petite équipe attentive au moindre détail"
+
+#: patterns/about-split.php
+msgid "Tell your story in a few lines: when you started, why, and what drives you today."
+msgstr "Racontez votre histoire en quelques lignes : quand vous avez commencé, pourquoi, et ce qui vous anime aujourd’hui."
+
+#: patterns/about-split.php
+msgid "Then say what your clients get from working with you. Concrete results speak louder than adjectives."
+msgstr "Dites ensuite ce que vos clients gagnent à travailler avec vous. Des résultats concrets parlent plus que des adjectifs."
+
+#: patterns/about-split.php
+msgctxt "Name of the about group"
+msgid "About"
+msgstr "À propos"
+
+#: patterns/about-split.php patterns/gallery-grid.php
+msgctxt "Alt text of the studio image"
+msgid "A bright studio with a large screen, lamps and pendant lights"
+msgstr "Un studio lumineux avec un grand écran, des projecteurs et des suspensions"
+
+#: patterns/about-split.php
+msgctxt "Pattern title"
+msgid "About with image and key figures"
+msgstr "À propos avec image et chiffres clés"
+
+#: patterns/about-split.php
+msgctxt "Pattern description"
+msgid "A tall image on the left. On the right, a title, two paragraphs and two key figures."
+msgstr "Une image en hauteur à gauche. À droite, un titre, deux paragraphes et deux chiffres clés."
+
+#: patterns/about-split.php patterns/design-media-content-background.php patterns/text-intro.php
+msgctxt "Pattern keyword"
+msgid "presentation"
+msgstr "présentation"
+
+#: patterns/about-split.php
+msgctxt "Pattern keyword"
+msgid "company"
+msgstr "entreprise"
+
+#: patterns/about-split.php patterns/cta-image.php patterns/design-media-content-background.php patterns/hero-split.php
+msgctxt "Pattern keyword"
+msgid "image"
+msgstr "image"
+
+#: patterns/contact-details.php patterns/contact-split.php patterns/footer.php
+msgid "Contact"
+msgstr "Contact"
+
+#: patterns/contact-details.php
+msgid "Come and see us"
+msgstr "Venez nous voir"
+
+#: patterns/contact-details.php
+msgid "We are open Monday to Friday, from 9 am to 6 pm."
+msgstr "Nous sommes ouverts du lundi au vendredi, de 9 h à 18 h."
+
+#: patterns/contact-details.php
+msgid "Address"
+msgstr "Adresse"
+
+#: patterns/contact-details.php patterns/contact-split.php patterns/footer.php
+msgid "12 Example Street<br>75000 Paris"
+msgstr "12 rue de l’Exemple<br>75000 Paris"
+
+#: patterns/contact-details.php
+msgid "Phone"
+msgstr "Téléphone"
+
+#: patterns/contact-details.php
+msgid "Email"
+msgstr "E-mail"
+
+#: patterns/contact-details.php patterns/contact-split.php
+msgctxt "Name of the contact group"
+msgid "Contact"
+msgstr "Contact"
+
+#: patterns/contact-details.php patterns/contact-split.php
+msgctxt "Example of a phone number"
+msgid "+33 1 00 00 00 00"
+msgstr "01 00 00 00 00"
+
+#: patterns/contact-details.php patterns/contact-split.php
+msgctxt "Example of an email address"
+msgid "hello@example.com"
+msgstr "bonjour@example.com"
+
+#: patterns/contact-details.php
+msgctxt "Pattern title"
+msgid "Contact details"
+msgstr "Coordonnées"
+
+#: patterns/contact-details.php
+msgctxt "Pattern description"
+msgid "A centered title and three cards with the address, the phone number and the email address."
+msgstr "Un titre centré et trois cartes avec l’adresse, le numéro de téléphone et l’adresse e-mail."
+
+#: patterns/contact-details.php patterns/contact-split.php patterns/cta-centered.php patterns/faq-split.php patterns/footer.php
+msgctxt "Pattern keyword"
+msgid "contact"
+msgstr "contact"
+
+#: patterns/contact-details.php patterns/contact-split.php
+msgctxt "Pattern keyword"
+msgid "address"
+msgstr "adresse"
+
+#: patterns/contact-details.php patterns/contact-split.php
+msgctxt "Pattern keyword"
+msgid "phone"
+msgstr "téléphone"
+
+#: patterns/contact-details.php patterns/contact-split.php
+msgctxt "Pattern keyword"
+msgid "email"
+msgstr "e-mail"
+
+#: patterns/contact-details.php
+msgctxt "Pattern keyword"
+msgid "hours"
+msgstr "horaires"
+
+#: patterns/contact-details.php
+msgctxt "Pattern keyword"
+msgid "location"
+msgstr "localisation"
+
+#: patterns/contact-split.php patterns/cta-banner.php
+msgid "Let’s talk about your project"
+msgstr "Parlons de votre projet"
+
+#: patterns/contact-split.php
+msgid "Call us, write to us or drop by the office. We answer every message within two working days."
+msgstr "Appelez-nous, écrivez-nous ou passez au bureau. Nous répondons à chaque message sous deux jours ouvrés."
+
+#: patterns/contact-split.php
+msgid "Contact details"
+msgstr "Coordonnées"
+
+#: patterns/contact-split.php
+msgid "Opening hours"
+msgstr "Horaires d’ouverture"
+
+#: patterns/contact-split.php
+msgid "Monday to Friday: 9 am – 6 pm<br>Saturday: 10 am – 1 pm<br>Sunday: closed"
+msgstr "Du lundi au vendredi : 9 h – 18 h<br>Samedi : 10 h – 13 h<br>Dimanche : fermé"
+
+#: patterns/contact-split.php
+msgctxt "Pattern title"
+msgid "Contact with opening hours"
+msgstr "Contact avec horaires d’ouverture"
+
+#: patterns/contact-split.php
+msgctxt "Pattern description"
+msgid "A title and a text on the left. On the right, the contact details and the opening hours, in a light box."
+msgstr "Un titre et un texte à gauche. À droite, les coordonnées et les horaires d’ouverture, dans un encadré clair."
+
+#: patterns/contact-split.php
+msgctxt "Pattern keyword"
+msgid "opening hours"
+msgstr "horaires d’ouverture"
+
+#: patterns/contact-split.php
+msgctxt "Pattern keyword"
+msgid "schedule"
+msgstr "horaires"
+
+#: patterns/cta-banner.php
+msgid "A first call is free and without commitment. We help you see what you really need."
+msgstr "Un premier échange est gratuit et sans engagement. Nous vous aidons à voir ce dont vous avez vraiment besoin."
+
+#: patterns/cta-banner.php
+msgid "Book a call"
+msgstr "Prendre rendez-vous"
+
+#: patterns/cta-banner.php
+msgid "See our work"
+msgstr "Voir nos réalisations"
+
+#: patterns/cta-banner.php patterns/cta-centered.php patterns/cta-image.php
+msgctxt "Name of the call to action group"
+msgid "Call to action"
+msgstr "Appel à l’action"
+
+#: patterns/cta-banner.php
+msgctxt "Pattern title"
+msgid "Call to action banner"
+msgstr "Bandeau d’appel à l’action"
+
+#: patterns/cta-banner.php
+msgctxt "Pattern description"
+msgid "A light box with rounded corners. A title and a short text on the left, two buttons on the right."
+msgstr "Un encadré clair aux coins arrondis. Un titre et un court texte à gauche, deux boutons à droite."
+
+#: patterns/cta-banner.php patterns/cta-centered.php patterns/cta-image.php patterns/header-button.php
+msgctxt "Pattern keyword"
+msgid "call to action"
+msgstr "appel à l’action"
+
+#: patterns/cta-banner.php patterns/cta-centered.php patterns/cta-image.php
+msgctxt "Pattern keyword"
+msgid "cta"
+msgstr "cta"
+
+#: patterns/cta-banner.php patterns/header-photo.php patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php
+msgctxt "Pattern keyword"
+msgid "banner"
+msgstr "bandeau"
+
+#: patterns/cta-banner.php patterns/cta-centered.php patterns/cta-image.php patterns/header-button.php
+msgctxt "Pattern keyword"
+msgid "button"
+msgstr "bouton"
+
+#: patterns/cta-banner.php
+msgctxt "Pattern keyword"
+msgid "newsletter"
+msgstr "lettre d’information"
+
+#: patterns/cta-centered.php
+msgid "Ready to start your project?"
+msgstr "Prêt à lancer votre projet ?"
+
+#: patterns/cta-centered.php
+msgid "Tell us about your needs. We answer every message within two working days."
+msgstr "Parlez-nous de vos besoins. Nous répondons à chaque message sous deux jours ouvrés."
+
+#: patterns/cta-centered.php patterns/faq-split.php patterns/header-button.php
+msgid "Contact us"
+msgstr "Nous contacter"
+
+#: patterns/cta-centered.php
+msgctxt "Pattern title"
+msgid "Centered call to action on a dark background"
+msgstr "Appel à l’action centré sur fond sombre"
+
+#: patterns/cta-centered.php
+msgctxt "Pattern description"
+msgid "A full-width dark section with a centered title, a short text and a button."
+msgstr "Une section sombre pleine largeur avec un titre centré, un court texte et un bouton."
+
+#: patterns/cta-centered.php
+msgctxt "Pattern keyword"
+msgid "dark"
+msgstr "sombre"
+
+#: patterns/cta-image.php
+msgid "Grow your business with a site that works"
+msgstr "Développez votre activité avec un site qui fonctionne"
+
+#: patterns/cta-image.php
+msgid "Simple to update, fast to load and easy to find. Let’s build it together."
+msgstr "Simple à mettre à jour, rapide à charger et facile à trouver. Construisons-le ensemble."
+
+#: patterns/cta-image.php
+msgid "Get a quote"
+msgstr "Demander un devis"
+
+#: patterns/cta-image.php
+msgctxt "Pattern title"
+msgid "Call to action on an image"
+msgstr "Appel à l’action sur une image"
+
+#: patterns/cta-image.php
+msgctxt "Pattern description"
+msgid "A wide image with rounded corners and a dark overlay. A centered title, a short text and a button sit on top."
+msgstr "Une image large aux coins arrondis avec un voile sombre. Un titre centré, un court texte et un bouton sont placés dessus."
+
+#: patterns/cta-image.php patterns/header-photo.php patterns/hero-cover.php patterns/query-background.php
+msgctxt "Pattern keyword"
+msgid "cover"
+msgstr "bannière"
+
 #: patterns/design-columns-media.php
 msgid "Simple"
 msgstr "Simple"
@@ -53,7 +429,7 @@ msgstr "Simple"
 msgid "Describe one of your services or one of your strengths in a few words."
 msgstr "Décrivez en quelques mots l’un de vos services ou l’un de vos points forts."
 
-#: patterns/design-columns-media.php patterns/design-media-content-background.php
+#: patterns/design-columns-media.php patterns/design-media-content-background.php patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php patterns/services-cards.php
 msgid "Learn more"
 msgstr "En savoir plus"
 
@@ -85,22 +461,22 @@ msgctxt "Pattern description"
 msgid "Three columns side by side. Each one has a round image, a title, a short text and a link button."
 msgstr "Trois colonnes côte à côte. Chacune contient une image ronde, un titre, un court texte et un bouton."
 
-#: patterns/design-columns-media.php
+#: patterns/design-columns-media.php patterns/faq-split.php patterns/gallery-offset.php patterns/hero-split.php patterns/services-cards.php patterns/services-list.php patterns/text-intro.php
 msgctxt "Pattern keyword"
 msgid "columns"
 msgstr "colonnes"
 
-#: patterns/design-columns-media.php
+#: patterns/design-columns-media.php patterns/features-grid.php patterns/services-cards.php patterns/services-list.php
 msgctxt "Pattern keyword"
 msgid "features"
 msgstr "atouts"
 
-#: patterns/design-columns-media.php
+#: patterns/design-columns-media.php patterns/services-cards.php patterns/services-list.php
 msgctxt "Pattern keyword"
 msgid "services"
 msgstr "services"
 
-#: patterns/design-columns-media.php
+#: patterns/design-columns-media.php patterns/gallery-grid.php patterns/gallery-offset.php
 msgctxt "Pattern keyword"
 msgid "images"
 msgstr "images"
@@ -113,7 +489,7 @@ msgstr "Un titre clair pour votre section"
 msgid "Introduce your company, a product or a project. Keep it short: two or three sentences are enough to make people want to know more."
 msgstr "Présentez votre entreprise, un produit ou un projet. Restez bref : deux ou trois phrases suffisent pour donner envie d’en savoir plus."
 
-#: patterns/design-media-content-background.php
+#: patterns/design-media-content-background.php patterns/gallery-grid.php
 msgctxt "Alt text of the landscape image"
 msgid "Hills at sunset"
 msgstr "Collines au coucher du soleil"
@@ -133,52 +509,266 @@ msgctxt "Pattern keyword"
 msgid "media"
 msgstr "média"
 
-#: patterns/design-media-content-background.php
-msgctxt "Pattern keyword"
-msgid "image"
-msgstr "image"
-
-#: patterns/design-media-content-background.php
+#: patterns/design-media-content-background.php patterns/hero-centered.php patterns/text-intro.php
 msgctxt "Pattern keyword"
 msgid "text"
 msgstr "texte"
 
-#: patterns/design-media-content-background.php
+#: patterns/faq-list.php
+msgid "FAQ"
+msgstr "FAQ"
+
+#: patterns/faq-list.php
+msgid "Frequently asked questions"
+msgstr "Questions fréquentes"
+
+#: patterns/faq-list.php patterns/faq-split.php
+msgid "How long does it take to build a site?"
+msgstr "Combien de temps faut-il pour créer un site ?"
+
+#: patterns/faq-list.php patterns/faq-split.php
+msgid "Most sites are ready in four to eight weeks, depending on the number of pages and how quickly the content is ready."
+msgstr "La plupart des sites sont prêts en quatre à huit semaines, selon le nombre de pages et la rapidité avec laquelle les contenus sont prêts."
+
+#: patterns/faq-list.php patterns/faq-split.php
+msgid "Can I update the site myself?"
+msgstr "Puis-je mettre à jour le site moi-même ?"
+
+#: patterns/faq-list.php patterns/faq-split.php
+msgid "Yes. The site is built with blocks, and we show you how to edit your pages, add news and change images."
+msgstr "Oui. Le site est construit avec des blocs, et nous vous montrons comment modifier vos pages, ajouter des actualités et changer les images."
+
+#: patterns/faq-list.php patterns/faq-split.php
+msgid "Who hosts the site?"
+msgstr "Qui héberge le site ?"
+
+#: patterns/faq-list.php patterns/faq-split.php
+msgid "You choose. We can recommend a host, set everything up, or work with the one you already have."
+msgstr "C’est vous qui choisissez. Nous pouvons vous conseiller un hébergeur, tout installer, ou travailler avec celui que vous avez déjà."
+
+#: patterns/faq-list.php patterns/faq-split.php
+msgid "What happens after the launch?"
+msgstr "Que se passe-t-il après la mise en ligne ?"
+
+#: patterns/faq-list.php patterns/faq-split.php
+msgid "We stay available for questions, updates and new features. A maintenance plan is optional."
+msgstr "Nous restons disponibles pour vos questions, les mises à jour et les nouvelles fonctionnalités. Un contrat de maintenance est optionnel."
+
+#: patterns/faq-list.php
+msgid "How much does it cost?"
+msgstr "Combien ça coûte ?"
+
+#: patterns/faq-list.php
+msgid "It depends on what you need. Tell us about your project and we send you a clear quote, free of charge."
+msgstr "Cela dépend de vos besoins. Parlez-nous de votre projet et nous vous envoyons un devis clair, gratuitement."
+
+#: patterns/faq-list.php patterns/faq-split.php
+msgctxt "Name of the frequently asked questions group"
+msgid "FAQ"
+msgstr "FAQ"
+
+#: patterns/faq-list.php
+msgctxt "Pattern title"
+msgid "Frequently asked questions"
+msgstr "Questions fréquentes"
+
+#: patterns/faq-list.php
+msgctxt "Pattern description"
+msgid "A centered title and five questions. Each answer opens when the question is clicked."
+msgstr "Un titre centré et cinq questions. Chaque réponse s’ouvre au clic sur la question."
+
+#: patterns/faq-list.php patterns/faq-split.php
 msgctxt "Pattern keyword"
-msgid "about"
-msgstr "à propos"
+msgid "faq"
+msgstr "faq"
 
-#: patterns/design-media-content-background.php
+#: patterns/faq-list.php patterns/faq-split.php
 msgctxt "Pattern keyword"
-msgid "presentation"
-msgstr "présentation"
+msgid "questions"
+msgstr "questions"
 
-#: patterns/footer.php
-msgid "Links"
-msgstr "Liens"
+#: patterns/faq-list.php patterns/faq-split.php
+msgctxt "Pattern keyword"
+msgid "answers"
+msgstr "réponses"
 
-#: patterns/footer.php
-msgid "Contact"
-msgstr "Contact"
+#: patterns/faq-list.php patterns/faq-split.php
+msgctxt "Pattern keyword"
+msgid "help"
+msgstr "aide"
 
-#: patterns/footer.php
-msgid "12 Example Street<br>75000 Paris"
-msgstr "12 rue de l’Exemple<br>75000 Paris"
+#: patterns/faq-list.php
+msgctxt "Pattern keyword"
+msgid "accordion"
+msgstr "accordéon"
+
+#: patterns/faq-list.php
+msgctxt "Pattern keyword"
+msgid "details"
+msgstr "détails"
+
+#: patterns/faq-split.php
+msgid "Any questions?"
+msgstr "Des questions ?"
+
+#: patterns/faq-split.php
+msgid "Here are the questions we hear most often. Can’t find your answer? Write to us."
+msgstr "Voici les questions que l’on nous pose le plus souvent. Vous ne trouvez pas votre réponse ? Écrivez-nous."
+
+#: patterns/faq-split.php
+msgctxt "Pattern title"
+msgid "Questions beside a title"
+msgstr "Questions à côté d’un titre"
+
+#: patterns/faq-split.php
+msgctxt "Pattern description"
+msgid "A title, a text and a contact button on the left, and four questions that open on click on the right."
+msgstr "Un titre, un texte et un bouton de contact à gauche, et quatre questions qui s’ouvrent au clic à droite."
+
+#: patterns/features-grid.php
+msgid "Why us"
+msgstr "Pourquoi nous"
+
+#: patterns/features-grid.php
+msgid "Six good reasons to work with us"
+msgstr "Six bonnes raisons de travailler avec nous"
+
+#: patterns/features-grid.php
+msgid "Fast"
+msgstr "Rapide"
+
+#: patterns/features-grid.php
+msgid "Light pages that load quickly, even on a mobile connection."
+msgstr "Des pages légères qui se chargent vite, même en connexion mobile."
+
+#: patterns/features-grid.php
+msgid "Accessible"
+msgstr "Accessible"
+
+#: patterns/features-grid.php
+msgid "Readable contrasts and clear navigation, for every visitor."
+msgstr "Des contrastes lisibles et une navigation claire, pour tous les visiteurs."
+
+#: patterns/features-grid.php
+msgid "Easy to update"
+msgstr "Facile à mettre à jour"
+
+#: patterns/features-grid.php
+msgid "Edit your pages with blocks, without touching a line of code."
+msgstr "Modifiez vos pages avec des blocs, sans toucher à une ligne de code."
+
+#: patterns/features-grid.php
+msgid "Secure"
+msgstr "Sécurisé"
+
+#: patterns/features-grid.php
+msgid "Regular updates and backups keep your site safe."
+msgstr "Des mises à jour et des sauvegardes régulières protègent votre site."
+
+#: patterns/features-grid.php
+msgid "Found on search engines"
+msgstr "Visible sur les moteurs de recherche"
+
+#: patterns/features-grid.php
+msgid "A clean structure that search engines understand."
+msgstr "Une structure propre que les moteurs de recherche comprennent."
+
+#: patterns/features-grid.php
+msgid "Close to you"
+msgstr "Proche de vous"
+
+#: patterns/features-grid.php
+msgid "One contact person who knows your project and answers quickly."
+msgstr "Un interlocuteur unique qui connaît votre projet et répond vite."
+
+#: patterns/features-grid.php
+msgctxt "Name of the features group"
+msgid "Features"
+msgstr "Points forts"
+
+#: patterns/features-grid.php
+msgctxt "Pattern title"
+msgid "Grid of six features"
+msgstr "Grille de six points forts"
+
+#: patterns/features-grid.php
+msgctxt "Pattern description"
+msgid "A centered title above a grid of six short features, each with a title and a sentence."
+msgstr "Un titre centré au-dessus d’une grille de six points forts, chacun avec un titre et une phrase."
+
+#: patterns/features-grid.php
+msgctxt "Pattern keyword"
+msgid "benefits"
+msgstr "bénéfices"
+
+#: patterns/features-grid.php patterns/gallery-grid.php
+msgctxt "Pattern keyword"
+msgid "grid"
+msgstr "grille"
+
+#: patterns/features-grid.php
+msgctxt "Pattern keyword"
+msgid "advantages"
+msgstr "avantages"
+
+#: patterns/features-grid.php
+msgctxt "Pattern keyword"
+msgid "reasons"
+msgstr "raisons"
 
 #. translators: %s: WordPress link.
-#: patterns/footer.php
+#: patterns/footer-centered.php patterns/footer.php
 msgid "Designed with %s"
 msgstr "Conçu avec %s"
 
 #. translators: %s: WordPress link.
-#: patterns/footer.php
+#: patterns/footer-centered.php patterns/footer.php
 msgid "https://wordpress.org"
 msgstr "https://fr.wordpress.org"
 
-#: patterns/footer.php
+#: patterns/footer-centered.php patterns/footer.php
 msgctxt "Name of the footer group"
 msgid "Footer"
 msgstr "Pied de page"
+
+#: patterns/footer-centered.php
+msgctxt "Pattern title"
+msgid "Centered footer"
+msgstr "Pied de page centré"
+
+#: patterns/footer-centered.php
+msgctxt "Pattern description"
+msgid "A simple footer with the site title, the navigation menu and the credit, all centered."
+msgstr "Un pied de page simple avec le titre du site, le menu de navigation et la mention, le tout centré."
+
+#: patterns/footer-centered.php patterns/footer.php
+msgctxt "Pattern keyword"
+msgid "footer"
+msgstr "pied de page"
+
+#: patterns/footer-centered.php patterns/header-centered.php patterns/hero-centered.php patterns/testimonial-large.php patterns/text-statement.php
+msgctxt "Pattern keyword"
+msgid "centered"
+msgstr "centré"
+
+#: patterns/footer-centered.php patterns/footer.php patterns/header-button.php patterns/header-centered.php patterns/header.php
+msgctxt "Pattern keyword"
+msgid "navigation"
+msgstr "navigation"
+
+#: patterns/footer-centered.php
+msgctxt "Pattern keyword"
+msgid "simple"
+msgstr "simple"
+
+#: patterns/footer-centered.php
+msgctxt "Pattern keyword"
+msgid "minimal"
+msgstr "minimal"
+
+#: patterns/footer.php
+msgid "Links"
+msgstr "Liens"
 
 #: patterns/footer.php
 msgctxt "Pattern title"
@@ -192,28 +782,116 @@ msgstr "Le pied de page par défaut, sur un fond clair. Il contient le titre et 
 
 #: patterns/footer.php
 msgctxt "Pattern keyword"
-msgid "footer"
-msgstr "pied de page"
-
-#: patterns/footer.php patterns/header-centered.php patterns/header.php
-msgctxt "Pattern keyword"
-msgid "navigation"
-msgstr "navigation"
-
-#: patterns/footer.php
-msgctxt "Pattern keyword"
-msgid "contact"
-msgstr "contact"
-
-#: patterns/footer.php
-msgctxt "Pattern keyword"
 msgid "credits"
 msgstr "crédits"
 
-#: patterns/header-centered.php patterns/header.php
+#: patterns/gallery-grid.php
+msgid "Portfolio"
+msgstr "Réalisations"
+
+#: patterns/gallery-grid.php
+msgid "A look at our work"
+msgstr "Un aperçu de nos réalisations"
+
+#: patterns/gallery-grid.php patterns/gallery-offset.php
+msgctxt "Name of the gallery group"
+msgid "Gallery"
+msgstr "Galerie"
+
+#: patterns/gallery-grid.php patterns/hero-cover.php
+msgctxt "Alt text of the workspace image"
+msgid "A bright open workspace with plants"
+msgstr "Un espace de travail ouvert et lumineux avec des plantes"
+
+#: patterns/gallery-grid.php patterns/gallery-offset.php
+msgctxt "Alt text of the ceramics image"
+msgid "Rows of white ribbed ceramic pots"
+msgstr "Des rangées de pots en céramique blanche striée"
+
+#: patterns/gallery-grid.php patterns/gallery-offset.php
+msgctxt "Alt text of the plant image"
+msgid "A green leafy plant in a pot"
+msgstr "Une plante verte feuillue en pot"
+
+#: patterns/gallery-grid.php patterns/gallery-offset.php patterns/hero-split.php
+msgctxt "Alt text of the studio wall image"
+msgid "A creative corner with a lamp, plants and drawings pinned on a white wall"
+msgstr "Un coin créatif avec une lampe, des plantes et des dessins épinglés sur un mur blanc"
+
+#: patterns/gallery-grid.php
+msgctxt "Pattern title"
+msgid "Image gallery"
+msgstr "Galerie d’images"
+
+#: patterns/gallery-grid.php
+msgctxt "Pattern description"
+msgid "A title and a wide gallery of six images in three columns, cropped to the same size."
+msgstr "Un titre et une large galerie de six images sur trois colonnes, recadrées à la même taille."
+
+#: patterns/gallery-grid.php patterns/gallery-offset.php
+msgctxt "Pattern keyword"
+msgid "gallery"
+msgstr "galerie"
+
+#: patterns/gallery-grid.php patterns/gallery-offset.php
+msgctxt "Pattern keyword"
+msgid "photos"
+msgstr "photos"
+
+#: patterns/gallery-grid.php
+msgctxt "Pattern keyword"
+msgid "portfolio"
+msgstr "réalisations"
+
+#: patterns/gallery-offset.php
+msgctxt "Pattern title"
+msgid "Offset images"
+msgstr "Images décalées"
+
+#: patterns/gallery-offset.php
+msgctxt "Pattern description"
+msgid "Three tall images with rounded corners in a wide row. The middle one sits lower, for a lighter look."
+msgstr "Trois images en hauteur aux coins arrondis sur une large rangée. Celle du milieu est plus basse, pour un rendu plus léger."
+
+#: patterns/gallery-offset.php
+msgctxt "Pattern keyword"
+msgid "offset"
+msgstr "décalé"
+
+#: patterns/gallery-offset.php
+msgctxt "Pattern keyword"
+msgid "mosaic"
+msgstr "mosaïque"
+
+#: patterns/header-button.php patterns/header-centered.php patterns/header.php
 msgctxt "Name of the header group"
 msgid "Header"
 msgstr "En-tête"
+
+#: patterns/header-button.php
+msgctxt "Pattern title"
+msgid "Header with a button"
+msgstr "En-tête avec un bouton"
+
+#: patterns/header-button.php
+msgctxt "Pattern description"
+msgid "The site logo and title on the left, the navigation menu and a contact button on the right."
+msgstr "Le logo et le titre du site à gauche, le menu de navigation et un bouton de contact à droite."
+
+#: patterns/header-button.php patterns/header-centered.php patterns/header-photo.php patterns/header.php
+msgctxt "Pattern keyword"
+msgid "header"
+msgstr "en-tête"
+
+#: patterns/header-button.php patterns/header-centered.php patterns/header.php
+msgctxt "Pattern keyword"
+msgid "menu"
+msgstr "menu"
+
+#: patterns/header-button.php patterns/header-centered.php patterns/header.php
+msgctxt "Pattern keyword"
+msgid "logo"
+msgstr "logo"
 
 #: patterns/header-centered.php
 msgctxt "Pattern title"
@@ -225,26 +903,6 @@ msgctxt "Pattern description"
 msgid "A centered site header. The site logo and title sit above the navigation menu."
 msgstr "Un en-tête centré. Le logo et le titre du site sont placés au-dessus du menu de navigation."
 
-#: patterns/header-centered.php patterns/header-photo.php patterns/header.php
-msgctxt "Pattern keyword"
-msgid "header"
-msgstr "en-tête"
-
-#: patterns/header-centered.php patterns/header.php
-msgctxt "Pattern keyword"
-msgid "menu"
-msgstr "menu"
-
-#: patterns/header-centered.php patterns/header.php
-msgctxt "Pattern keyword"
-msgid "logo"
-msgstr "logo"
-
-#: patterns/header-centered.php
-msgctxt "Pattern keyword"
-msgid "centered"
-msgstr "centré"
-
 #: patterns/header-photo.php
 msgctxt "Pattern title"
 msgid "Header with photo"
@@ -255,22 +913,12 @@ msgctxt "Pattern description"
 msgid "A large header on a background photo. The site title and the navigation menu sit on top of the photo, above the title of the page."
 msgstr "Un grand en-tête sur une photo de fond. Le titre du site et le menu de navigation sont posés sur la photo, au-dessus du titre de la page."
 
-#: patterns/header-photo.php patterns/query-background.php
-msgctxt "Pattern keyword"
-msgid "cover"
-msgstr "bannière"
-
-#: patterns/header-photo.php
-msgctxt "Pattern keyword"
-msgid "banner"
-msgstr "bandeau"
-
 #: patterns/header-photo.php
 msgctxt "Pattern keyword"
 msgid "photo"
 msgstr "photo"
 
-#: patterns/header-photo.php
+#: patterns/header-photo.php patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php
 msgctxt "Pattern keyword"
 msgid "hero"
 msgstr "accroche"
@@ -284,6 +932,67 @@ msgstr "En-tête"
 msgctxt "Pattern description"
 msgid "The default site header. It has the site logo and title on the left and the navigation menu on the right."
 msgstr "L’en-tête par défaut. Le logo et le titre du site sont à gauche, le menu de navigation à droite."
+
+#: patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php
+msgid "Welcome"
+msgstr "Bienvenue"
+
+#: patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php
+msgid "A clear promise in a few words"
+msgstr "Une promesse claire en quelques mots"
+
+#: patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php
+msgid "Say who you are, what you do and for whom. One or two sentences are enough to make visitors want to scroll down."
+msgstr "Dites qui vous êtes, ce que vous faites et pour qui. Une ou deux phrases suffisent pour donner envie de lire la suite."
+
+#: patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php
+msgid "Get started"
+msgstr "Commencer"
+
+#: patterns/hero-centered.php patterns/hero-split.php
+msgctxt "Name of the hero group"
+msgid "Hero"
+msgstr "Bannière"
+
+#: patterns/hero-centered.php
+msgctxt "Pattern title"
+msgid "Centered hero"
+msgstr "Bannière centrée"
+
+#: patterns/hero-centered.php
+msgctxt "Pattern description"
+msgid "A text-only introduction centered on a light surface: a short label, a large title, an introduction and two buttons."
+msgstr "Une introduction en texte seul, centrée sur un fond clair : un surtitre, un grand titre, une introduction et deux boutons."
+
+#: patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php patterns/text-intro.php
+msgctxt "Pattern keyword"
+msgid "introduction"
+msgstr "introduction"
+
+#: patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php
+msgctxt "Pattern keyword"
+msgid "home"
+msgstr "accueil"
+
+#: patterns/hero-cover.php
+msgctxt "Pattern title"
+msgid "Hero with a background image"
+msgstr "Bannière avec image de fond"
+
+#: patterns/hero-cover.php
+msgctxt "Pattern description"
+msgid "A full-width image with a dark overlay. A short label, a large title, an introduction and two buttons sit on the left."
+msgstr "Une image pleine largeur avec un voile sombre. Un surtitre, un grand titre, une introduction et deux boutons sont placés à gauche."
+
+#: patterns/hero-split.php
+msgctxt "Pattern title"
+msgid "Hero with text and image side by side"
+msgstr "Bannière avec texte et image côte à côte"
+
+#: patterns/hero-split.php
+msgctxt "Pattern description"
+msgid "An introduction on the left with a short label, a large title, a text and two buttons, and a tall image with rounded corners on the right."
+msgstr "Une introduction à gauche avec un surtitre, un grand titre, un texte et deux boutons, et une image en hauteur aux coins arrondis à droite."
 
 #: patterns/hidden-404.php
 msgid "Error 404"
@@ -439,6 +1148,215 @@ msgctxt "Pattern description"
 msgid "The content of the single post template. It shows the category, title, date and author, the featured image, the content, the tags, links to the previous and next posts, and the comments."
 msgstr "Le contenu du modèle d’article. Il affiche la catégorie, le titre, la date et l’auteur, l’image mise en avant, le contenu, les étiquettes, les liens vers les articles précédent et suivant, et les commentaires."
 
+#: patterns/posts-featured.php patterns/posts-list.php
+msgctxt "Name of the latest posts group"
+msgid "Latest posts"
+msgstr "Derniers articles"
+
+#: patterns/posts-featured.php
+msgctxt "Pattern title"
+msgid "Featured post and latest posts"
+msgstr "Article à la une et derniers articles"
+
+#: patterns/posts-featured.php
+msgctxt "Pattern description"
+msgid "The latest post shown large, with its image beside the title and the excerpt, followed by the next three posts in a row of cards."
+msgstr "Le dernier article en grand, avec son image à côté du titre et de l’extrait, suivi des trois articles suivants en cartes."
+
+#: patterns/posts-featured.php patterns/posts-list.php patterns/query-background.php patterns/query-standard.php
+msgctxt "Pattern keyword"
+msgid "posts"
+msgstr "articles"
+
+#: patterns/posts-featured.php patterns/posts-list.php patterns/query-background.php patterns/query-standard.php
+msgctxt "Pattern keyword"
+msgid "blog"
+msgstr "blog"
+
+#: patterns/posts-featured.php patterns/posts-list.php patterns/query-background.php patterns/query-standard.php
+msgctxt "Pattern keyword"
+msgid "news"
+msgstr "actualités"
+
+#: patterns/posts-featured.php
+msgctxt "Pattern keyword"
+msgid "featured"
+msgstr "à la une"
+
+#: patterns/posts-featured.php patterns/posts-list.php patterns/query-background.php patterns/query-standard.php
+msgctxt "Pattern keyword"
+msgid "latest"
+msgstr "derniers"
+
+#: patterns/posts-featured.php
+msgctxt "Pattern keyword"
+msgid "magazine"
+msgstr "magazine"
+
+#: patterns/posts-list.php
+msgid "Latest news"
+msgstr "Dernières actualités"
+
+#: patterns/posts-list.php
+msgid "All posts"
+msgstr "Tous les articles"
+
+#: patterns/posts-list.php
+msgctxt "Pattern title"
+msgid "List of latest posts"
+msgstr "Liste des derniers articles"
+
+#: patterns/posts-list.php
+msgctxt "Pattern description"
+msgid "A title with a link to the blog, and the five latest posts in a compact list: the title on the left and the date on the right."
+msgstr "Un titre avec un lien vers le blog, et les cinq derniers articles en liste compacte : le titre à gauche et la date à droite."
+
+#: patterns/posts-list.php patterns/services-list.php
+msgctxt "Pattern keyword"
+msgid "list"
+msgstr "liste"
+
+#: patterns/posts-list.php
+msgctxt "Pattern keyword"
+msgid "compact"
+msgstr "compact"
+
+#: patterns/pricing-columns.php
+msgid "Pricing"
+msgstr "Tarifs"
+
+#: patterns/pricing-columns.php
+msgid "Simple and transparent prices"
+msgstr "Des tarifs simples et transparents"
+
+#: patterns/pricing-columns.php
+msgid "No hidden fees. Change plan or stop at any time."
+msgstr "Aucun frais caché. Changez de formule ou arrêtez à tout moment."
+
+#: patterns/pricing-columns.php
+msgid "Starter"
+msgstr "Essentiel"
+
+#: patterns/pricing-columns.php
+msgid "per month, for a simple showcase site."
+msgstr "par mois, pour un site vitrine simple."
+
+#: patterns/pricing-columns.php
+msgid "Up to five pages"
+msgstr "Jusqu’à cinq pages"
+
+#: patterns/pricing-columns.php
+msgid "Hosting and updates"
+msgstr "Hébergement et mises à jour"
+
+#: patterns/pricing-columns.php
+msgid "Email support"
+msgstr "Assistance par e-mail"
+
+#: patterns/pricing-columns.php
+msgid "Choose this plan"
+msgstr "Choisir cette formule"
+
+#: patterns/pricing-columns.php
+msgid "Business"
+msgstr "Pro"
+
+#: patterns/pricing-columns.php
+msgid "per month, for a site that grows with you."
+msgstr "par mois, pour un site qui grandit avec vous."
+
+#: patterns/pricing-columns.php
+msgid "Unlimited pages and blog"
+msgstr "Pages et blog illimités"
+
+#: patterns/pricing-columns.php
+msgid "Hosting, updates and backups"
+msgstr "Hébergement, mises à jour et sauvegardes"
+
+#: patterns/pricing-columns.php
+msgid "Phone and email support"
+msgstr "Assistance par téléphone et e-mail"
+
+#: patterns/pricing-columns.php
+msgid "Shop"
+msgstr "Boutique"
+
+#: patterns/pricing-columns.php
+msgid "per month, to sell your products online."
+msgstr "par mois, pour vendre vos produits en ligne."
+
+#: patterns/pricing-columns.php
+msgid "Everything in Business"
+msgstr "Tout ce qui est inclus dans Pro"
+
+#: patterns/pricing-columns.php
+msgid "Product catalog and cart"
+msgstr "Catalogue produits et panier"
+
+#: patterns/pricing-columns.php
+msgid "Secure online payment"
+msgstr "Paiement en ligne sécurisé"
+
+#: patterns/pricing-columns.php
+msgctxt "Name of the pricing group"
+msgid "Pricing"
+msgstr "Tarifs"
+
+#: patterns/pricing-columns.php
+msgctxt "Example of a monthly price"
+msgid "€19"
+msgstr "19 €"
+
+#: patterns/pricing-columns.php
+msgctxt "Example of a monthly price"
+msgid "€49"
+msgstr "49 €"
+
+#: patterns/pricing-columns.php
+msgctxt "Example of a monthly price"
+msgid "€89"
+msgstr "89 €"
+
+#: patterns/pricing-columns.php
+msgctxt "Pattern title"
+msgid "Three pricing plans"
+msgstr "Trois formules tarifaires"
+
+#: patterns/pricing-columns.php
+msgctxt "Pattern description"
+msgid "A centered title and three plans side by side. Each plan has a name, a price, a short text, a list of features and a button. The middle plan stands out on a dark background."
+msgstr "Un titre centré et trois formules côte à côte. Chaque formule a un nom, un prix, un court texte, une liste de prestations et un bouton. Celle du milieu ressort sur un fond sombre."
+
+#: patterns/pricing-columns.php
+msgctxt "Pattern keyword"
+msgid "pricing"
+msgstr "tarifs"
+
+#: patterns/pricing-columns.php
+msgctxt "Pattern keyword"
+msgid "plans"
+msgstr "formules"
+
+#: patterns/pricing-columns.php
+msgctxt "Pattern keyword"
+msgid "prices"
+msgstr "prix"
+
+#: patterns/pricing-columns.php patterns/services-cards.php patterns/services-list.php
+msgctxt "Pattern keyword"
+msgid "offers"
+msgstr "offres"
+
+#: patterns/pricing-columns.php
+msgctxt "Pattern keyword"
+msgid "subscription"
+msgstr "abonnement"
+
+#: patterns/pricing-columns.php
+msgctxt "Pattern keyword"
+msgid "packages"
+msgstr "forfaits"
+
 #: patterns/query-background.php
 msgctxt "Pattern title"
 msgid "Latest posts on their images"
@@ -449,26 +1367,6 @@ msgctxt "Pattern description"
 msgid "The two latest posts side by side, each one written on its featured image."
 msgstr "Les deux derniers articles côte à côte, chacun écrit sur son image mise en avant."
 
-#: patterns/query-background.php patterns/query-standard.php
-msgctxt "Pattern keyword"
-msgid "posts"
-msgstr "articles"
-
-#: patterns/query-background.php patterns/query-standard.php
-msgctxt "Pattern keyword"
-msgid "blog"
-msgstr "blog"
-
-#: patterns/query-background.php patterns/query-standard.php
-msgctxt "Pattern keyword"
-msgid "news"
-msgstr "actualités"
-
-#: patterns/query-background.php patterns/query-standard.php
-msgctxt "Pattern keyword"
-msgid "latest"
-msgstr "derniers"
-
 #: patterns/query-standard.php
 msgctxt "Pattern title"
 msgid "Latest posts"
@@ -478,6 +1376,490 @@ msgstr "Derniers articles"
 msgctxt "Pattern description"
 msgid "The three latest posts in a row of cards. Each card has the featured image, the date, the title and the excerpt."
 msgstr "Les trois derniers articles sur une ligne de cartes. Chaque carte contient l’image mise en avant, la date, le titre et l’extrait."
+
+#: patterns/services-cards.php patterns/services-list.php
+msgid "Services"
+msgstr "Services"
+
+#: patterns/services-cards.php
+msgid "What we can do for you"
+msgstr "Ce que nous pouvons faire pour vous"
+
+#: patterns/services-cards.php
+msgid "Three ways to work together, from a simple showcase site to a complete online shop."
+msgstr "Trois façons de travailler ensemble, du simple site vitrine à la boutique en ligne complète."
+
+#: patterns/services-cards.php
+msgid "Showcase website"
+msgstr "Site vitrine"
+
+#: patterns/services-cards.php
+msgid "A few clear pages to present your business, your team and how to reach you."
+msgstr "Quelques pages claires pour présenter votre activité, votre équipe et comment vous joindre."
+
+#: patterns/services-cards.php
+msgid "Blog and content"
+msgstr "Blog et contenus"
+
+#: patterns/services-cards.php
+msgid "Share news and advice regularly to be found on search engines and build trust."
+msgstr "Publiez régulièrement actualités et conseils pour être trouvé sur les moteurs de recherche et gagner la confiance."
+
+#: patterns/services-cards.php
+msgid "Online shop"
+msgstr "Boutique en ligne"
+
+#: patterns/services-cards.php
+msgid "Sell your products online with a catalog, a cart and secure payment."
+msgstr "Vendez vos produits en ligne avec un catalogue, un panier et un paiement sécurisé."
+
+#: patterns/services-cards.php patterns/services-list.php
+msgctxt "Name of the services group"
+msgid "Services"
+msgstr "Services"
+
+#: patterns/services-cards.php
+msgctxt "Pattern title"
+msgid "Three service cards"
+msgstr "Trois cartes de services"
+
+#: patterns/services-cards.php
+msgctxt "Pattern description"
+msgid "A centered title and three bordered cards. Each card has a title, a short text and a link."
+msgstr "Un titre centré et trois cartes bordées. Chaque carte a un titre, un court texte et un lien."
+
+#: patterns/services-cards.php
+msgctxt "Pattern keyword"
+msgid "cards"
+msgstr "cartes"
+
+#: patterns/services-list.php
+msgid "Everything your site needs"
+msgstr "Tout ce dont votre site a besoin"
+
+#: patterns/services-list.php
+msgid "Pick what you need today and add the rest later. Each service can be ordered on its own."
+msgstr "Choisissez ce qu’il vous faut aujourd’hui et ajoutez le reste plus tard. Chaque service peut être commandé seul."
+
+#: patterns/services-list.php
+msgid "All services"
+msgstr "Tous les services"
+
+#: patterns/services-list.php
+msgid "A clean look that matches your brand and works on every screen."
+msgstr "Un design soigné, fidèle à votre image et adapté à tous les écrans."
+
+#: patterns/services-list.php
+msgid "Development"
+msgstr "Développement"
+
+#: patterns/services-list.php
+msgid "A fast, secure site built on WordPress, easy to update on your own."
+msgstr "Un site rapide et sécurisé, construit avec WordPress, facile à mettre à jour vous-même."
+
+#: patterns/services-list.php
+msgid "Search engines"
+msgstr "Référencement"
+
+#: patterns/services-list.php
+msgid "Clear structure and useful content, so people find you when they search."
+msgstr "Une structure claire et des contenus utiles, pour qu’on vous trouve quand on vous cherche."
+
+#: patterns/services-list.php
+msgid "Support"
+msgstr "Accompagnement"
+
+#: patterns/services-list.php
+msgid "Updates, backups and help whenever you need it."
+msgstr "Mises à jour, sauvegardes et aide dès que vous en avez besoin."
+
+#: patterns/services-list.php
+msgctxt "Pattern title"
+msgid "Services list beside a title"
+msgstr "Liste de services à côté d’un titre"
+
+#: patterns/services-list.php
+msgctxt "Pattern description"
+msgid "A title, a text and a button on the left, and a list of four services separated by thin lines on the right."
+msgstr "Un titre, un texte et un bouton à gauche, et une liste de quatre services séparés par de fines lignes à droite."
+
+#: patterns/team-grid.php
+msgid "Team"
+msgstr "Équipe"
+
+#: patterns/team-grid.php
+msgid "The people behind your project"
+msgstr "Les personnes derrière votre projet"
+
+#: patterns/team-grid.php
+msgid "Julie Moreau"
+msgstr "Julie Moreau"
+
+#: patterns/team-grid.php
+msgid "Project manager"
+msgstr "Cheffe de projet"
+
+#: patterns/team-grid.php
+msgid "Nicolas Petit"
+msgstr "Nicolas Petit"
+
+#: patterns/team-grid.php
+msgid "Designer"
+msgstr "Designer"
+
+#: patterns/team-grid.php
+msgid "Léa Robert"
+msgstr "Léa Robert"
+
+#: patterns/team-grid.php
+msgid "Developer"
+msgstr "Développeuse"
+
+#: patterns/team-grid.php
+msgid "Marc Girard"
+msgstr "Marc Girard"
+
+#: patterns/team-grid.php
+msgid "Customer support"
+msgstr "Support client"
+
+#: patterns/team-grid.php
+msgctxt "Name of the team group"
+msgid "Team"
+msgstr "Équipe"
+
+#: patterns/team-grid.php
+msgctxt "Initials of an example person"
+msgid "JM"
+msgstr "JM"
+
+#: patterns/team-grid.php
+msgctxt "Initials of an example person"
+msgid "NP"
+msgstr "NP"
+
+#: patterns/team-grid.php
+msgctxt "Initials of an example person"
+msgid "LR"
+msgstr "LR"
+
+#: patterns/team-grid.php
+msgctxt "Initials of an example person"
+msgid "MG"
+msgstr "MG"
+
+#: patterns/team-grid.php
+msgctxt "Pattern title"
+msgid "Team members"
+msgstr "Membres de l’équipe"
+
+#: patterns/team-grid.php
+msgctxt "Pattern description"
+msgid "A title and a grid of four people. Each has round initials, a name and a role. Replace the initials with a photo if you like."
+msgstr "Un titre et une grille de quatre personnes. Chacune a ses initiales dans un rond, un nom et un rôle. Remplacez les initiales par une photo si vous le souhaitez."
+
+#: patterns/team-grid.php
+msgctxt "Pattern keyword"
+msgid "team"
+msgstr "équipe"
+
+#: patterns/team-grid.php
+msgctxt "Pattern keyword"
+msgid "people"
+msgstr "personnes"
+
+#: patterns/team-grid.php
+msgctxt "Pattern keyword"
+msgid "staff"
+msgstr "collaborateurs"
+
+#: patterns/team-grid.php
+msgctxt "Pattern keyword"
+msgid "members"
+msgstr "membres"
+
+#: patterns/testimonial-large.php
+msgid "“Working with this team changed the way we talk to our customers. Our site is finally clear, fast and up to date, and we keep it alive ourselves.”"
+msgstr "« Travailler avec cette équipe a changé notre façon de parler à nos clients. Notre site est enfin clair, rapide et à jour, et nous le faisons vivre nous-mêmes. »"
+
+#: patterns/testimonial-large.php
+msgid "Anne Dubois"
+msgstr "Anne Dubois"
+
+#: patterns/testimonial-large.php
+msgid "Director, Dubois & Associates"
+msgstr "Directrice, Dubois & Associés"
+
+#: patterns/testimonial-large.php
+msgctxt "Name of the testimonial group"
+msgid "Testimonial"
+msgstr "Témoignage"
+
+#: patterns/testimonial-large.php
+msgctxt "Initials of an example person"
+msgid "AD"
+msgstr "AD"
+
+#: patterns/testimonial-large.php
+msgctxt "Pattern title"
+msgid "Large testimonial"
+msgstr "Grand témoignage"
+
+#: patterns/testimonial-large.php
+msgctxt "Pattern description"
+msgid "One large centered quote with the initials, the name and the role of the person below."
+msgstr "Une grande citation centrée, avec en dessous les initiales, le nom et le rôle de la personne."
+
+#: patterns/testimonial-large.php
+msgctxt "Pattern keyword"
+msgid "testimonial"
+msgstr "témoignage"
+
+#: patterns/testimonial-large.php
+msgctxt "Pattern keyword"
+msgid "review"
+msgstr "avis"
+
+#: patterns/testimonial-large.php patterns/text-statement.php
+msgctxt "Pattern keyword"
+msgid "quote"
+msgstr "citation"
+
+#: patterns/testimonial-large.php
+msgctxt "Pattern keyword"
+msgid "client"
+msgstr "client"
+
+#: patterns/testimonials-grid.php
+msgid "Testimonials"
+msgstr "Témoignages"
+
+#: patterns/testimonials-grid.php
+msgid "What our clients say"
+msgstr "Ce que disent nos clients"
+
+#: patterns/testimonials-grid.php
+msgid "“They listened to what we needed and delivered a site our whole team can update. Our requests doubled in three months.”"
+msgstr "« Ils ont écouté nos besoins et livré un site que toute l’équipe peut mettre à jour. Nos demandes ont doublé en trois mois. »"
+
+#: patterns/testimonials-grid.php
+msgid "Claire Martin"
+msgstr "Claire Martin"
+
+#: patterns/testimonials-grid.php
+msgid "Manager, Atelier Lumière"
+msgstr "Gérante, Atelier Lumière"
+
+#: patterns/testimonials-grid.php
+msgid "“Clear advice, fair prices and a team that answers quickly. Exactly what a small business needs.”"
+msgstr "« Des conseils clairs, des prix justes et une équipe qui répond vite. Exactement ce qu’il faut à une petite entreprise. »"
+
+#: patterns/testimonials-grid.php
+msgid "Thomas Leroy"
+msgstr "Thomas Leroy"
+
+#: patterns/testimonials-grid.php
+msgid "Founder, Leroy Carpentry"
+msgstr "Fondateur, Menuiserie Leroy"
+
+#: patterns/testimonials-grid.php
+msgid "“Our online shop was live in a few weeks. Orders now come in while we sleep.”"
+msgstr "« Notre boutique en ligne était prête en quelques semaines. Les commandes arrivent maintenant pendant que nous dormons. »"
+
+#: patterns/testimonials-grid.php
+msgid "Sophie Bernard"
+msgstr "Sophie Bernard"
+
+#: patterns/testimonials-grid.php
+msgid "Potter, Terre & Feu"
+msgstr "Potière, Terre & Feu"
+
+#: patterns/testimonials-grid.php
+msgctxt "Name of the testimonials group"
+msgid "Testimonials"
+msgstr "Témoignages"
+
+#: patterns/testimonials-grid.php
+msgctxt "Initials of an example person"
+msgid "CM"
+msgstr "CM"
+
+#: patterns/testimonials-grid.php
+msgctxt "Initials of an example person"
+msgid "TL"
+msgstr "TL"
+
+#: patterns/testimonials-grid.php
+msgctxt "Initials of an example person"
+msgid "SB"
+msgstr "SB"
+
+#: patterns/testimonials-grid.php
+msgctxt "Pattern title"
+msgid "Three testimonials"
+msgstr "Trois témoignages"
+
+#: patterns/testimonials-grid.php
+msgctxt "Pattern description"
+msgid "A centered title and three cards. Each card has a quote, the initials, the name and the role of the person."
+msgstr "Un titre centré et trois cartes. Chaque carte a une citation, les initiales, le nom et le rôle de la personne."
+
+#: patterns/testimonials-grid.php
+msgctxt "Pattern keyword"
+msgid "testimonials"
+msgstr "témoignages"
+
+#: patterns/testimonials-grid.php
+msgctxt "Pattern keyword"
+msgid "reviews"
+msgstr "avis"
+
+#: patterns/testimonials-grid.php
+msgctxt "Pattern keyword"
+msgid "quotes"
+msgstr "citations"
+
+#: patterns/testimonials-grid.php
+msgctxt "Pattern keyword"
+msgid "clients"
+msgstr "clients"
+
+#: patterns/testimonials-grid.php
+msgctxt "Pattern keyword"
+msgid "opinions"
+msgstr "opinions"
+
+#: patterns/text-intro.php
+msgid "We make the web simpler for small businesses"
+msgstr "Nous simplifions le web pour les petites entreprises"
+
+#: patterns/text-intro.php
+msgid "Start with what makes you different. Visitors decide in a few seconds whether they are in the right place."
+msgstr "Commencez par ce qui vous distingue. Les visiteurs décident en quelques secondes s’ils sont au bon endroit."
+
+#: patterns/text-intro.php
+msgid "Then explain how you work, who you work with and what they get. Keep sentences short and concrete, and link to the pages where people can learn more."
+msgstr "Expliquez ensuite comment vous travaillez, avec qui et ce que vos clients y gagnent. Gardez des phrases courtes et concrètes, et renvoyez vers les pages qui en disent plus."
+
+#: patterns/text-intro.php
+msgctxt "Name of the introduction group"
+msgid "Introduction"
+msgstr "Introduction"
+
+#: patterns/text-intro.php
+msgctxt "Pattern title"
+msgid "Title and text in two columns"
+msgstr "Titre et texte sur deux colonnes"
+
+#: patterns/text-intro.php
+msgctxt "Pattern description"
+msgid "A large title on the left and two paragraphs on the right, to introduce a page or a section."
+msgstr "Un grand titre à gauche et deux paragraphes à droite, pour présenter une page ou une section."
+
+#: patterns/text-statement.php
+msgid "Our mission"
+msgstr "Notre mission"
+
+#: patterns/text-statement.php
+msgid "We believe a good website is one you enjoy keeping alive: clear, fast and easy to update."
+msgstr "Pour nous, un bon site est un site que l’on prend plaisir à faire vivre : clair, rapide et facile à mettre à jour."
+
+#: patterns/text-statement.php
+msgctxt "Name of the statement group"
+msgid "Statement"
+msgstr "Déclaration"
+
+#: patterns/text-statement.php
+msgctxt "Pattern title"
+msgid "Large statement"
+msgstr "Grande déclaration"
+
+#: patterns/text-statement.php
+msgctxt "Pattern description"
+msgid "A short label and one large centered sentence, to state a mission or a conviction."
+msgstr "Un surtitre et une grande phrase centrée, pour affirmer une mission ou une conviction."
+
+#: patterns/text-statement.php
+msgctxt "Pattern keyword"
+msgid "statement"
+msgstr "déclaration"
+
+#: patterns/text-statement.php
+msgctxt "Pattern keyword"
+msgid "mission"
+msgstr "mission"
+
+#: patterns/text-statement.php
+msgctxt "Pattern keyword"
+msgid "values"
+msgstr "valeurs"
+
+#: patterns/text-steps.php
+msgid "How it works"
+msgstr "Comment ça marche"
+
+#: patterns/text-steps.php
+msgid "Three steps, no surprises"
+msgstr "Trois étapes, sans surprise"
+
+#: patterns/text-steps.php
+msgid "We listen"
+msgstr "Nous écoutons"
+
+#: patterns/text-steps.php
+msgid "A first meeting to understand your goals, your audience and your constraints."
+msgstr "Un premier rendez-vous pour comprendre vos objectifs, votre public et vos contraintes."
+
+#: patterns/text-steps.php
+msgid "We build"
+msgstr "Nous construisons"
+
+#: patterns/text-steps.php
+msgid "We design and build your site step by step, and show you each stage."
+msgstr "Nous concevons et réalisons votre site pas à pas, en vous montrant chaque étape."
+
+#: patterns/text-steps.php
+msgid "You take over"
+msgstr "Vous prenez la main"
+
+#: patterns/text-steps.php
+msgid "We train you to update your content on your own, and stay available."
+msgstr "Nous vous formons à mettre à jour vos contenus en autonomie, et restons disponibles."
+
+#: patterns/text-steps.php
+msgctxt "Name of the steps group"
+msgid "Steps"
+msgstr "Étapes"
+
+#: patterns/text-steps.php
+msgctxt "Pattern title"
+msgid "Three steps"
+msgstr "Trois étapes"
+
+#: patterns/text-steps.php
+msgctxt "Pattern description"
+msgid "A centered title and three numbered steps side by side, to explain how you work."
+msgstr "Un titre centré et trois étapes numérotées côte à côte, pour expliquer votre façon de travailler."
+
+#: patterns/text-steps.php
+msgctxt "Pattern keyword"
+msgid "steps"
+msgstr "étapes"
+
+#: patterns/text-steps.php
+msgctxt "Pattern keyword"
+msgid "process"
+msgstr "processus"
+
+#: patterns/text-steps.php
+msgctxt "Pattern keyword"
+msgid "how it works"
+msgstr "comment ça marche"
+
+#: patterns/text-steps.php
+msgctxt "Pattern keyword"
+msgid "method"
+msgstr "méthode"
 
 #: theme.json styles/dark.json
 msgctxt "Color name"
