@@ -90,7 +90,7 @@ The pattern is the source of truth. Each template and part file is a one-line de
 | `404` | `beflex/hidden-404` | A large heading, a message, search and a link home |
 
 -   Every template pattern starts with the Header part and ends with the Footer part, and wraps its content in a `main` group with a constrained layout, so WordPress adds the skip link.
--   `beflex/hidden-posts-grid` is the shared post grid of `index` and `archive`; `beflex/hidden-comments` is inserted by `single`.
+-   `beflex/hidden-posts-grid` is the shared post grid of `index`, `home` and `archive`; `beflex/hidden-comments` is inserted by `single`.
 
 | Part | Area | Pattern |
 | --- | --- | --- |
@@ -145,6 +145,21 @@ Every palette keeps the six slugs and names. Primary on Base, Muted on Base and 
 
 -   **WPshop**: in the "New templates" display mode, WPshop registers its own block templates (product, category, cart, checkout, account). They use the `header` and `footer` parts of the theme and read the `base`, `contrast` and `primary` colors. Beflex gives their `main.wps-main` element the spacing of its own templates (`assets/scss/site/plugin/_wpshop.scss`).
 
+## Stylesheets
+
+`assets/scss/style.scss` compiles to `assets/css/style.css` and `style.min.css` (`npm run build`); only the minified file is loaded, on the front end and in the editor.
+
+| Folder | Holds |
+| --- | --- |
+| `site/element/` | HTML elements (`_markup.scss`) and form fields (`_form.scss`) |
+| `site/block/` | One file per core block, named after the block (`_paragraph.scss` holds the Eyebrow and Initials styles, `_group.scss` the Card style) |
+| `site/parts/` | One file per template part: the sticky header, the mobile menu overlay |
+| `site/plugin/` | One file per supported plugin (WPshop) |
+| `site/legacy/` | Everything kept for Beflex 4.x only, see below |
+| `variable/` | Sass variables (the mobile breakpoint) |
+
+Each partial starts with the same header comment (`## Name`, then what it is for). A rule lives in one file only: rules shared by a Beflex 5 block style and an old class are written once, with both selectors.
+
 ## Writing patterns
 
 ### Files and headers
@@ -153,7 +168,8 @@ Every palette keeps the six slugs and names. Primary on Base, Muted on Base and 
 -   Patterns that only fill a template take the `hidden-` prefix and ` * Inserter: no`; template patterns also carry ` * Template Types:`.
 -   Header and footer patterns carry ` * Block Types: core/template-part/header` (or `footer`), so the Site Editor offers them as replacements.
 -   Every pattern has a **Title** and a **Description** written as full sentences: what it is, then what is in it.
--   Categories: the core ones (`header`, `footer`, `query`, `posts`, `columns`, `media`…) plus `beflex-design`, registered in `functions.php`.
+-   Categories: the core ones (`header`, `footer`, `query`, `posts`, `columns`, `media`…) plus `beflex-design` and `beflex-pages`, registered in `functions.php`.
+-   Header fields come in the same order in every file: Title, Slug, Categories or Inserter, Keywords, Block Types, Post Types, Template Types, Viewport width, Description, then `@package Beflex` and `@since`.
 -   Keep the slugs of existing patterns: sites may reference them.
 
 ### Strings
@@ -169,6 +185,8 @@ Every visible string goes through an i18n function with the `beflex` text domain
 ### Markup
 
 -   Write the markup as the editor saves it: one delimiter per line, a blank line between sibling blocks, the wrapper element on the same line as the opening delimiter of its first child. Do not reindent it.
+-   Name the outer block of each section with a translated `metadata.name` (`esc_attr_x( 'Hero', 'Name of the hero group', 'beflex' )`), so the List View shows what it is.
+-   Use presets for colors (`backgroundColor`, `textColor` slugs), font sizes and spacing (`var:preset|spacing|60`); only borders, aspect ratios and content widths take literal values.
 -   Remove `queryId`, attachment IDs, and `theme` / `area` on template part blocks.
 -   Check that the editor accepts the markup (no "unexpected content" warning) before committing: build it in the editor, or parse it with `@wordpress/blocks`.
 
@@ -176,8 +194,9 @@ Every visible string goes through an i18n function with the `beflex` text domain
 
 Beflex 5 changes the palette, the font size scale and the font. Sites built with Beflex 4.x keep working:
 
--   `assets/scss/site/legacy/_legacy.scss` keeps the old color presets (`secondary`, `tertiary`, `caribbean`, `white`, `light-grey`, `grey`, `anthracite`, `black`), font sizes (`normal`, `extra-large`) and font families (`lato`, `open-sans` now point to Figtree) for the content that uses them. `primary` keeps its slug with the new color.
+-   Every compatibility rule is in `assets/scss/site/legacy/`, so it can be dropped in one go some day. `_presets.scss` keeps the old color presets (`secondary`, `tertiary`, `caribbean`, `white`, `light-grey`, `grey`, `anthracite`, `black`), font sizes (`normal`, `extra-large`) and font families (`lato`, `open-sans` now point to Figtree) and the `--wp--custom--spacing--small` variable for the content that uses them. `primary` keeps its slug with the new color. The other files style the old `bf-button` and `bf-grid` modules, the `hide-on-*` classes, the comment bubbles, the `single-header` part and the 4.x query patterns.
 -   The part slugs (`header`, `header-centered`, `header-photo`, `footer`, `single-header`) and the pattern slugs (`beflex/header-photo`, `beflex/design-*`, `beflex/query-*`) are unchanged.
--   Headers with the `header-sticky` class still stick to the top: `assets/js/theme.js` is loaded only on pages that display one.
+-   Headers with the `header-sticky` class still stick to the top: `assets/js/theme.js` is loaded only on pages that display one, and the `frontend` body class keeps them in place in the Site Editor.
+-   PHP functions are all prefixed `beflex_`. A child theme that declares the 4.x `beflextheme_support()` still has it called instead of `beflex_setup()`; `beflextheme_scripts()` is now `beflex_enqueue_assets()`.
 -   When fonts were installed with the Font Library, WordPress saved a copy of the Beflex 4.x theme fonts in Global Styles, which would hide Figtree. `beflex_restore_theme_font_families()` adds the missing theme fonts back.
 -   Templates and parts customized in the Site Editor stay as they were saved.

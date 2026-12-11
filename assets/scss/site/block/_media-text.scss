@@ -1,36 +1,44 @@
-@use "../../variable/variable" as *;
-
 /*--------------------------------------------------------------
-## Media Text
+## Media & Text
 --------------------------------------------------------------*/
 
+@use "../../variable/variable" as *;
+
+/**
+ * The text gets the side padding of the site. Full-width blocks push the
+ * media to the edge of the screen and line the text up with wide blocks.
+ */
 .wp-block-media-text {
   .wp-block-media-text__content {
     padding: 0;
   }
 
-  @media ( min-width: $media__mobile ) {
+  @media (min-width: $media__mobile) {
     &.has-media-on-the-right .wp-block-media-text__content {
       padding: 0 var(--wp--custom--spacing--outer) 0 0;
     }
+
     &:not(.has-media-on-the-right) .wp-block-media-text__content {
       padding: 0 0 0 var(--wp--custom--spacing--outer);
     }
 
     &.alignfull.has-media-on-the-right {
       .wp-block-media-text__media {
-        margin-right: calc(-1*var(--wp--custom--spacing--outer));
+        margin-right: calc(-1 * var(--wp--custom--spacing--outer));
       }
+
       .wp-block-media-text__content {
-        padding-left: calc( ((100vw - var(--wp--style--global--wide-size)) / 2) - var(--wp--custom--spacing--outer) );
+        padding-left: calc(((100vw - var(--wp--style--global--wide-size)) / 2) - var(--wp--custom--spacing--outer));
       }
     }
+
     &.alignfull:not(.has-media-on-the-right) {
       .wp-block-media-text__media {
-        margin-left: calc(-1*var(--wp--custom--spacing--outer));
+        margin-left: calc(-1 * var(--wp--custom--spacing--outer));
       }
+
       .wp-block-media-text__content {
-        padding-right: calc( ((100vw - var(--wp--style--global--wide-size)) / 2) - var(--wp--custom--spacing--outer) );
+        padding-right: calc(((100vw - var(--wp--style--global--wide-size)) / 2) - var(--wp--custom--spacing--outer));
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
 	"version": 3,
 	"title": "Editorial",
 	"settings": {
@@ -53,9 +53,9 @@
 					]
 				},
 				{
-					"fontFamily": "Charter, \"Bitstream Charter\", \"Sitka Text\", Cambria, Georgia, serif",
 					"name": "System serif",
-					"slug": "system-serif"
+					"slug": "system-serif",
+					"fontFamily": "Charter, \"Bitstream Charter\", \"Sitka Text\", Cambria, Georgia, serif"
 				},
 				{
 					"name": "Monospace",

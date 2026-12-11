@@ -1,5 +1,5 @@
 /*--------------------------------------------------------------
-# Markup
+## Markup
 What theme.json cannot express yet.
 --------------------------------------------------------------*/
 
@@ -55,34 +55,9 @@ a:where(:not(.wp-element-button)) {
 }
 
 /**
- * Tables: light lines from the palette instead of core's black borders.
+ * Full-width sections already have their own padding: when two of them
+ * follow each other, drop the block gap so no strip shows between them.
  */
-.wp-block-table {
-  th,
-  td {
-    border-color: var(--wp--preset--color--accent-6);
-    padding: 0.625em 0.75em;
-  }
-
-  thead {
-    border-bottom: 2px solid var(--wp--preset--color--contrast);
-  }
-
-  th {
-    font-weight: 600;
-    text-align: left;
-  }
-}
-
-/**
- * Details: a bold summary and a separator line, like an FAQ item.
- */
-.wp-block-details {
-  border-bottom: 1px solid var(--wp--preset--color--accent-6);
-  padding-bottom: var(--wp--preset--spacing--30);
-
-  summary {
-    cursor: pointer;
-    font-weight: 600;
-  }
+:where(.wp-block-post-content, main, .entry-content) > .alignfull + .alignfull {
+  margin-block-start: 0;
 }

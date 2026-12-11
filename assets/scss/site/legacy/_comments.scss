@@ -1,0 +1,30 @@
+/*--------------------------------------------------------------
+## Comments
+Comment bubbles of the Comments block in templates customized with
+Beflex 4.x (beflex-comment class), and of the Post Comments block in
+templates customized before Beflex 4.2.
+--------------------------------------------------------------*/
+
+.wp-block-comments .beflex-comment,
+.wp-block-post-comments .comment .comment-body {
+  background: var(--wp--preset--color--accent-5);
+  border-radius: var(--wp--custom--radius--medium);
+  margin-bottom: 1.5em;
+  padding: 1em;
+}
+
+.wp-block-post-comments {
+  .comment .comment-body {
+    .comment-author {
+      margin-left: auto;
+    }
+
+    .reply {
+      margin-bottom: 0;
+    }
+  }
+
+  .commentlist > .comment {
+    padding-left: 0;
+  }
+}

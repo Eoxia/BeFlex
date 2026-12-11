@@ -1,9 +1,7 @@
+/*--------------------------------------------------------------
+# Elements
+HTML elements and form fields, where theme.json cannot reach.
+--------------------------------------------------------------*/
+
 @use "markup";
 @use "form";
-
-/*--------------------------------------------------------------
-# CSS Modules
-Kept for child themes and content made with Beflex 4.x.
---------------------------------------------------------------*/
-@use "bf-button";
-@use "bf-grid";

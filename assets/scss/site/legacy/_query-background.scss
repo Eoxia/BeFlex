@@ -1,0 +1,16 @@
+/*--------------------------------------------------------------
+## Query background
+Posts written on their featured image, as inserted by the Beflex 4.x
+"query-background" pattern.
+--------------------------------------------------------------*/
+
+.wp-block-query .wp-block-cover.query-background .wp-block-post-featured-image img {
+  height: 100%;
+  left: 0;
+  object-fit: cover;
+  opacity: 0.6;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: -1;
+}
