@@ -101,7 +101,7 @@ The pattern is the source of truth. Each template and part file is a one-line de
 | `navigation-overlay` | navigation-overlay | `beflex/navigation-overlay`: the full-screen mobile menu (WordPress 7.0+), with the site title, the close button, the menu in large type and the tagline |
 | `single-header` | uncategorized | Kept as it is for Beflex 4.x sites that use it |
 
--   The header part sticks to the top of the screen (`assets/scss/site/parts/_header.scss`), with a line and a shadow once the page is scrolled. The header with a photo keeps its place.
+-   The header part sticks to the top of the screen (`assets/scss/site/parts/_header.scss`), with a line and a shadow once the page is scrolled: `assets/js/theme.js` adds the `is-sticky` class to the header part while the page is scrolled. The header with a photo keeps its place.
 -   The Navigation blocks of the headers point to the `navigation-overlay` part with their `overlay` attribute. Before WordPress 7.0 the attribute is ignored and the default overlay is used, restyled with large items.
 -   When a posts grid holds a single post, the card is centered at the content width and the title above lines up with it (`assets/scss/site/block/_post-template.scss`).
 
@@ -196,7 +196,7 @@ Beflex 5 changes the palette, the font size scale and the font. Sites built with
 
 -   Every compatibility rule is in `assets/scss/site/legacy/`, so it can be dropped in one go some day. `_presets.scss` keeps the old color presets (`secondary`, `tertiary`, `caribbean`, `white`, `light-grey`, `grey`, `anthracite`, `black`), font sizes (`normal`, `extra-large`) and font families (`lato`, `open-sans` now point to Figtree) and the `--wp--custom--spacing--small` variable for the content that uses them. `primary` keeps its slug with the new color. The other files style the old `bf-button` and `bf-grid` modules, the `hide-on-*` classes, the comment bubbles, the `single-header` part and the 4.x query patterns.
 -   The part slugs (`header`, `header-centered`, `header-photo`, `footer`, `single-header`) and the pattern slugs (`beflex/header-photo`, `beflex/design-*`, `beflex/query-*`) are unchanged.
--   Headers with the `header-sticky` class still stick to the top: `assets/js/theme.js` is loaded only on pages that display one, and the `frontend` body class keeps them in place in the Site Editor.
+-   Headers with the `header-sticky` class still stick to the top: `assets/js/theme.js` fixes them to the top, and the `frontend` body class keeps them in place in the Site Editor.
 -   PHP functions are all prefixed `beflex_`. A child theme that declares the 4.x `beflextheme_support()` still has it called instead of `beflex_setup()`; `beflextheme_scripts()` is now `beflex_enqueue_assets()`.
 -   When fonts were installed with the Font Library, WordPress saved a copy of the Beflex 4.x theme fonts in Global Styles, which would hide Figtree. `beflex_restore_theme_font_families()` adds the missing theme fonts back.
 -   Templates and parts customized in the Site Editor stay as they were saved.

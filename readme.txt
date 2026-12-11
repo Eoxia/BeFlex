@@ -53,7 +53,7 @@ No. Beflex does not track users, does not store any data and does not load any r
 * Block styles: Eyebrow and Initials for paragraphs, Card for groups, Pills for post terms.
 * Templates: every template and template part is now built from a pattern of the patterns/ folder, so all their texts are translatable.
 * Templates: the blog and archives show posts in a grid of cards (a single post is centered), the blog page shows the title of the posts page, single posts show their category, author, tags and links to the previous and next posts.
-* Header: the header stays at the top of the screen while the page scrolls, and the menu shows the current page in the accent color.
+* Header: the header stays at the top of the screen while the page scrolls and gets the is-sticky class once scrolled, and the menu shows the current page in the accent color.
 * Footer: no space between the last section of a page and the footer, so a full-width section at the end of a page touches it.
 * Mobile menu: a full-screen menu built from the new Mobile menu template part (WordPress 7.0+), with large items and the site title.
 * WPshop: the shop templates of WPshop get the same spacing as the theme templates.
