@@ -33,6 +33,22 @@ msgstr "Eoxia"
 msgid "https://www.eoxia.com"
 msgstr "https://www.eoxia.com"
 
+#: functions.php
+msgid "Card"
+msgstr "Carte"
+
+#: functions.php
+msgid "Eyebrow"
+msgstr "Surtitre"
+
+#: functions.php
+msgid "Initials"
+msgstr "Initiales"
+
+#: functions.php
+msgid "Pills"
+msgstr "Pastilles"
+
 #: functions.php patterns/services-list.php
 msgid "Design"
 msgstr "Design"
@@ -48,22 +64,6 @@ msgstr "Pages"
 #: functions.php
 msgid "Complete pages ready to fill in: home, about, services and contact."
 msgstr "Des pages complètes prêtes à remplir : accueil, à propos, services et contact."
-
-#: functions.php
-msgid "Pills"
-msgstr "Pastilles"
-
-#: functions.php
-msgid "Eyebrow"
-msgstr "Surtitre"
-
-#: functions.php
-msgid "Initials"
-msgstr "Initiales"
-
-#: functions.php
-msgid "Card"
-msgstr "Carte"
 
 #: patterns/about-numbers.php
 msgid "In figures"
@@ -496,6 +496,11 @@ msgstr "Un titre clair pour votre section"
 #: patterns/design-media-content-background.php
 msgid "Introduce your company, a product or a project. Keep it short: two or three sentences are enough to make people want to know more."
 msgstr "Présentez votre entreprise, un produit ou un projet. Restez bref : deux ou trois phrases suffisent pour donner envie d’en savoir plus."
+
+#: patterns/design-media-content-background.php
+msgctxt "Name of the image and text group"
+msgid "Image and text"
+msgstr "Image et texte"
 
 #: patterns/design-media-content-background.php patterns/gallery-grid.php
 msgctxt "Alt text of the landscape image"
@@ -2226,8 +2231,3 @@ msgstr "Système"
 msgctxt "Font family name"
 msgid "System sans-serif"
 msgstr "Sans-serif système"
-
-#: patterns/design-media-content-background.php
-msgctxt "Name of the image and text group"
-msgid "Image and text"
-msgstr "Image et texte"

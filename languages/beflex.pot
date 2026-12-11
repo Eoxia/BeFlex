@@ -32,6 +32,22 @@ msgstr ""
 msgid "https://www.eoxia.com"
 msgstr ""
 
+#: functions.php
+msgid "Card"
+msgstr ""
+
+#: functions.php
+msgid "Eyebrow"
+msgstr ""
+
+#: functions.php
+msgid "Initials"
+msgstr ""
+
+#: functions.php
+msgid "Pills"
+msgstr ""
+
 #: functions.php patterns/services-list.php
 msgid "Design"
 msgstr ""
@@ -46,22 +62,6 @@ msgstr ""
 
 #: functions.php
 msgid "Complete pages ready to fill in: home, about, services and contact."
-msgstr ""
-
-#: functions.php
-msgid "Pills"
-msgstr ""
-
-#: functions.php
-msgid "Eyebrow"
-msgstr ""
-
-#: functions.php
-msgid "Initials"
-msgstr ""
-
-#: functions.php
-msgid "Card"
 msgstr ""
 
 #: patterns/about-numbers.php
@@ -494,6 +494,11 @@ msgstr ""
 
 #: patterns/design-media-content-background.php
 msgid "Introduce your company, a product or a project. Keep it short: two or three sentences are enough to make people want to know more."
+msgstr ""
+
+#: patterns/design-media-content-background.php
+msgctxt "Name of the image and text group"
+msgid "Image and text"
 msgstr ""
 
 #: patterns/design-media-content-background.php patterns/gallery-grid.php
@@ -2224,9 +2229,4 @@ msgstr ""
 #: styles/typography/system.json
 msgctxt "Font family name"
 msgid "System sans-serif"
-msgstr ""
-
-#: patterns/design-media-content-background.php
-msgctxt "Name of the image and text group"
-msgid "Image and text"
 msgstr ""
