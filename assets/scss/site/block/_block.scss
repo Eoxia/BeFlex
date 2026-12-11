@@ -1,24 +1,22 @@
 /*--------------------------------------------------------------
-# Gutenberg Blocks
+# Blocks
+One file per core block, for what theme.json cannot express.
 --------------------------------------------------------------*/
 
-@use "cover";
 @use "button";
+@use "comments";
+@use "cover";
+@use "details";
+@use "group";
 @use "media-text";
 @use "navigation";
-@use "site-title";
-@use "site-tagline";
-@use "separator";
-@use "post-terms";
-@use "post-comments";
-@use "post-excerpt";
+@use "paragraph";
 @use "post-author";
-@use "query-pagination";
 @use "post-template";
-@use "block-styles";
-
-/*--------------------------------------------------------------
-# Gutenberg Blocks Attributes
---------------------------------------------------------------*/
-
-@use "attributes/attributes";
+@use "post-terms";
+@use "query-pagination";
+@use "search";
+@use "separator";
+@use "site-tagline";
+@use "site-title";
+@use "table";

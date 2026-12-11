@@ -1,5 +1,5 @@
 /*--------------------------------------------------------------
-# Forms
+## Forms
 Form fields of core blocks (search, comments) and of plugins.
 --------------------------------------------------------------*/
 
@@ -76,15 +76,4 @@ form :where(input[type="submit"], button[type="submit"]):not(.wp-element-button)
   &:focus {
     background-color: var(--wp--preset--color--contrast);
   }
-}
-
-/**
- * Search block: some room between the field and the button.
- */
-.wp-block-search__inside-wrapper {
-  gap: var(--wp--preset--spacing--20);
-}
-
-.wp-block-search__button {
-  margin-left: 0;
 }

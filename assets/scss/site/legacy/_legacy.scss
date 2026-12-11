@@ -1,70 +1,16 @@
 /*--------------------------------------------------------------
 # Beflex 4.x compatibility
-Beflex 5 has a new palette, font size scale and font. Content saved with
-Beflex 4.x still refers to the old presets: these rules keep it looking
-the same. WordPress no longer generates them, since the presets are gone
-from theme.json.
-
-The html selector is less specific than :root, so presets defined by the
-site (Global Styles, Font Library) win over these fallbacks.
+Content, template parts and child themes made with Beflex 4.x use
+presets, classes and markup that Beflex 5 no longer creates: these
+rules keep them looking the same. Nothing made with Beflex 5 needs them.
 --------------------------------------------------------------*/
 
-$beflex-legacy-colors: (
-  "secondary": #9ab3f5,
-  "tertiary": #a3d8f4,
-  "caribbean": #b9fffc,
-  "white": #fff,
-  "light-grey": #eee,
-  "grey": #d4d6dd,
-  "anthracite": #242424,
-  "black": #000,
-);
-
-$beflex-legacy-font-sizes: (
-  "normal": 1rem,
-  "extra-large": 2.5rem,
-);
-
-html {
-  @each $slug, $color in $beflex-legacy-colors {
-    --wp--preset--color--#{$slug}: #{$color};
-  }
-
-  @each $slug, $size in $beflex-legacy-font-sizes {
-    --wp--preset--font-size--#{$slug}: #{$size};
-  }
-
-  /* Lato and Open Sans came from the Font Library; Figtree replaces them. */
-  --wp--preset--font-family--lato: var(--wp--preset--font-family--figtree);
-  --wp--preset--font-family--open-sans: var(--wp--preset--font-family--figtree);
-  --wp--preset--font-family--hoefler-times-new-roman: "Hoefler Text", "Baskerville Old Face", Garamond, "Times New Roman", serif;
-}
-
-@each $slug, $color in $beflex-legacy-colors {
-  .has-#{$slug}-color {
-    color: var(--wp--preset--color--#{$slug}) !important;
-  }
-
-  .has-#{$slug}-background-color {
-    background-color: var(--wp--preset--color--#{$slug}) !important;
-  }
-
-  .has-#{$slug}-border-color {
-    border-color: var(--wp--preset--color--#{$slug}) !important;
-  }
-}
-
-@each $slug, $size in $beflex-legacy-font-sizes {
-  .has-#{$slug}-font-size {
-    font-size: var(--wp--preset--font-size--#{$slug}) !important;
-  }
-}
-
-.has-lato-font-family,
-.has-open-sans-font-family {
-  font-family: var(--wp--preset--font-family--figtree) !important;
-}
-
-.has-hoefler-times-new-roman-font-family {
-  font-family: var(--wp--preset--font-family--hoefler-times-new-roman) !important;
-}
+@use "presets";
+@use "hide-on";
+@use "bf-button";
+@use "bf-grid";
+@use "header-sticky";
+@use "single-header";
+@use "comments";
+@use "post-excerpt";
+@use "query-background";

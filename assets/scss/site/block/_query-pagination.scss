@@ -3,7 +3,8 @@
 --------------------------------------------------------------*/
 
 /**
- * Page numbers in round buttons; the current page is filled.
+ * Page numbers of posts and comments in round buttons; the current page
+ * is filled.
  */
 .wp-block-query-pagination-numbers,
 .wp-block-comments-pagination-numbers {
@@ -33,8 +34,6 @@
   }
 }
 
-.wp-block-query-pagination.aligncenter {
-  > * {
-    text-align: center;
-  }
+.wp-block-query-pagination.aligncenter > * {
+  text-align: center;
 }

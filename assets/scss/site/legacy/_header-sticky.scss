@@ -1,0 +1,54 @@
+/*--------------------------------------------------------------
+## Sticky header
+Beflex 4.x headers carry the header-sticky class: assets/js/theme.js
+fixes them to the top once the page is scrolled past them.
+--------------------------------------------------------------*/
+
+header.site-header {
+  // No space between the header and the first block of the page.
+  + * {
+    margin-top: 0;
+  }
+
+  &.has-background {
+    padding: 0;
+  }
+
+  .wp-block-columns {
+    margin-bottom: 0;
+  }
+
+  .wp-block-social-links {
+    margin-bottom: 0;
+    margin-top: 0;
+  }
+
+  .wp-block-spacer {
+    transition: height 0.2s ease-out;
+  }
+}
+
+body .wp-site-blocks .header-sticky {
+  left: 0;
+  position: static;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+// Fixed on the front end only, not in the Site Editor.
+body.frontend .header-sticky {
+  position: fixed;
+}
+
+body.admin-bar .header-sticky {
+  top: 32px;
+}
+
+.header-sticky.-sticky {
+  box-shadow: 0 0 16px 0 rgb(0 0 0 / 0.1);
+
+  .wp-block-spacer {
+    height: 6px !important;
+  }
+}

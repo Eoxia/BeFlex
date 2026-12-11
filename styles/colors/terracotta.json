@@ -1,39 +1,39 @@
 {
-	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
 	"version": 3,
 	"title": "Terracotta",
 	"settings": {
 		"color": {
 			"palette": [
 				{
+					"slug": "base",
 					"color": "#FFFFFF",
-					"name": "Base",
-					"slug": "base"
+					"name": "Base"
 				},
 				{
+					"slug": "contrast",
 					"color": "#221A17",
-					"name": "Contrast",
-					"slug": "contrast"
+					"name": "Contrast"
 				},
 				{
+					"slug": "primary",
 					"color": "#AE4526",
-					"name": "Primary",
-					"slug": "primary"
+					"name": "Primary"
 				},
 				{
+					"slug": "accent-4",
 					"color": "#6B625E",
-					"name": "Muted",
-					"slug": "accent-4"
+					"name": "Muted"
 				},
 				{
+					"slug": "accent-5",
 					"color": "#F8F4F2",
-					"name": "Surface",
-					"slug": "accent-5"
+					"name": "Surface"
 				},
 				{
+					"slug": "accent-6",
 					"color": "#EBE3DF",
-					"name": "Border",
-					"slug": "accent-6"
+					"name": "Border"
 				}
 			]
 		}

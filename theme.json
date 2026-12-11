@@ -49,7 +49,6 @@
 				"large": "16px"
 			},
 			"spacing": {
-				"small": "max(1.25rem, 5vw)",
 				"outer": "var(--wp--style--root--padding-right, 1.25rem)"
 			}
 		},

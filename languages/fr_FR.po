@@ -871,7 +871,7 @@ msgctxt "Pattern keyword"
 msgid "mosaic"
 msgstr "mosaïque"
 
-#: patterns/header-button.php patterns/header-centered.php patterns/header.php
+#: patterns/header-button.php patterns/header-centered.php patterns/header-photo.php patterns/header.php
 msgctxt "Name of the header group"
 msgid "Header"
 msgstr "En-tête"
@@ -957,7 +957,7 @@ msgstr "Dites qui vous êtes, ce que vous faites et pour qui. Une ou deux phrase
 msgid "Get started"
 msgstr "Commencer"
 
-#: patterns/hero-centered.php patterns/hero-split.php
+#: patterns/hero-centered.php patterns/hero-cover.php patterns/hero-split.php
 msgctxt "Name of the hero group"
 msgid "Hero"
 msgstr "Bannière"
@@ -1318,7 +1318,7 @@ msgctxt "Pattern keyword"
 msgid "pricing"
 msgstr "tarifs"
 
-#: patterns/posts-featured.php patterns/posts-list.php
+#: patterns/posts-featured.php patterns/posts-list.php patterns/query-background.php patterns/query-standard.php
 msgctxt "Name of the latest posts group"
 msgid "Latest posts"
 msgstr "Derniers articles"
@@ -2226,3 +2226,8 @@ msgstr "Système"
 msgctxt "Font family name"
 msgid "System sans-serif"
 msgstr "Sans-serif système"
+
+#: patterns/design-media-content-background.php
+msgctxt "Name of the image and text group"
+msgid "Image and text"
+msgstr "Image et texte"

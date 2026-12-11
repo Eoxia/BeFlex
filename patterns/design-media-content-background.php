@@ -12,7 +12,7 @@
  */
 
 ?>
-<!-- wp:media-text {"align":"wide","mediaType":"image","mediaWidth":55,"verticalAlignment":"center","style":{"border":{"radius":"var(--wp--custom--radius--large)"},"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"backgroundColor":"accent-5"} -->
+<!-- wp:media-text {"metadata":{"name":"<?php echo esc_attr_x( 'Image and text', 'Name of the image and text group', 'beflex' ); ?>"},"align":"wide","mediaType":"image","mediaWidth":55,"verticalAlignment":"center","style":{"border":{"radius":"var(--wp--custom--radius--large)"},"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"backgroundColor":"accent-5"} -->
 <div class="wp-block-media-text alignwide is-stacked-on-mobile is-vertically-aligned-center has-accent-5-background-color has-background" style="border-radius:var(--wp--custom--radius--large);padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40);grid-template-columns:55% auto"><figure class="wp-block-media-text__media"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/paysage.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'Hills at sunset', 'Alt text of the landscape image', 'beflex' ); ?>"/></figure><div class="wp-block-media-text__content"><!-- wp:heading -->
 <h2 class="wp-block-heading"><?php esc_html_e( 'A clear title for your section', 'beflex' ); ?></h2>
 <!-- /wp:heading -->

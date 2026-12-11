@@ -46,24 +46,25 @@ No. Beflex does not track users, does not store any data and does not load any r
 == Changelog ==
 
 = 5.0.0 =
-* Design: new base design, simple and modern: a neutral palette with one accent color, the Figtree font bundled with the theme, fluid font sizes and spacing, and a Dark style variation.
-* Templates: every template and template part is now built from a pattern of the patterns/ folder, so all their texts are translatable.
-* Templates: the blog and archives show posts in a grid of cards, single posts show their category, author, tags and links to the previous and next posts.
-* Removed: the front-page and author templates. The page and archive templates are used instead; templates customized in the Site Editor are kept.
-* Removed: the `beflex_block_patterns` filter. Patterns are now files in the patterns/ folder.
-* Compatibility: content made with Beflex 4.x keeps its colors, font sizes and fonts, and the sticky header still works.
-* Fixed: theme fonts hidden by the copy that the Font Library saves in Global Styles.
-* Documentation: DESIGN.md describes the presets, templates and how to write patterns.
+* Design: new base design, simple and modern: a neutral palette with one accent color, the Figtree font bundled with the theme, fluid font sizes and spacing.
+* Styles: a Dark style, nine color palettes (Forest, Ocean, Terracotta, Sand, Lavender, Mint, Coral, Berry, Midnight) and two font sets (System, Editorial).
 * Patterns: 28 new patterns built with core blocks: heroes, calls to action, text sections, services, features, key figures, pricing, testimonials, team, FAQ, contact, galleries, post lists, a header with a button and a centered footer.
-* Block styles: Eyebrow and Initials for paragraphs, Card for groups.
 * Pages: home, about, services and contact page patterns, offered when a page is created, and a "Page without title" template.
-* Templates: the blog page shows the title of the posts page.
-* Styles: nine color palettes (Forest, Ocean, Terracotta, Sand, Lavender, Mint, Coral, Berry, Midnight) and two font sets (System, Editorial).
+* Block styles: Eyebrow and Initials for paragraphs, Card for groups, Pills for post terms.
+* Templates: every template and template part is now built from a pattern of the patterns/ folder, so all their texts are translatable.
+* Templates: the blog and archives show posts in a grid of cards (a single post is centered), the blog page shows the title of the posts page, single posts show their category, author, tags and links to the previous and next posts.
 * Header: the header stays at the top of the screen while the page scrolls.
 * Mobile menu: a full-screen menu built from the new Mobile menu template part (WordPress 7.0+), with large items and the site title.
-* Templates: a blog or archive page showing a single post centers it.
 * WPshop: the shop templates of WPshop get the same spacing as the theme templates.
-* Screenshot: new screenshot of the home page, compressed (JPEG).
+* Compatibility: content made with Beflex 4.x keeps its colors, font sizes and fonts, and the sticky header still works.
+* Fixed: theme fonts hidden by the copy that the Font Library saves in Global Styles.
+* Removed: the front-page and author templates. The page and archive templates are used instead; templates customized in the Site Editor are kept.
+* Removed: the `beflex_block_patterns` filter. Patterns are now files in the patterns/ folder.
+* Removed: the block generator (`inc/generateBlock.js`) and the empty `acf-json/` folder, development leftovers that were not part of the theme.
+* Developers: every PHP function is prefixed `beflex_`. `beflextheme_support()` becomes `beflex_setup()` (a child theme that declares `beflextheme_support()` still replaces it) and `beflextheme_scripts()` becomes `beflex_enqueue_assets()`.
+* Developers: the stylesheets have one file per block, and everything kept for Beflex 4.x is in `assets/scss/site/legacy/`. Line endings are LF everywhere.
+* Documentation: DESIGN.md describes the presets, templates, stylesheets and how to write patterns.
+* Screenshot: new screenshot of the home page.
 
 = 4.2.0 =
 * License: the theme is now distributed under the GNU GPL v2 or later (previously AGPLv3).

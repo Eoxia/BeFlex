@@ -27,11 +27,12 @@ const entry = path.join( scssDir, 'style.scss' );
 async function compile( style, fileName ) {
 	const { css } = sass.compile( entry, { style } );
 	const result = await postcss( [ autoprefixer( { cascade: false } ) ] ).process( css, { from: undefined } );
-	const output = 'expanded' === style ? result.css.replace( /\r?\n/g, '\r\n' ) : result.css;
-
-	fs.writeFileSync( path.join( cssDir, fileName ), output );
+	fs.writeFileSync( path.join( cssDir, fileName ), result.css );
 }
 
+/**
+ * Build both CSS files, and report the error without stopping the watcher.
+ */
 async function build() {
 	try {
 		await compile( 'expanded', 'style.css' );

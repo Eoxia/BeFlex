@@ -1,0 +1,23 @@
+/*--------------------------------------------------------------
+## Table
+--------------------------------------------------------------*/
+
+/**
+ * Light lines from the palette instead of core's black borders.
+ */
+.wp-block-table {
+  th,
+  td {
+    border-color: var(--wp--preset--color--accent-6);
+    padding: 0.625em 0.75em;
+  }
+
+  thead {
+    border-bottom: 2px solid var(--wp--preset--color--contrast);
+  }
+
+  th {
+    font-weight: 600;
+    text-align: left;
+  }
+}
