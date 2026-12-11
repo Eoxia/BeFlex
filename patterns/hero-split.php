@@ -40,7 +40,7 @@
 
 <!-- wp:column {"verticalAlignment":"center","width":"45%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:45%"><!-- wp:image {"aspectRatio":"4/5","scale":"cover","sizeSlug":"large","linkDestination":"none","style":{"border":{"radius":"var(--wp--custom--radius--large)"}}} -->
-<figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/fawn.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A young fallow deer in the shade of a forest', 'Alt text of the fawn image', 'beflex' ); ?>" style="border-radius:var(--wp--custom--radius--large);aspect-ratio:4/5;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/butterfly.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'An orange butterfly on a blade of grass', 'Alt text of the butterfly image', 'beflex' ); ?>" style="border-radius:var(--wp--custom--radius--large);aspect-ratio:4/5;object-fit:cover"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>

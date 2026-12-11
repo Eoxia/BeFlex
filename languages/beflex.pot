@@ -815,9 +815,9 @@ msgctxt "Alt text of the misty lakes image"
 msgid "Two small mountain lakes in a forest, under the fog"
 msgstr ""
 
-#: patterns/gallery-grid.php patterns/gallery-offset.php
+#: patterns/gallery-grid.php patterns/gallery-offset.php patterns/hero-split.php
 msgctxt "Alt text of the butterfly image"
-msgid "A butterfly with orange eyespots on a green leaf"
+msgid "An orange butterfly on a blade of grass"
 msgstr ""
 
 #: patterns/gallery-grid.php
@@ -825,7 +825,7 @@ msgctxt "Alt text of the sea of clouds image"
 msgid "A volcano above a sea of clouds at sunrise"
 msgstr ""
 
-#: patterns/gallery-grid.php patterns/gallery-offset.php patterns/hero-split.php
+#: patterns/gallery-grid.php patterns/gallery-offset.php
 msgctxt "Alt text of the fawn image"
 msgid "A young fallow deer in the shade of a forest"
 msgstr ""

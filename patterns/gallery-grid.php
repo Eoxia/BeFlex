@@ -29,7 +29,7 @@
 <!-- /wp:image -->
 
 <!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/butterfly.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A butterfly with orange eyespots on a green leaf', 'Alt text of the butterfly image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/butterfly.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'An orange butterfly on a blade of grass', 'Alt text of the butterfly image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->

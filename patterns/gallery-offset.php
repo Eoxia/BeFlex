@@ -16,7 +16,7 @@
 <div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:columns {"isStackedOnMobile":false,"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|30"}}}} -->
 <div class="wp-block-columns alignwide is-not-stacked-on-mobile"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large","linkDestination":"none","style":{"border":{"radius":"var(--wp--custom--radius--large)"}}} -->
-<figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/butterfly.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A butterfly with orange eyespots on a green leaf', 'Alt text of the butterfly image', 'beflex' ); ?>" style="border-radius:var(--wp--custom--radius--large);aspect-ratio:3/4;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large has-custom-border"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/butterfly.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'An orange butterfly on a blade of grass', 'Alt text of the butterfly image', 'beflex' ); ?>" style="border-radius:var(--wp--custom--radius--large);aspect-ratio:3/4;object-fit:cover"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column -->
 

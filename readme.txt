@@ -118,5 +118,5 @@ GNU General Public License for more details.
 * assets/images/sea-of-clouds.jpg, Krutika Solanki, CC0, https://wordpress.org/photos/photo/97369fed52/
 * assets/images/fawn.jpg, Elio Rivero, CC0, https://wordpress.org/photos/photo/54966f1c2c/
 * assets/images/heron.jpg, Nilesh Shiragave, CC0, https://wordpress.org/photos/photo/368a707bf5/
-* assets/images/butterfly.jpg, Sakshyam Sapkota, CC0, https://wordpress.org/photos/photo/1996ae0753/
-* screenshot.jpg, Eoxia, GPLv2 or later, own work showing the theme with the fawn.jpg photo listed above
+* assets/images/butterfly.jpg, ChrisEdwardsCE, CC0, https://wordpress.org/photos/photo/9162c647e5/
+* screenshot.jpg, Eoxia, GPLv2 or later, own work showing the theme with the butterfly.jpg photo listed above
