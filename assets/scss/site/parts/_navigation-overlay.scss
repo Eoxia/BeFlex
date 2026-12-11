@@ -55,6 +55,35 @@ The full-screen mobile menu (parts/navigation-overlay.html, WordPress 7.0+).
 }
 
 /**
+ * Logged in, the menu starts below the admin bar instead of under it. Core
+ * does the same only for its default overlay.
+ *
+ * Up to 600px the admin bar scrolls away with the page: the menu is moved
+ * down only while the bar is still in view, at the top of the page, before
+ * assets/js/theme.js adds the is-sticky class to the header.
+ */
+@mixin below-admin-bar {
+  margin-top: var(--wp-admin--admin-bar--height, 0px);
+
+  // The overlay fills the screen (min-height in the pattern): minus the bar.
+  .beflex-overlay {
+    min-height: calc(100dvh - var(--wp-admin--admin-bar--height, 0px)) !important;
+  }
+}
+
+@media (min-width: 601px) {
+  .has-modal-open .admin-bar .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog {
+    @include below-admin-bar;
+  }
+}
+
+@media (max-width: 600px) {
+  .has-modal-open .admin-bar header:not(.is-sticky) .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog {
+    @include below-admin-bar;
+  }
+}
+
+/**
  * The items come in one after the other when the menu opens.
  */
 @media not (prefers-reduced-motion) {

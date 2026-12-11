@@ -102,7 +102,7 @@ The pattern is the source of truth. Each template and part file is a one-line de
 | `single-header` | uncategorized | Kept as it is for Beflex 4.x sites that use it |
 
 -   The header part sticks to the top of the screen (`assets/scss/site/parts/_header.scss`), with a line and a shadow once the page is scrolled: `assets/js/theme.js` adds the `is-sticky` class to the header part while the page is scrolled. The header with a photo keeps its place.
--   The Navigation blocks of the headers point to the `navigation-overlay` part with their `overlay` attribute. Before WordPress 7.0 the attribute is ignored and the default overlay is used, restyled with large items.
+-   The Navigation blocks of the headers point to the `navigation-overlay` part with their `overlay` attribute. Before WordPress 7.0 the attribute is ignored and the default overlay is used, restyled with large items. Logged in, the overlay starts below the admin bar; up to 600px, where the bar scrolls away, only while the header does not have the `is-sticky` class.
 -   When a posts grid holds a single post, the card is centered at the content width and the title above lines up with it (`assets/scss/site/block/_post-template.scss`).
 
 ## Pattern library
