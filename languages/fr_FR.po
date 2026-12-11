@@ -170,10 +170,10 @@ msgctxt "Name of the about group"
 msgid "About"
 msgstr "À propos"
 
-#: patterns/about-split.php patterns/gallery-grid.php
-msgctxt "Alt text of the studio image"
-msgid "A bright studio with a large screen, lamps and pendant lights"
-msgstr "Un studio lumineux avec un grand écran, des projecteurs et des suspensions"
+#: patterns/about-split.php patterns/gallery-grid.php patterns/gallery-offset.php
+msgctxt "Alt text of the heron image"
+msgid "A grey heron standing in shallow water"
+msgstr "Un héron cendré debout dans une eau peu profonde"
 
 #: patterns/about-split.php
 msgctxt "Pattern title"
@@ -456,8 +456,8 @@ msgstr "Trois colonnes"
 
 #: patterns/design-columns-media.php
 msgctxt "Alt text of the round image"
-msgid "Sunset over the sea"
-msgstr "Coucher de soleil sur la mer"
+msgid "A small green hummingbird on a branch"
+msgstr "Un petit colibri vert sur une branche"
 
 #: patterns/design-columns-media.php
 msgctxt "Pattern title"
@@ -504,8 +504,8 @@ msgstr "Image et texte"
 
 #: patterns/design-media-content-background.php patterns/gallery-grid.php
 msgctxt "Alt text of the landscape image"
-msgid "Hills at sunset"
-msgstr "Collines au coucher du soleil"
+msgid "Snowy mountains at sunrise, mirrored in a still lake"
+msgstr "Des montagnes enneigées au lever du soleil, reflétées dans un lac immobile"
 
 #: patterns/design-media-content-background.php
 msgctxt "Pattern title"
@@ -812,24 +812,24 @@ msgid "Gallery"
 msgstr "Galerie"
 
 #: patterns/gallery-grid.php patterns/hero-cover.php
-msgctxt "Alt text of the workspace image"
-msgid "A bright open workspace with plants"
-msgstr "Un espace de travail ouvert et lumineux avec des plantes"
+msgctxt "Alt text of the misty lakes image"
+msgid "Two small mountain lakes in a forest, under the fog"
+msgstr "Deux petits lacs de montagne dans une forêt, sous le brouillard"
 
 #: patterns/gallery-grid.php patterns/gallery-offset.php
-msgctxt "Alt text of the ceramics image"
-msgid "Rows of white ribbed ceramic pots"
-msgstr "Des rangées de pots en céramique blanche striée"
+msgctxt "Alt text of the butterfly image"
+msgid "A butterfly with orange eyespots on a green leaf"
+msgstr "Un papillon aux ocelles orange sur une feuille verte"
 
-#: patterns/gallery-grid.php patterns/gallery-offset.php
-msgctxt "Alt text of the plant image"
-msgid "A green leafy plant in a pot"
-msgstr "Une plante verte feuillue en pot"
+#: patterns/gallery-grid.php
+msgctxt "Alt text of the sea of clouds image"
+msgid "A volcano above a sea of clouds at sunrise"
+msgstr "Un volcan au-dessus d’une mer de nuages au lever du soleil"
 
 #: patterns/gallery-grid.php patterns/gallery-offset.php patterns/hero-split.php
-msgctxt "Alt text of the studio wall image"
-msgid "A creative corner with a lamp, plants and drawings pinned on a white wall"
-msgstr "Un coin créatif avec une lampe, des plantes et des dessins épinglés sur un mur blanc"
+msgctxt "Alt text of the fawn image"
+msgid "A young fallow deer in the shade of a forest"
+msgstr "Un jeune daim à l’ombre d’une forêt"
 
 #: patterns/gallery-grid.php
 msgctxt "Pattern title"

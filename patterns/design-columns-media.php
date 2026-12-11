@@ -16,7 +16,7 @@
 <div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50","top":"var:preset|spacing|50"}}}} -->
 <div class="wp-block-columns alignwide"><!-- wp:column {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
 <div class="wp-block-column"><!-- wp:image {"width":"120px","aspectRatio":"1","scale":"cover","sizeSlug":"medium","linkDestination":"none","align":"center","className":"is-style-rounded"} -->
-<figure class="wp-block-image aligncenter size-medium is-resized is-style-rounded"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/thumbnail.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'Sunset over the sea', 'Alt text of the round image', 'beflex' ); ?>" style="aspect-ratio:1;object-fit:cover;width:120px"/></figure>
+<figure class="wp-block-image aligncenter size-medium is-resized is-style-rounded"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/thumbnail.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A small green hummingbird on a branch', 'Alt text of the round image', 'beflex' ); ?>" style="aspect-ratio:1;object-fit:cover;width:120px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"textAlign":"center","level":3} -->
@@ -36,7 +36,7 @@
 
 <!-- wp:column {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
 <div class="wp-block-column"><!-- wp:image {"width":"120px","aspectRatio":"1","scale":"cover","sizeSlug":"medium","linkDestination":"none","align":"center","className":"is-style-rounded"} -->
-<figure class="wp-block-image aligncenter size-medium is-resized is-style-rounded"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/thumbnail.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'Sunset over the sea', 'Alt text of the round image', 'beflex' ); ?>" style="aspect-ratio:1;object-fit:cover;width:120px"/></figure>
+<figure class="wp-block-image aligncenter size-medium is-resized is-style-rounded"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/thumbnail.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A small green hummingbird on a branch', 'Alt text of the round image', 'beflex' ); ?>" style="aspect-ratio:1;object-fit:cover;width:120px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"textAlign":"center","level":3} -->
@@ -56,7 +56,7 @@
 
 <!-- wp:column {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
 <div class="wp-block-column"><!-- wp:image {"width":"120px","aspectRatio":"1","scale":"cover","sizeSlug":"medium","linkDestination":"none","align":"center","className":"is-style-rounded"} -->
-<figure class="wp-block-image aligncenter size-medium is-resized is-style-rounded"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/thumbnail.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'Sunset over the sea', 'Alt text of the round image', 'beflex' ); ?>" style="aspect-ratio:1;object-fit:cover;width:120px"/></figure>
+<figure class="wp-block-image aligncenter size-medium is-resized is-style-rounded"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/thumbnail.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A small green hummingbird on a branch', 'Alt text of the round image', 'beflex' ); ?>" style="aspect-ratio:1;object-fit:cover;width:120px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"textAlign":"center","level":3} -->

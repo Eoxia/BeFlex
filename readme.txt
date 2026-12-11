@@ -64,6 +64,7 @@ No. Beflex does not track users, does not store any data and does not load any r
 * Developers: every PHP function is prefixed `beflex_`. `beflextheme_support()` becomes `beflex_setup()` (a child theme that declares `beflextheme_support()` still replaces it) and `beflextheme_scripts()` becomes `beflex_enqueue_assets()`.
 * Developers: the stylesheets have one file per block, and everything kept for Beflex 4.x is in `assets/scss/site/legacy/`. Line endings are LF everywhere.
 * Documentation: DESIGN.md describes the presets, templates, stylesheets and how to write patterns.
+* Images: the pattern photos are replaced with a consistent set of nature and wildlife photos (CC0, WordPress Photo Directory).
 * Screenshot: new screenshot of the home page.
 
 = 4.2.0 =
@@ -110,12 +111,12 @@ GNU General Public License for more details.
 == Resources ==
 
 * Figtree font, Copyright 2022 The Figtree Project Authors, SIL Open Font License 1.1, https://github.com/erikdkennedy/figtree
-* assets/images/banner.jpg, Natcha Boonroj, CC0, https://wordpress.org/photos/photo/512693d15a/
-* assets/images/thumbnail.jpg, gerschacon, CC0, https://wordpress.org/photos/photo/9506aed32b/
-* assets/images/paysage.jpg, Fabián González, CC0, https://wordpress.org/photos/photo/1816b10ed2/
-* assets/images/workspace.jpg, blorjo, CC0, https://wordpress.org/photos/photo/9296aa8112/
-* assets/images/studio-wall.jpg, rashika76, CC0, https://wordpress.org/photos/photo/75969730cd/
-* assets/images/studio.jpg, Rashed Hossain, CC0, https://wordpress.org/photos/photo/6369c7ef5a/
-* assets/images/plant.jpg, Rashed Hossain, CC0, https://wordpress.org/photos/photo/4916b1a3ed/
-* assets/images/ceramics.jpg, Bigul Malayi, CC0, https://wordpress.org/photos/photo/3396b0d7a7/
-* screenshot.jpg, Eoxia, GPLv2 or later, own work showing the theme with the studio-wall.jpg photo listed above
+* assets/images/banner.jpg, Rashed Hossain, CC0, https://wordpress.org/photos/photo/1946a128f6/
+* assets/images/thumbnail.jpg, Antonio López Chacón, CC0, https://wordpress.org/photos/photo/6696b0c1ae/
+* assets/images/paysage.jpg, shirishpoudel07, CC0, https://wordpress.org/photos/photo/3446a25857/
+* assets/images/misty-lakes.jpg, annezazu, CC0, https://wordpress.org/photos/photo/4446a9f62a/
+* assets/images/sea-of-clouds.jpg, Krutika Solanki, CC0, https://wordpress.org/photos/photo/97369fed52/
+* assets/images/fawn.jpg, Elio Rivero, CC0, https://wordpress.org/photos/photo/54966f1c2c/
+* assets/images/heron.jpg, Nilesh Shiragave, CC0, https://wordpress.org/photos/photo/368a707bf5/
+* assets/images/butterfly.jpg, Sakshyam Sapkota, CC0, https://wordpress.org/photos/photo/1996ae0753/
+* screenshot.jpg, Eoxia, GPLv2 or later, own work showing the theme with the fawn.jpg photo listed above
