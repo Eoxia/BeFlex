@@ -267,12 +267,11 @@ One file per core block, for what theme.json cannot express.
 }
 
 /**
- * The page of the current menu item is marked by a line under it.
+ * The page of the current menu item takes the accent color, like links
+ * on hover (theme.json).
  */
 .wp-block-navigation .current-menu-item > .wp-block-navigation-item__content {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.4em;
+  color: var(--wp--preset--color--primary);
 }
 
 /**
@@ -495,30 +494,38 @@ main:has(> .wp-block-query .wp-block-post-template.is-layout-grid > li:only-chil
 # Template parts
 --------------------------------------------------------------*/
 /*--------------------------------------------------------------
+## Footer
+--------------------------------------------------------------*/
+/**
+ * The footer part follows the page content with no block gap, so a
+ * full-width section at the end of a page touches the footer. Templates
+ * keep their own space with the bottom padding of their main element.
+ */
+.wp-site-blocks > footer.wp-block-template-part {
+  margin-block-start: 0;
+}
+
+/*--------------------------------------------------------------
 ## Header
 --------------------------------------------------------------*/
 /**
  * The header part stays at the top of the screen while the page scrolls.
  *
- * Only CSS: the header part sticks to the top of the page. A thin line and
- * a soft shadow appear once the page is scrolled, where the browser supports
- * scroll-driven animations. The header with a photo keeps its place, as it
- * is the top of the page itself. Beflex 4.x sticky headers are left to
- * legacy/_header-sticky.scss.
+ * While the page is scrolled, assets/js/theme.js adds the is-sticky class
+ * to it, which shows a thin line and a soft shadow. The header with a photo
+ * keeps its place, as it is the top of the page itself. Beflex 4.x sticky
+ * headers are left to legacy/_header-sticky.scss.
  */
 .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
   background-color: var(--wp--preset--color--base);
   color: var(--wp--preset--color--contrast);
   position: sticky;
   top: 0;
+  transition: box-shadow 0.2s ease-out;
   z-index: 100;
 }
-@supports (animation-timeline: scroll()) {
-  .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
-    animation: beflex-header-scrolled linear both;
-    animation-range: 0 6rem;
-    animation-timeline: scroll(root);
-  }
+.wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)).is-sticky {
+  box-shadow: 0 1px 0 var(--wp--preset--color--accent-6), 0 12px 24px -20px rgba(0, 0, 0, 0.35);
 }
 
 body.admin-bar .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
@@ -530,14 +537,6 @@ body.admin-bar .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-bloc
   }
 }
 
-@keyframes beflex-header-scrolled {
-  from {
-    box-shadow: 0 1px 0 transparent;
-  }
-  to {
-    box-shadow: 0 1px 0 var(--wp--preset--color--accent-6), 0 12px 24px -20px rgba(0, 0, 0, 0.35);
-  }
-}
 /*--------------------------------------------------------------
 ## Navigation overlay
 The full-screen mobile menu (parts/navigation-overlay.html, WordPress 7.0+).
@@ -563,10 +562,6 @@ The full-screen mobile menu (parts/navigation-overlay.html, WordPress 7.0+).
 .beflex-overlay__menu .wp-block-navigation-item__content:hover, .beflex-overlay__menu .wp-block-navigation-item__content:focus-visible {
   color: var(--wp--preset--color--primary);
 }
-.beflex-overlay__menu .current-menu-item > .wp-block-navigation-item__content {
-  color: var(--wp--preset--color--primary);
-  text-decoration: none;
-}
 .beflex-overlay__menu.wp-block-navigation .wp-block-navigation__submenu-container {
   background: transparent;
   border: 0;
@@ -586,6 +581,30 @@ The full-screen mobile menu (parts/navigation-overlay.html, WordPress 7.0+).
   padding: 0;
 }
 
+/**
+ * Logged in, the menu starts below the admin bar instead of under it. Core
+ * does the same only for its default overlay.
+ *
+ * Up to 600px the admin bar scrolls away with the page: the menu is moved
+ * down only while the bar is still in view, at the top of the page, before
+ * assets/js/theme.js adds the is-sticky class to the header.
+ */
+@media (min-width: 601px) {
+  .has-modal-open .admin-bar .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog {
+    margin-top: var(--wp-admin--admin-bar--height, 0px);
+  }
+  .has-modal-open .admin-bar .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog .beflex-overlay {
+    min-height: calc(100dvh - var(--wp-admin--admin-bar--height, 0px)) !important;
+  }
+}
+@media (max-width: 600px) {
+  .has-modal-open .admin-bar header:not(.is-sticky) .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog {
+    margin-top: var(--wp-admin--admin-bar--height, 0px);
+  }
+  .has-modal-open .admin-bar header:not(.is-sticky) .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog .beflex-overlay {
+    min-height: calc(100dvh - var(--wp-admin--admin-bar--height, 0px)) !important;
+  }
+}
 /**
  * The items come in one after the other when the menu opens.
  */

@@ -64,7 +64,7 @@ Sizes with an arrow are fluid: smaller on narrow screens.
 
 ## Elements and blocks
 
--   **Links** are Primary, underlined with a thin line set below the text; on hover they turn Contrast. Navigation, site title, post titles and pagination links have no underline.
+-   **Links** are Primary, underlined with a thin line set below the text; on hover they turn Contrast. Navigation, site title, post titles and pagination links have no underline. In menus, links turn Primary on hover and the current page is Primary.
 -   **Buttons** fill with Primary and Base text, and turn Contrast on hover. The Outline style has a 1px border in the text color and fills with Contrast on hover.
 -   **Focus** is a 2px Primary ring with a 2px offset on every interactive element.
 -   **Form fields** have a Muted border (above 3:1 against Base), 8px corners and turn Primary on focus.
@@ -72,7 +72,7 @@ Sizes with an arrow are fluid: smaller on narrow screens.
 -   **Eyebrow** (`is-style-eyebrow`) is a Paragraph style: a small uppercase Primary line above a section title.
 -   **Initials** (`is-style-initials`) is a Paragraph style: two letters in a round Surface badge. Team and testimonial patterns use it instead of portraits, because the WordPress Photo Directory does not accept photos of people.
 -   **Card** (`is-style-card`) is a Group style: a Base box with a 1px Border line, large corners and inner padding. Spacing or colors set in the editor take over.
--   Two full-width sections that follow each other touch: the block gap between them is removed, since each one has its own padding.
+-   Two full-width sections that follow each other touch: the block gap between them is removed, since each one has its own padding. The footer part also follows the page with no gap, so a full-width section at the end of a page touches it; templates keep their space with the bottom padding of `main` (`assets/scss/site/parts/_footer.scss`).
 
 ## Templates and parts
 
@@ -101,8 +101,8 @@ The pattern is the source of truth. Each template and part file is a one-line de
 | `navigation-overlay` | navigation-overlay | `beflex/navigation-overlay`: the full-screen mobile menu (WordPress 7.0+), with the site title, the close button, the menu in large type and the tagline |
 | `single-header` | uncategorized | Kept as it is for Beflex 4.x sites that use it |
 
--   The header part sticks to the top of the screen (`assets/scss/site/parts/_header.scss`), with a line and a shadow once the page is scrolled. The header with a photo keeps its place.
--   The Navigation blocks of the headers point to the `navigation-overlay` part with their `overlay` attribute. Before WordPress 7.0 the attribute is ignored and the default overlay is used, restyled with large items.
+-   The header part sticks to the top of the screen (`assets/scss/site/parts/_header.scss`), with a line and a shadow once the page is scrolled: `assets/js/theme.js` adds the `is-sticky` class to the header part while the page is scrolled. The header with a photo keeps its place.
+-   The Navigation blocks of the headers point to the `navigation-overlay` part with their `overlay` attribute. Before WordPress 7.0 the attribute is ignored and the default overlay is used, restyled with large items. Logged in, the overlay starts below the admin bar; up to 600px, where the bar scrolls away, only while the header does not have the `is-sticky` class.
 -   When a posts grid holds a single post, the card is centered at the content width and the title above lines up with it (`assets/scss/site/block/_post-template.scss`).
 
 ## Pattern library
@@ -196,7 +196,7 @@ Beflex 5 changes the palette, the font size scale and the font. Sites built with
 
 -   Every compatibility rule is in `assets/scss/site/legacy/`, so it can be dropped in one go some day. `_presets.scss` keeps the old color presets (`secondary`, `tertiary`, `caribbean`, `white`, `light-grey`, `grey`, `anthracite`, `black`), font sizes (`normal`, `extra-large`) and font families (`lato`, `open-sans` now point to Figtree) and the `--wp--custom--spacing--small` variable for the content that uses them. `primary` keeps its slug with the new color. The other files style the old `bf-button` and `bf-grid` modules, the `hide-on-*` classes, the comment bubbles, the `single-header` part and the 4.x query patterns.
 -   The part slugs (`header`, `header-centered`, `header-photo`, `footer`, `single-header`) and the pattern slugs (`beflex/header-photo`, `beflex/design-*`, `beflex/query-*`) are unchanged.
--   Headers with the `header-sticky` class still stick to the top: `assets/js/theme.js` is loaded only on pages that display one, and the `frontend` body class keeps them in place in the Site Editor.
+-   Headers with the `header-sticky` class still stick to the top: `assets/js/theme.js` fixes them to the top, and the `frontend` body class keeps them in place in the Site Editor.
 -   PHP functions are all prefixed `beflex_`. A child theme that declares the 4.x `beflextheme_support()` still has it called instead of `beflex_setup()`; `beflextheme_scripts()` is now `beflex_enqueue_assets()`.
 -   When fonts were installed with the Font Library, WordPress saved a copy of the Beflex 4.x theme fonts in Global Styles, which would hide Figtree. `beflex_restore_theme_font_families()` adds the missing theme fonts back.
 -   Templates and parts customized in the Site Editor stay as they were saved.

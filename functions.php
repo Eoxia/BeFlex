@@ -37,7 +37,7 @@ function beflex_setup() {
 add_action( 'after_setup_theme', function_exists( 'beflextheme_support' ) ? 'beflextheme_support' : 'beflex_setup' );
 
 /**
- * Enqueue the theme stylesheet and register the front-end script.
+ * Enqueue the theme stylesheet and the front-end script.
  *
  * @since 5.0.0 Replaces beflextheme_scripts().
  *
@@ -48,8 +48,8 @@ function beflex_enqueue_assets() {
 
 	wp_enqueue_style( 'beflex-style', get_template_directory_uri() . '/assets/css/style.min.css', array(), $version );
 
-	// Only needed by Beflex 4.x sticky headers, see beflex_enqueue_legacy_header_script().
-	wp_register_script(
+	// Adds the is-sticky class to the header while the page is scrolled.
+	wp_enqueue_script(
 		'beflex-script',
 		get_template_directory_uri() . '/assets/js/theme.js',
 		array(),
@@ -153,26 +153,6 @@ add_action( 'init', 'beflex_register_block_pattern_categories', 9 );
  * Sites and child themes made with Beflex 4.x keep working: see the
  * "Beflex 4.x compatibility" section of DESIGN.md.
  */
-
-/**
- * Load the front-end script only where a legacy sticky header is displayed.
- *
- * Beflex 4.x headers carry the `header-sticky` class, fixed to the top of the
- * screen by assets/js/theme.js. Headers from Beflex 5 do not need any script.
- *
- * @since 5.0.0
- *
- * @param string $block_content The block content.
- * @return string The block content, unchanged.
- */
-function beflex_enqueue_legacy_header_script( $block_content ) {
-	if ( false !== strpos( $block_content, 'header-sticky' ) ) {
-		wp_enqueue_script( 'beflex-script' );
-	}
-	return $block_content;
-}
-add_filter( 'render_block_core/group', 'beflex_enqueue_legacy_header_script' );
-add_filter( 'render_block_core/columns', 'beflex_enqueue_legacy_header_script' );
 
 /**
  * Add the `frontend` class to the body.
