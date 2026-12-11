@@ -64,7 +64,7 @@ Sizes with an arrow are fluid: smaller on narrow screens.
 
 ## Elements and blocks
 
--   **Links** are Primary, underlined with a thin line set below the text; on hover they turn Contrast. Navigation, site title, post titles and pagination links have no underline.
+-   **Links** are Primary, underlined with a thin line set below the text; on hover they turn Contrast. Navigation, site title, post titles and pagination links have no underline. In menus, links turn Primary on hover and the current page is Primary.
 -   **Buttons** fill with Primary and Base text, and turn Contrast on hover. The Outline style has a 1px border in the text color and fills with Contrast on hover.
 -   **Focus** is a 2px Primary ring with a 2px offset on every interactive element.
 -   **Form fields** have a Muted border (above 3:1 against Base), 8px corners and turn Primary on focus.
@@ -72,7 +72,7 @@ Sizes with an arrow are fluid: smaller on narrow screens.
 -   **Eyebrow** (`is-style-eyebrow`) is a Paragraph style: a small uppercase Primary line above a section title.
 -   **Initials** (`is-style-initials`) is a Paragraph style: two letters in a round Surface badge. Team and testimonial patterns use it instead of portraits, because the WordPress Photo Directory does not accept photos of people.
 -   **Card** (`is-style-card`) is a Group style: a Base box with a 1px Border line, large corners and inner padding. Spacing or colors set in the editor take over.
--   Two full-width sections that follow each other touch: the block gap between them is removed, since each one has its own padding.
+-   Two full-width sections that follow each other touch: the block gap between them is removed, since each one has its own padding. The footer part also follows the page with no gap, so a full-width section at the end of a page touches it; templates keep their space with the bottom padding of `main` (`assets/scss/site/parts/_footer.scss`).
 
 ## Templates and parts
 

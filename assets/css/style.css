@@ -267,12 +267,11 @@ One file per core block, for what theme.json cannot express.
 }
 
 /**
- * The page of the current menu item is marked by a line under it.
+ * The page of the current menu item takes the accent color, like links
+ * on hover (theme.json).
  */
 .wp-block-navigation .current-menu-item > .wp-block-navigation-item__content {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.4em;
+  color: var(--wp--preset--color--primary);
 }
 
 /**
@@ -495,6 +494,18 @@ main:has(> .wp-block-query .wp-block-post-template.is-layout-grid > li:only-chil
 # Template parts
 --------------------------------------------------------------*/
 /*--------------------------------------------------------------
+## Footer
+--------------------------------------------------------------*/
+/**
+ * The footer part follows the page content with no block gap, so a
+ * full-width section at the end of a page touches the footer. Templates
+ * keep their own space with the bottom padding of their main element.
+ */
+.wp-site-blocks > footer.wp-block-template-part {
+  margin-block-start: 0;
+}
+
+/*--------------------------------------------------------------
 ## Header
 --------------------------------------------------------------*/
 /**
@@ -562,10 +573,6 @@ The full-screen mobile menu (parts/navigation-overlay.html, WordPress 7.0+).
 }
 .beflex-overlay__menu .wp-block-navigation-item__content:hover, .beflex-overlay__menu .wp-block-navigation-item__content:focus-visible {
   color: var(--wp--preset--color--primary);
-}
-.beflex-overlay__menu .current-menu-item > .wp-block-navigation-item__content {
-  color: var(--wp--preset--color--primary);
-  text-decoration: none;
 }
 .beflex-overlay__menu.wp-block-navigation .wp-block-navigation__submenu-container {
   background: transparent;

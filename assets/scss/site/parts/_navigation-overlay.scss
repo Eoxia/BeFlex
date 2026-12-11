@@ -32,11 +32,6 @@ The full-screen mobile menu (parts/navigation-overlay.html, WordPress 7.0+).
     }
   }
 
-  .current-menu-item > .wp-block-navigation-item__content {
-    color: var(--wp--preset--color--primary);
-    text-decoration: none;
-  }
-
   // Sub-items: a smaller list under their parent, without the card.
   &.wp-block-navigation .wp-block-navigation__submenu-container {
     background: transparent;

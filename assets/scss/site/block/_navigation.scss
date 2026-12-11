@@ -19,12 +19,11 @@
 }
 
 /**
- * The page of the current menu item is marked by a line under it.
+ * The page of the current menu item takes the accent color, like links
+ * on hover (theme.json).
  */
 .wp-block-navigation .current-menu-item > .wp-block-navigation-item__content {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.4em;
+  color: var(--wp--preset--color--primary);
 }
 
 /**
