@@ -25,27 +25,27 @@
 
 <!-- wp:gallery {"columns":3,"linkTo":"none","align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|30","left":"var:preset|spacing|30"}}}} -->
 <figure class="wp-block-gallery alignwide has-nested-images columns-3 is-cropped"><!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/workspace.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A bright open workspace with plants', 'Alt text of the workspace image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/misty-lakes.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'Two small mountain lakes in a forest, under the fog', 'Alt text of the misty lakes image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/ceramics.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'Rows of white ribbed ceramic pots', 'Alt text of the ceramics image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/butterfly.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'An orange butterfly on a blade of grass', 'Alt text of the butterfly image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/paysage.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'Hills at sunset', 'Alt text of the landscape image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/paysage.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'Snowy mountains at sunrise, mirrored in a still lake', 'Alt text of the landscape image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/studio.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A bright studio with a large screen, lamps and pendant lights', 'Alt text of the studio image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/heron.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A grey heron standing in shallow water', 'Alt text of the heron image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/plant.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A green leafy plant in a pot', 'Alt text of the plant image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/sea-of-clouds.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A volcano above a sea of clouds at sunrise', 'Alt text of the sea of clouds image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/studio-wall.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A creative corner with a lamp, plants and drawings pinned on a white wall', 'Alt text of the studio wall image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo esc_url( get_parent_theme_file_uri( 'assets/images/fawn.jpg' ) ); ?>" alt="<?php echo esc_attr_x( 'A young fallow deer in the shade of a forest', 'Alt text of the fawn image', 'beflex' ); ?>" style="aspect-ratio:4/3;object-fit:cover"/></figure>
 <!-- /wp:image --></figure>
 <!-- /wp:gallery --></div>
 <!-- /wp:group -->

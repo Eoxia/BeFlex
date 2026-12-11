@@ -169,9 +169,9 @@ msgctxt "Name of the about group"
 msgid "About"
 msgstr ""
 
-#: patterns/about-split.php patterns/gallery-grid.php
-msgctxt "Alt text of the studio image"
-msgid "A bright studio with a large screen, lamps and pendant lights"
+#: patterns/about-split.php patterns/gallery-grid.php patterns/gallery-offset.php
+msgctxt "Alt text of the heron image"
+msgid "A grey heron standing in shallow water"
 msgstr ""
 
 #: patterns/about-split.php
@@ -455,7 +455,7 @@ msgstr ""
 
 #: patterns/design-columns-media.php
 msgctxt "Alt text of the round image"
-msgid "Sunset over the sea"
+msgid "A small green hummingbird on a branch"
 msgstr ""
 
 #: patterns/design-columns-media.php
@@ -503,7 +503,7 @@ msgstr ""
 
 #: patterns/design-media-content-background.php patterns/gallery-grid.php
 msgctxt "Alt text of the landscape image"
-msgid "Hills at sunset"
+msgid "Snowy mountains at sunrise, mirrored in a still lake"
 msgstr ""
 
 #: patterns/design-media-content-background.php
@@ -811,23 +811,23 @@ msgid "Gallery"
 msgstr ""
 
 #: patterns/gallery-grid.php patterns/hero-cover.php
-msgctxt "Alt text of the workspace image"
-msgid "A bright open workspace with plants"
-msgstr ""
-
-#: patterns/gallery-grid.php patterns/gallery-offset.php
-msgctxt "Alt text of the ceramics image"
-msgid "Rows of white ribbed ceramic pots"
-msgstr ""
-
-#: patterns/gallery-grid.php patterns/gallery-offset.php
-msgctxt "Alt text of the plant image"
-msgid "A green leafy plant in a pot"
+msgctxt "Alt text of the misty lakes image"
+msgid "Two small mountain lakes in a forest, under the fog"
 msgstr ""
 
 #: patterns/gallery-grid.php patterns/gallery-offset.php patterns/hero-split.php
-msgctxt "Alt text of the studio wall image"
-msgid "A creative corner with a lamp, plants and drawings pinned on a white wall"
+msgctxt "Alt text of the butterfly image"
+msgid "An orange butterfly on a blade of grass"
+msgstr ""
+
+#: patterns/gallery-grid.php
+msgctxt "Alt text of the sea of clouds image"
+msgid "A volcano above a sea of clouds at sunrise"
+msgstr ""
+
+#: patterns/gallery-grid.php patterns/gallery-offset.php
+msgctxt "Alt text of the fawn image"
+msgid "A young fallow deer in the shade of a forest"
 msgstr ""
 
 #: patterns/gallery-grid.php
