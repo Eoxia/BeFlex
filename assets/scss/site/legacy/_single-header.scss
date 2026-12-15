@@ -1,0 +1,30 @@
+/*--------------------------------------------------------------
+## Single header
+The "single-header" template part of Beflex 4.x: the post title on its
+featured image.
+--------------------------------------------------------------*/
+
+.single-header {
+  .wp-block-post-featured-image img {
+    height: 100%;
+    left: 0;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: -1;
+  }
+
+  .wp-block-post-terms {
+    text-align: center;
+  }
+
+  .taxonomy-category.wp-block-post-terms a {
+    color: #fff;
+  }
+
+  .taxonomy-post_tag.wp-block-post-terms a {
+    background: rgb(255 255 255 / 0.3);
+    color: rgb(255 255 255 / 0.8);
+  }
+}

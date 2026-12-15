@@ -1,0 +1,19 @@
+/*--------------------------------------------------------------
+## Hide on
+Classes of the "Hide on" block attribute, removed in Beflex 4.2 (now in
+the EO Blocks plugin), for the blocks saved with it.
+--------------------------------------------------------------*/
+
+@use "../../variable/variable" as *;
+
+@media (max-width: $media__mobile) {
+  .hide-on-mobile {
+    display: none !important;
+  }
+}
+
+@media (min-width: $media__mobile) {
+  .hide-on-desktop {
+    display: none !important;
+  }
+}

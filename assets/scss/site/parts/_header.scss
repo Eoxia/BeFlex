@@ -1,46 +1,33 @@
-header.site-header {
-  // Erase margin of first container.
-  + * {
-    margin-top: 0;
-  }
+/*--------------------------------------------------------------
+## Header
+--------------------------------------------------------------*/
 
-  &.has-background {
-    padding: 0;
-  }
-  .wp-block-columns {
-    margin-bottom: 0;
-  }
-  .wp-block-social-links {
-    margin-top: 0;
-    margin-bottom: 0;
-  }
-  .wp-block-spacer {
-    transition: height 0.2s ease-out;
-  }
-}
-
-body .wp-site-blocks .header-sticky {
-  position: static;
+/**
+ * The header part stays at the top of the screen while the page scrolls.
+ *
+ * While the page is scrolled, assets/js/theme.js adds the is-sticky class
+ * to it, which shows a thin line and a soft shadow. The header with a photo
+ * keeps its place, as it is the top of the page itself. Beflex 4.x sticky
+ * headers are left to legacy/_header-sticky.scss.
+ */
+.wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+  background-color: var(--wp--preset--color--base);
+  color: var(--wp--preset--color--contrast);
+  position: sticky;
   top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 999;
-}
+  transition: box-shadow 0.2s ease-out;
+  z-index: 100;
 
-/** Fixed position only in frontend */
-body.frontend .header-sticky {
-  position: fixed;
-}
-
-.header-sticky.-sticky {
-  box-shadow: 0 0 16px 0 rgb(0, 0, 0, 0.1);
-
-  .wp-block-spacer {
-    height: 6px !important;
+  &.is-sticky {
+    box-shadow: 0 1px 0 var(--wp--preset--color--accent-6), 0 12px 24px -20px rgb(0 0 0 / 0.35);
   }
 }
 
-body.admin-bar .header-sticky {
-  top: 32px;
-}
+body.admin-bar .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+  top: var(--wp-admin--admin-bar--height, 0px);
 
+  // Below 600px, the toolbar scrolls away with the page.
+  @media (max-width: 600px) {
+    top: 0;
+  }
+}

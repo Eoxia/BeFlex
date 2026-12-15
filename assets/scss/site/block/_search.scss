@@ -1,0 +1,14 @@
+/*--------------------------------------------------------------
+## Search
+--------------------------------------------------------------*/
+
+/**
+ * Some room between the field and the button.
+ */
+.wp-block-search__inside-wrapper {
+  gap: var(--wp--preset--spacing--20);
+}
+
+.wp-block-search__button {
+  margin-left: 0;
+}

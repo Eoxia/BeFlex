@@ -1,0 +1,16 @@
+/*--------------------------------------------------------------
+## Details
+--------------------------------------------------------------*/
+
+/**
+ * A bold summary and a separator line, like an FAQ item.
+ */
+.wp-block-details {
+  border-bottom: 1px solid var(--wp--preset--color--accent-6);
+  padding-bottom: var(--wp--preset--spacing--30);
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+}

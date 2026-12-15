@@ -1,0 +1,24 @@
+/*--------------------------------------------------------------
+## Post Template
+--------------------------------------------------------------*/
+
+/**
+ * A grid of posts holding a single post: the card is centered, at the width
+ * of the text, instead of sitting alone in the first column.
+ */
+.wp-block-post-template.is-layout-grid:has(> li:only-child) {
+  grid-template-columns: minmax(0, var(--wp--style--global--content-size, 720px));
+  justify-content: center;
+}
+
+/**
+ * Blog and archive pages showing a single post: the title above the posts
+ * takes the width of the card, so both line up.
+ */
+main:has(> .wp-block-query .wp-block-post-template.is-layout-grid > li:only-child) > .alignwide:not(.wp-block-query) {
+  max-width: var(--wp--style--global--content-size, 720px);
+}
+
+.wp-block-post-template.is-layout-grid > li:only-child .wp-block-post-title {
+  font-size: var(--wp--preset--font-size--x-large);
+}

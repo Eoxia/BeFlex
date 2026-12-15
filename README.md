@@ -14,15 +14,9 @@ All the sections are editable from WordPress Dashboard > Appearance > Editor.
 2. Activate the theme from within `Appearance` > `Themes`.
 3. Customize templates, template parts and styles from `Appearance` > `Editor`.
 
-## Fonts
+## Design
 
-The theme does not ship font files. It uses **Lato** (headings) and **Open Sans** (body text) from the WordPress Font Library:
-
-1. Go to `Appearance` > `Editor` > `Styles` > `Typography` and click **Manage fonts**.
-2. In **Install fonts**, choose the Google Fonts collection (allow access when asked).
-3. Install **Lato** and **Open Sans** with every variant.
-
-WordPress copies the files to `wp-content/uploads/fonts` and serves them from your site: visitors never connect to Google. Until the fonts are installed, a system sans-serif font is used.
+The theme uses the Figtree font, bundled in `assets/fonts`. [DESIGN.md](DESIGN.md) describes the palette, the type and spacing scales, how templates are built from patterns and how to write a new pattern.
 
 ## Development
 
@@ -36,6 +30,14 @@ npm start         # Same, then rebuild on every SCSS change
 composer install  # Install PHP_CodeSniffer, WordPress Coding Standards and PHPCompatibility
 composer lint     # Check the PHP code
 composer lint:fix # Fix what can be fixed automatically
+
+npm run zip       # Build beflex.zip (WordPress.org package) from the last commit
 ```
 
+The zip leaves out the development files listed in `.gitattributes` (`export-ignore`).
+
 Translations live in `languages/` (`beflex.pot` template, `fr_FR` translation).
+
+## License
+
+Beflex is distributed under the GNU General Public License v2 or later. Bundled images are CC0 photos from the WordPress Photo Directory (see `readme.txt`).

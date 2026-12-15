@@ -1,19 +1,180 @@
-/*
-Theme Name: Beflex FSE
-Author: the Eoxia team
-Author URI: https://www.eoxia.com
-Description: BeFlex is a free Theme Block. Imagination is the only limit.
-Requires at least: 6.6
-Tested up to: 7.1
-Requires PHP: 7.4
-Version: 4.2.0
-License: AGPLv3
-License URI: https://spdx.org/licenses/AGPL-3.0-or-later.html
-Text Domain: beflex
-*/
+/*! Beflex theme styles | GPL-2.0-or-later | https://github.com/Eoxia/BeFlex */
 /*--------------------------------------------------------------
-# Gutenberg Blocks
+# Elements
+HTML elements and form fields, where theme.json cannot reach.
 --------------------------------------------------------------*/
+/*--------------------------------------------------------------
+## Markup
+What theme.json cannot express yet.
+--------------------------------------------------------------*/
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  height: auto;
+}
+
+ul,
+ol {
+  padding-left: 1.2em;
+}
+
+figure {
+  margin: 0;
+}
+
+/**
+ * theme.json can underline links but not set the line thickness or offset.
+ * A thin line set slightly below the text reads better.
+ */
+a:where(:not(.wp-element-button)) {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+/**
+ * A visible focus ring on every interactive element, for keyboard users.
+ * theme.json only covers links and buttons.
+ */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--wp--preset--color--primary);
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--wp--preset--color--primary) 22%, transparent);
+}
+
+/**
+ * Full-width sections already have their own padding: when two of them
+ * follow each other, drop the block gap so no strip shows between them.
+ */
+:where(.wp-block-post-content, main, .entry-content) > .alignfull + .alignfull {
+  margin-block-start: 0;
+}
+
+/*--------------------------------------------------------------
+## Forms
+Form fields of core blocks (search, comments) and of plugins.
+--------------------------------------------------------------*/
+/**
+ * Text fields. :where() keeps the specificity at zero, so plugins and
+ * blocks can still style their own fields.
+ * The border is the Muted color mixed with the background: light, but
+ * still above the 3:1 contrast that WCAG asks for field boundaries.
+ */
+:where(input:not([type=checkbox], [type=radio], [type=submit], [type=button], [type=reset], [type=range], [type=color], [type=file], [type=image], [type=hidden]),
+select,
+textarea) {
+  background-color: var(--wp--preset--color--base);
+  border: 1px solid color-mix(in srgb, var(--wp--preset--color--accent-4) 80%, var(--wp--preset--color--base));
+  border-radius: var(--wp--custom--radius--medium);
+  color: var(--wp--preset--color--contrast);
+  font: inherit;
+  line-height: 1.4;
+  padding: 0.75rem 1rem;
+  transition: border-color 0.2s ease-out;
+}
+:where(input:not([type=checkbox], [type=radio], [type=submit], [type=button], [type=reset], [type=range], [type=color], [type=file], [type=image], [type=hidden]),
+select,
+textarea):hover {
+  border-color: var(--wp--preset--color--contrast);
+}
+:where(input:not([type=checkbox], [type=radio], [type=submit], [type=button], [type=reset], [type=range], [type=color], [type=file], [type=image], [type=hidden]),
+select,
+textarea):focus {
+  border-color: var(--wp--preset--color--primary);
+}
+:where(input:not([type=checkbox], [type=radio], [type=submit], [type=button], [type=reset], [type=range], [type=color], [type=file], [type=image], [type=hidden]),
+select,
+textarea)::placeholder {
+  color: var(--wp--preset--color--accent-4);
+  opacity: 1;
+}
+
+:where(input[type=checkbox], input[type=radio]) {
+  accent-color: var(--wp--preset--color--primary);
+}
+
+/**
+ * Inside forms, fields take the full width, as they did in Beflex 4.x.
+ */
+form :where(input:not([type=checkbox], [type=radio], [type=submit], [type=button], [type=reset], [type=range], [type=color], [type=file], [type=image], [type=hidden]),
+select,
+textarea) {
+  width: 100%;
+}
+
+form label {
+  font-weight: 600;
+}
+
+/**
+ * Submit buttons of plugin forms look like the theme buttons.
+ * Core buttons already carry the .wp-element-button class.
+ */
+form :where(input[type=submit], button[type=submit]):not(.wp-element-button) {
+  background-color: var(--wp--preset--color--primary);
+  border: 0;
+  border-radius: var(--wp--custom--radius--medium);
+  color: var(--wp--preset--color--base);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 0.75rem 1.375rem;
+  transition: background-color 0.2s ease-out;
+}
+form :where(input[type=submit], button[type=submit]):not(.wp-element-button):hover, form :where(input[type=submit], button[type=submit]):not(.wp-element-button):focus {
+  background-color: var(--wp--preset--color--contrast);
+}
+
+/*--------------------------------------------------------------
+# Blocks
+One file per core block, for what theme.json cannot express.
+--------------------------------------------------------------*/
+/*--------------------------------------------------------------
+## Button
+--------------------------------------------------------------*/
+/**
+ * theme.json sets the colors; this adds a short transition between them.
+ */
+.wp-element-button,
+.wp-block-button__link {
+  transition: background-color 0.2s ease-out, border-color 0.2s ease-out, color 0.2s ease-out;
+}
+
+/**
+ * Outline buttons fill with the text color on hover, like the default ones.
+ * The outline variation in theme.json cannot set a hover state.
+ */
+.wp-block-button.is-style-outline > .wp-block-button__link:not(.has-background):hover,
+.wp-block-button.is-style-outline > .wp-block-button__link:not(.has-background):focus {
+  background-color: var(--wp--preset--color--contrast);
+  border-color: var(--wp--preset--color--contrast);
+  color: var(--wp--preset--color--base);
+}
+
+/*--------------------------------------------------------------
+## Comments
+--------------------------------------------------------------*/
+.wp-block-comments .comment-reply-title {
+  font-size: var(--wp--preset--font-size--large);
+}
+
 /*--------------------------------------------------------------
 ## Cover
 --------------------------------------------------------------*/
@@ -27,21 +188,41 @@ Text Domain: beflex
 }
 
 /*--------------------------------------------------------------
-## Button
+## Details
 --------------------------------------------------------------*/
-.wp-block-button .wp-block-button__link {
-  transition: opacity 0.2s ease-out;
+/**
+ * A bold summary and a separator line, like an FAQ item.
+ */
+.wp-block-details {
+  border-bottom: 1px solid var(--wp--preset--color--accent-6);
+  padding-bottom: var(--wp--preset--spacing--30);
 }
-.wp-block-button .wp-block-button__link:hover {
-  opacity: 0.8;
-}
-.wp-block-button.is-style-outline .wp-block-button__link {
-  padding: calc(0.6em - 2px) calc(1em - 2px);
+.wp-block-details summary {
+  cursor: pointer;
+  font-weight: 600;
 }
 
 /*--------------------------------------------------------------
-## Media Text
+## Group
 --------------------------------------------------------------*/
+/**
+ * Card block style, registered in functions.php: a bordered box with
+ * rounded corners. Spacing or colors set in the editor take over.
+ */
+.wp-block-group.is-style-card {
+  background-color: var(--wp--preset--color--base);
+  border: 1px solid var(--wp--preset--color--accent-6);
+  border-radius: var(--wp--custom--radius--large);
+  padding: var(--wp--preset--spacing--40);
+}
+
+/*--------------------------------------------------------------
+## Media & Text
+--------------------------------------------------------------*/
+/**
+ * The text gets the side padding of the site. Full-width blocks push the
+ * media to the edge of the screen and line the text up with wide blocks.
+ */
 .wp-block-media-text .wp-block-media-text__content {
   padding: 0;
 }
@@ -67,89 +248,85 @@ Text Domain: beflex
 }
 
 /*--------------------------------------------------------------
-## Site Title
+## Navigation
 --------------------------------------------------------------*/
-.wp-block-site-title {
-  font-weight: 900;
-  margin: 0;
+/**
+ * Submenus: a card from the palette instead of core's black border.
+ */
+.wp-block-navigation:not(.has-background) .wp-block-navigation__submenu-container {
+  background-color: var(--wp--preset--color--base);
+  border: 1px solid var(--wp--preset--color--accent-6);
+  border-radius: var(--wp--custom--radius--medium);
+  box-shadow: var(--wp--preset--shadow--soft);
+  padding: var(--wp--preset--spacing--20);
+}
+
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
+  border-radius: var(--wp--custom--radius--small);
+  padding: 0.5em 0.75em;
+}
+
+/**
+ * The page of the current menu item takes the accent color, like links
+ * on hover (theme.json).
+ */
+.wp-block-navigation .current-menu-item > .wp-block-navigation-item__content {
+  color: var(--wp--preset--color--primary);
+}
+
+/**
+ * Mobile menu without the overlay template part (WordPress before 7.0, or
+ * a menu set back to the default overlay): large items on the left.
+ */
+.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) {
+  padding: var(--wp--preset--spacing--30) var(--wp--preset--spacing--40);
+}
+.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) .wp-block-navigation__responsive-container-content,
+.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) .wp-block-navigation__responsive-container-content .wp-block-navigation__container {
+  align-items: flex-start;
+  gap: var(--wp--preset--spacing--30);
+}
+.wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) .wp-block-navigation__container > .wp-block-navigation-item {
+  font-size: var(--wp--preset--font-size--x-large);
+  font-weight: 500;
 }
 
 /*--------------------------------------------------------------
-## Site Tagline
+## Paragraph
 --------------------------------------------------------------*/
-.wp-block-site-tagline {
-  margin: 0;
+/**
+ * Block styles registered in functions.php. Colors set in the editor
+ * (has-*-color) take over.
+ */
+.is-style-eyebrow {
+  color: var(--wp--preset--color--primary);
+  font-size: var(--wp--preset--font-size--small);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
-/*--------------------------------------------------------------
-## Separator
---------------------------------------------------------------*/
-.wp-block-separator {
-  opacity: 1;
-}
-
-/*--------------------------------------------------------------
-## Post Terms
---------------------------------------------------------------*/
-.taxonomy-post_tag.wp-block-post-terms a {
-  background: rgba(0, 0, 0, 0.1);
-  color: rgba(0, 0, 0, 0.6);
-  padding: 0.2em 0.6em;
-  border-radius: 4px;
-  margin: 0 0.2em;
-}
-.taxonomy-post_tag.wp-block-post-terms .wp-block-post-terms__separator {
-  display: none;
-}
-
-/*--------------------------------------------------------------
-## Comments
---------------------------------------------------------------*/
-.wp-block-comments .beflex-comment {
-  background: var(--wp--preset--color--light-grey);
-  padding: 1em;
-  border-radius: 6px;
-  margin-bottom: 1.5em;
-}
-.wp-block-comments input[type=submit] {
-  border: 0;
-}
-
-/** Legacy core/post-comments block (templates customized before 4.2.0). */
-.wp-block-post-comments .comment .comment-body {
-  background: var(--wp--preset--color--light-grey);
-  padding: 1em;
-  border-radius: 6px;
-  margin-bottom: 1.5em;
-}
-.wp-block-post-comments .comment .comment-body .comment-author {
-  margin-left: auto;
-}
-.wp-block-post-comments .comment .comment-body .reply {
-  margin-bottom: 0;
-}
-.wp-block-post-comments .commentlist > .comment {
-  padding-left: 0;
-}
-.wp-block-post-comments input[type=submit] {
-  border: 0;
-}
-
-/*--------------------------------------------------------------
-## Post Excerpt
---------------------------------------------------------------*/
-.wp-block-post-excerpt.wp-button .wp-block-post-excerpt__more-link {
-  display: inline-block;
-  background-color: var(--wp--preset--color--primary);
-  color: var(--wp--preset--color--white);
-  font-size: var(--wp--preset--font-size--normal);
-  border-radius: 4px;
-  padding: 0.6em 1em;
+p.is-style-initials {
+  align-items: center;
+  aspect-ratio: 1;
+  background-color: var(--wp--preset--color--accent-5);
+  border: 1px solid var(--wp--preset--color--accent-6);
+  border-radius: 50%;
+  color: var(--wp--preset--color--primary);
+  display: flex;
+  font-size: var(--wp--preset--font-size--large);
+  font-weight: 600;
+  justify-content: center;
+  line-height: 1;
+  width: 4.5rem;
 }
 
 /*--------------------------------------------------------------
 ## Post Author
 --------------------------------------------------------------*/
+/**
+ * Centered author box: the avatar above the name and the bio.
+ */
 .wp-block-post-author.has-text-align-center {
   flex-direction: column;
 }
@@ -160,50 +337,99 @@ Text Domain: beflex
   font-size: var(--wp--preset--font-size--large);
 }
 .wp-block-post-author.has-text-align-center .wp-block-post-author__bio {
-  font-size: var(--wp--preset--font-size--normal);
+  font-size: var(--wp--preset--font-size--medium);
+}
+
+/*--------------------------------------------------------------
+## Post Template
+--------------------------------------------------------------*/
+/**
+ * A grid of posts holding a single post: the card is centered, at the width
+ * of the text, instead of sitting alone in the first column.
+ */
+.wp-block-post-template.is-layout-grid:has(> li:only-child) {
+  grid-template-columns: minmax(0, var(--wp--style--global--content-size, 720px));
+  justify-content: center;
+}
+
+/**
+ * Blog and archive pages showing a single post: the title above the posts
+ * takes the width of the card, so both line up.
+ */
+main:has(> .wp-block-query .wp-block-post-template.is-layout-grid > li:only-child) > .alignwide:not(.wp-block-query) {
+  max-width: var(--wp--style--global--content-size, 720px);
+}
+
+.wp-block-post-template.is-layout-grid > li:only-child .wp-block-post-title {
+  font-size: var(--wp--preset--font-size--x-large);
+}
+
+/*--------------------------------------------------------------
+## Post Terms
+--------------------------------------------------------------*/
+/**
+ * Pills block style, registered in functions.php. Tag lists of Beflex 4.x
+ * templates (taxonomy-post_tag) get the same look.
+ */
+.wp-block-post-terms.is-style-pills,
+.taxonomy-post_tag.wp-block-post-terms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--wp--preset--spacing--20);
+}
+.wp-block-post-terms.is-style-pills a,
+.taxonomy-post_tag.wp-block-post-terms a {
+  background-color: var(--wp--preset--color--accent-5);
+  border: 1px solid var(--wp--preset--color--accent-6);
+  border-radius: 9999px;
+  color: var(--wp--preset--color--contrast);
+  display: inline-block;
+  font-weight: 500;
+  padding: 0.25em 0.875em;
+  transition: border-color 0.2s ease-out;
+}
+.wp-block-post-terms.is-style-pills a:hover,
+.taxonomy-post_tag.wp-block-post-terms a:hover {
+  border-color: var(--wp--preset--color--contrast);
+}
+.wp-block-post-terms.is-style-pills .wp-block-post-terms__separator,
+.taxonomy-post_tag.wp-block-post-terms .wp-block-post-terms__separator {
+  display: none;
 }
 
 /*--------------------------------------------------------------
 ## Query Pagination
 --------------------------------------------------------------*/
-.wp-block-query-pagination .wp-block-query-pagination-previous,
-.wp-block-query-pagination .wp-block-query-pagination-next,
-.wp-block-query-pagination .page-numbers {
-  display: inline-block;
-  width: 35px;
-  height: 35px;
-  line-height: 35px;
-  text-align: center;
+/**
+ * Page numbers of posts and comments in round buttons; the current page
+ * is filled.
+ */
+.wp-block-query-pagination-numbers,
+.wp-block-comments-pagination-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
 }
-.wp-block-query-pagination .wp-block-query-pagination-previous,
-.wp-block-query-pagination .wp-block-query-pagination-next {
-  transition: opacity 0.2s ease-out;
-  background: var(--wp--preset--color--anthracite);
-  color: #fff;
-  font-weight: 900;
-  border-radius: 4px;
+.wp-block-query-pagination-numbers .page-numbers,
+.wp-block-comments-pagination-numbers .page-numbers {
+  align-items: center;
+  border-radius: 9999px;
+  display: inline-flex;
+  justify-content: center;
+  min-height: 2.5rem;
+  min-width: 2.5rem;
+  padding: 0 0.5rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease-out;
 }
-.wp-block-query-pagination .wp-block-query-pagination-previous:hover,
-.wp-block-query-pagination .wp-block-query-pagination-next:hover {
-  opacity: 0.8;
+.wp-block-query-pagination-numbers .page-numbers:not(.current, .dots):hover,
+.wp-block-comments-pagination-numbers .page-numbers:not(.current, .dots):hover {
+  background-color: var(--wp--preset--color--accent-5);
 }
-.wp-block-query-pagination .wp-block-query-pagination-previous {
-  margin-left: auto;
-}
-.wp-block-query-pagination .page-numbers {
-  transition: background 0.2s ease-out;
-  border-radius: 50%;
-}
-.wp-block-query-pagination .page-numbers.current {
-  font-weight: 400;
-  background: var(--wp--preset--color--secondary);
-  color: #fff;
-}
-.wp-block-query-pagination .page-numbers:not(.current) {
-  color: var(--wp--preset-color--anthracite);
-}
-.wp-block-query-pagination .page-numbers:not(.current):hover {
-  background: var(--wp--preset--color--light-grey);
+.wp-block-query-pagination-numbers .page-numbers.current,
+.wp-block-comments-pagination-numbers .page-numbers.current {
+  background-color: var(--wp--preset--color--contrast);
+  color: var(--wp--preset--color--base);
 }
 
 .wp-block-query-pagination.aligncenter > * {
@@ -211,11 +437,382 @@ Text Domain: beflex
 }
 
 /*--------------------------------------------------------------
-# Gutenberg Blocks Attributes
+## Search
+--------------------------------------------------------------*/
+/**
+ * Some room between the field and the button.
+ */
+.wp-block-search__inside-wrapper {
+  gap: var(--wp--preset--spacing--20);
+}
+
+.wp-block-search__button {
+  margin-left: 0;
+}
+
+/*--------------------------------------------------------------
+## Separator
+--------------------------------------------------------------*/
+.wp-block-separator {
+  opacity: 1;
+}
+
+/*--------------------------------------------------------------
+## Site Tagline
+--------------------------------------------------------------*/
+.wp-block-site-tagline {
+  margin: 0;
+}
+
+/*--------------------------------------------------------------
+## Site Title
+--------------------------------------------------------------*/
+.wp-block-site-title {
+  margin: 0;
+}
+
+/*--------------------------------------------------------------
+## Table
+--------------------------------------------------------------*/
+/**
+ * Light lines from the palette instead of core's black borders.
+ */
+.wp-block-table th,
+.wp-block-table td {
+  border-color: var(--wp--preset--color--accent-6);
+  padding: 0.625em 0.75em;
+}
+.wp-block-table thead {
+  border-bottom: 2px solid var(--wp--preset--color--contrast);
+}
+.wp-block-table th {
+  font-weight: 600;
+  text-align: left;
+}
+
+/*--------------------------------------------------------------
+# Template parts
 --------------------------------------------------------------*/
 /*--------------------------------------------------------------
-## Hide on (legacy)
-Kept so blocks saved with the removed "Hide on" attribute keep working.
+## Footer
+--------------------------------------------------------------*/
+/**
+ * The footer part follows the page content with no block gap, so a
+ * full-width section at the end of a page touches the footer. Templates
+ * keep their own space with the bottom padding of their main element.
+ */
+.wp-site-blocks > footer.wp-block-template-part {
+  margin-block-start: 0;
+}
+
+/*--------------------------------------------------------------
+## Header
+--------------------------------------------------------------*/
+/**
+ * The header part stays at the top of the screen while the page scrolls.
+ *
+ * While the page is scrolled, assets/js/theme.js adds the is-sticky class
+ * to it, which shows a thin line and a soft shadow. The header with a photo
+ * keeps its place, as it is the top of the page itself. Beflex 4.x sticky
+ * headers are left to legacy/_header-sticky.scss.
+ */
+.wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+  background-color: var(--wp--preset--color--base);
+  color: var(--wp--preset--color--contrast);
+  position: sticky;
+  top: 0;
+  transition: box-shadow 0.2s ease-out;
+  z-index: 100;
+}
+.wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)).is-sticky {
+  box-shadow: 0 1px 0 var(--wp--preset--color--accent-6), 0 12px 24px -20px rgba(0, 0, 0, 0.35);
+}
+
+body.admin-bar .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+  top: var(--wp-admin--admin-bar--height, 0px);
+}
+@media (max-width: 600px) {
+  body.admin-bar .wp-site-blocks > header.wp-block-template-part:not(:has(.wp-block-cover, .header-sticky)) {
+    top: 0;
+  }
+}
+
+/*--------------------------------------------------------------
+## Navigation overlay
+The full-screen mobile menu (parts/navigation-overlay.html, WordPress 7.0+).
+--------------------------------------------------------------*/
+.beflex-overlay .wp-block-navigation-overlay-close {
+  border: 1px solid var(--wp--preset--color--accent-6);
+  border-radius: 9999px;
+  height: 2.5rem;
+  transition: border-color 0.2s ease-out;
+  width: 2.5rem;
+}
+.beflex-overlay .wp-block-navigation-overlay-close:hover {
+  border-color: currentColor;
+}
+.beflex-overlay .wp-block-navigation-overlay-close svg {
+  height: 20px;
+  width: 20px;
+}
+
+.beflex-overlay__menu .wp-block-navigation-item__content {
+  transition: color 0.2s ease-out;
+}
+.beflex-overlay__menu .wp-block-navigation-item__content:hover, .beflex-overlay__menu .wp-block-navigation-item__content:focus-visible {
+  color: var(--wp--preset--color--primary);
+}
+.beflex-overlay__menu.wp-block-navigation .wp-block-navigation__submenu-container {
+  background: transparent;
+  border: 0;
+  border-left: 1px solid var(--wp--preset--color--accent-6);
+  box-shadow: none;
+  color: var(--wp--preset--color--accent-4);
+  font-size: var(--wp--preset--font-size--large);
+  font-weight: 400;
+  gap: var(--wp--preset--spacing--20);
+  letter-spacing: 0;
+  margin-top: var(--wp--preset--spacing--30);
+  min-width: 0;
+  padding: var(--wp--preset--spacing--30) 0 0 var(--wp--preset--spacing--30);
+  position: static;
+}
+.beflex-overlay__menu.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
+  padding: 0;
+}
+
+/**
+ * Logged in, the menu starts below the admin bar instead of under it. Core
+ * does the same only for its default overlay.
+ *
+ * Up to 600px the admin bar scrolls away with the page: the menu is moved
+ * down only while the bar is still in view, at the top of the page, before
+ * assets/js/theme.js adds the is-sticky class to the header.
+ */
+@media (min-width: 601px) {
+  .has-modal-open .admin-bar .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog {
+    margin-top: var(--wp-admin--admin-bar--height, 0px);
+  }
+  .has-modal-open .admin-bar .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog .beflex-overlay {
+    min-height: calc(100dvh - var(--wp-admin--admin-bar--height, 0px)) !important;
+  }
+}
+@media (max-width: 600px) {
+  .has-modal-open .admin-bar header:not(.is-sticky) .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog {
+    margin-top: var(--wp-admin--admin-bar--height, 0px);
+  }
+  .has-modal-open .admin-bar header:not(.is-sticky) .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog .beflex-overlay {
+    min-height: calc(100dvh - var(--wp-admin--admin-bar--height, 0px)) !important;
+  }
+}
+/**
+ * The items come in one after the other when the menu opens.
+ */
+@media not (prefers-reduced-motion) {
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item,
+  .is-menu-open .beflex-overlay__footer {
+    animation: beflex-overlay-item 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(1) {
+    animation-delay: 0.07s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(2) {
+    animation-delay: 0.11s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(3) {
+    animation-delay: 0.15s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(4) {
+    animation-delay: 0.19s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(5) {
+    animation-delay: 0.23s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(6) {
+    animation-delay: 0.27s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(7) {
+    animation-delay: 0.31s;
+  }
+  .is-menu-open .beflex-overlay__menu .wp-block-navigation__container > .wp-block-navigation-item:nth-child(8) {
+    animation-delay: 0.35s;
+  }
+  .is-menu-open .beflex-overlay__footer {
+    animation-delay: 0.4s;
+  }
+}
+@keyframes beflex-overlay-item {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
+/*--------------------------------------------------------------
+# Plugins
+--------------------------------------------------------------*/
+/*--------------------------------------------------------------
+## WPshop
+--------------------------------------------------------------*/
+/**
+ * The WPshop block templates (cart, checkout, account, product, category)
+ * wrap their blocks in a bare main element: give it the same spacing as
+ * the main element of the Beflex templates.
+ */
+main.wps-main {
+  margin-block-start: 0;
+  padding-block: var(--wp--preset--spacing--60) var(--wp--preset--spacing--70);
+}
+
+/*--------------------------------------------------------------
+# Beflex 4.x compatibility
+Content, template parts and child themes made with Beflex 4.x use
+presets, classes and markup that Beflex 5 no longer creates: these
+rules keep them looking the same. Nothing made with Beflex 5 needs them.
+--------------------------------------------------------------*/
+/*--------------------------------------------------------------
+## Presets
+Beflex 5 has a new palette, font size scale and font. Content saved with
+Beflex 4.x still refers to the old presets: these rules keep it looking
+the same. WordPress no longer generates them, since the presets are gone
+from theme.json.
+
+The html selector is less specific than :root, so presets defined by the
+site (Global Styles, Font Library) win over these fallbacks.
+--------------------------------------------------------------*/
+html {
+  --wp--preset--color--secondary: #9ab3f5;
+  --wp--preset--color--tertiary: #a3d8f4;
+  --wp--preset--color--caribbean: #b9fffc;
+  --wp--preset--color--white: #fff;
+  --wp--preset--color--light-grey: #eee;
+  --wp--preset--color--grey: #d4d6dd;
+  --wp--preset--color--anthracite: #242424;
+  --wp--preset--color--black: #000;
+  --wp--preset--font-size--normal: 1rem;
+  --wp--preset--font-size--extra-large: 2.5rem;
+  --wp--custom--spacing--small: max(1.25rem, 5vw);
+  --wp--preset--font-family--lato: var(--wp--preset--font-family--figtree);
+  --wp--preset--font-family--open-sans: var(--wp--preset--font-family--figtree);
+  --wp--preset--font-family--hoefler-times-new-roman: "Hoefler Text", "Baskerville Old Face", Garamond, "Times New Roman", serif;
+}
+
+.has-secondary-color {
+  color: var(--wp--preset--color--secondary) !important;
+}
+
+.has-secondary-background-color {
+  background-color: var(--wp--preset--color--secondary) !important;
+}
+
+.has-secondary-border-color {
+  border-color: var(--wp--preset--color--secondary) !important;
+}
+
+.has-tertiary-color {
+  color: var(--wp--preset--color--tertiary) !important;
+}
+
+.has-tertiary-background-color {
+  background-color: var(--wp--preset--color--tertiary) !important;
+}
+
+.has-tertiary-border-color {
+  border-color: var(--wp--preset--color--tertiary) !important;
+}
+
+.has-caribbean-color {
+  color: var(--wp--preset--color--caribbean) !important;
+}
+
+.has-caribbean-background-color {
+  background-color: var(--wp--preset--color--caribbean) !important;
+}
+
+.has-caribbean-border-color {
+  border-color: var(--wp--preset--color--caribbean) !important;
+}
+
+.has-white-color {
+  color: var(--wp--preset--color--white) !important;
+}
+
+.has-white-background-color {
+  background-color: var(--wp--preset--color--white) !important;
+}
+
+.has-white-border-color {
+  border-color: var(--wp--preset--color--white) !important;
+}
+
+.has-light-grey-color {
+  color: var(--wp--preset--color--light-grey) !important;
+}
+
+.has-light-grey-background-color {
+  background-color: var(--wp--preset--color--light-grey) !important;
+}
+
+.has-light-grey-border-color {
+  border-color: var(--wp--preset--color--light-grey) !important;
+}
+
+.has-grey-color {
+  color: var(--wp--preset--color--grey) !important;
+}
+
+.has-grey-background-color {
+  background-color: var(--wp--preset--color--grey) !important;
+}
+
+.has-grey-border-color {
+  border-color: var(--wp--preset--color--grey) !important;
+}
+
+.has-anthracite-color {
+  color: var(--wp--preset--color--anthracite) !important;
+}
+
+.has-anthracite-background-color {
+  background-color: var(--wp--preset--color--anthracite) !important;
+}
+
+.has-anthracite-border-color {
+  border-color: var(--wp--preset--color--anthracite) !important;
+}
+
+.has-black-color {
+  color: var(--wp--preset--color--black) !important;
+}
+
+.has-black-background-color {
+  background-color: var(--wp--preset--color--black) !important;
+}
+
+.has-black-border-color {
+  border-color: var(--wp--preset--color--black) !important;
+}
+
+.has-normal-font-size {
+  font-size: var(--wp--preset--font-size--normal) !important;
+}
+
+.has-extra-large-font-size {
+  font-size: var(--wp--preset--font-size--extra-large) !important;
+}
+
+.has-lato-font-family,
+.has-open-sans-font-family {
+  font-family: var(--wp--preset--font-family--figtree) !important;
+}
+
+.has-hoefler-times-new-roman-font-family {
+  font-family: var(--wp--preset--font-family--hoefler-times-new-roman) !important;
+}
+
+/*--------------------------------------------------------------
+## Hide on
+Classes of the "Hide on" block attribute, removed in Beflex 4.2 (now in
+the EO Blocks plugin), for the blocks saved with it.
 --------------------------------------------------------------*/
 @media (max-width: 599px) {
   .hide-on-mobile {
@@ -227,88 +824,12 @@ Kept so blocks saved with the removed "Hide on" attribute keep working.
     display: none !important;
   }
 }
-header.site-header + * {
-  margin-top: 0;
-}
-header.site-header.has-background {
-  padding: 0;
-}
-header.site-header .wp-block-columns {
-  margin-bottom: 0;
-}
-header.site-header .wp-block-social-links {
-  margin-top: 0;
-  margin-bottom: 0;
-}
-header.site-header .wp-block-spacer {
-  transition: height 0.2s ease-out;
-}
-
-body .wp-site-blocks .header-sticky {
-  position: static;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 999;
-}
-
-/** Fixed position only in frontend */
-body.frontend .header-sticky {
-  position: fixed;
-}
-
-.header-sticky.-sticky {
-  box-shadow: 0 0 16px 0 rgba(0, 0, 0, 0.1);
-}
-.header-sticky.-sticky .wp-block-spacer {
-  height: 6px !important;
-}
-
-body.admin-bar .header-sticky {
-  top: 32px;
-}
-
-.single-header .wp-block-post-featured-image img {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  left: 0;
-  top: 0;
-  object-fit: cover;
-  z-index: -1;
-}
-.single-header .wp-block-post-terms {
-  text-align: center;
-}
-.single-header .taxonomy-category.wp-block-post-terms a {
-  color: #fff;
-}
-.single-header .taxonomy-post_tag.wp-block-post-terms a {
-  background: rgba(255, 255, 255, 0.3);
-  color: rgba(255, 255, 255, 0.8);
-}
-
 /*--------------------------------------------------------------
-# Theme patterns
+## Beflex button
+The bf-button CSS module of Beflex 4.x, for child themes and content
+that use its classes.
 --------------------------------------------------------------*/
-/*--------------------------------------------------------------
-## Query background
---------------------------------------------------------------*/
-.wp-block-query .wp-block-cover.query-background .wp-block-post-featured-image img {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  left: 0;
-  top: 0;
-  object-fit: cover;
-  z-index: -1;
-  opacity: 0.6;
-}
-
-/*--------------------------------------------------------------
-## Beflex Button
---------------------------------------------------------------*/
-.bf-button, form input[type=submit] {
+.bf-button {
   display: inline-block;
   border-radius: 4px;
   font-size: 16px;
@@ -319,164 +840,54 @@ body.admin-bar .header-sticky {
   color: #fff;
   border: 0;
 }
-.bf-button:hover, form input[type=submit]:hover {
+.bf-button:hover {
   opacity: 0.8;
   cursor: pointer;
 }
-.bf-button.bf-button__color-primary, form input.bf-button__color-primary[type=submit] {
+.bf-button.bf-button__color-primary {
   background-color: var(--wp--preset--color--primary);
   color: #fff;
 }
-.bf-button.bf-button__color-secondary, form input.bf-button__color-secondary[type=submit] {
+.bf-button.bf-button__color-secondary {
   background-color: var(--wp--preset--color--secondary);
   color: #fff;
 }
-.bf-button.bf-button__color-light, form input.bf-button__color-light[type=submit] {
+.bf-button.bf-button__color-light {
   background-color: #fff;
   color: var(--wp--preset--color--anthracite);
 }
-.bf-button.bf-button__color-dark, form input.bf-button__color-dark[type=submit] {
+.bf-button.bf-button__color-dark {
   background-color: var(--wp--preset--color--anthracite);
   color: #fff;
 }
-.bf-button.bf-button__style-outline, form input.bf-button__style-outline[type=submit] {
+.bf-button.bf-button__style-outline {
   background: none;
   border: 2px solid;
   padding: calc(0.6em - 2px) calc(1em - 2px);
   border-color: var(--wp--preset--color--primary);
   color: var(--wp--preset--color--primary);
 }
-.bf-button.bf-button__style-outline.bf-button__color-primary, form input.bf-button__style-outline.bf-button__color-primary[type=submit] {
+.bf-button.bf-button__style-outline.bf-button__color-primary {
   border-color: var(--wp--preset--color--primary);
   color: var(--wp--preset--color--primary);
 }
-.bf-button.bf-button__style-outline.bf-button__color-secondary, form input.bf-button__style-outline.bf-button__color-secondary[type=submit] {
+.bf-button.bf-button__style-outline.bf-button__color-secondary {
   border-color: var(--wp--preset--color--secondary);
   color: var(--wp--preset--color--secondary);
 }
-.bf-button.bf-button__style-outline.bf-button__color-light, form input.bf-button__style-outline.bf-button__color-light[type=submit] {
+.bf-button.bf-button__style-outline.bf-button__color-light {
   border-color: #fff;
   color: #fff;
 }
-.bf-button.bf-button__style-outline.bf-button__color-dark, form input.bf-button__style-outline.bf-button__color-dark[type=submit] {
+.bf-button.bf-button__style-outline.bf-button__color-dark {
   border-color: var(--wp--preset--color--anthracite);
   color: var(--wp--preset--color--anthracite);
 }
 
 /*--------------------------------------------------------------
-# Markup
---------------------------------------------------------------*/
-body {
-  margin: 0;
-}
-body * {
-  box-sizing: border-box;
-}
-
-img {
-  height: auto;
-}
-
-a {
-  text-decoration: none;
-}
-
-ul, ol {
-  padding-left: 1.2em;
-}
-
-figure {
-  margin: 0;
-}
-
-form input[type=text],
-form input[type=email],
-form input[type=url],
-form input[type=password],
-form input[type=search],
-form input[type=number],
-form input[type=tel],
-form input[type=range],
-form input[type=date],
-form input[type=month],
-form input[type=week],
-form input[type=time],
-form input[type=datetime],
-form input[type=datetime-local],
-form input[type=color],
-form select,
-form textarea {
-  width: 100%;
-  color: #666;
-  border: 1px solid rgba(0, 0, 0, 0.3);
-  border-radius: 3px;
-  padding: 1em;
-}
-form label {
-  font-weight: 600;
-}
-form req {
-  color: red;
-}
-
-/*--------------------------------------------------------------
-# Site container
---------------------------------------------------------------*/
-/** WordPress 5.9.0-Beta3 : Fix site padding */
-/*
- * Alignment styles.
- * These rules are temporary, and should not be relied on or
- * modified too heavily by themes or plugins that build on
- * Twenty Twenty-Two. These are meant to be a precursor to
- * a global solution provided by the Block Editor.
- *
- * Relevant issues:
- * https://github.com/WordPress/gutenberg/issues/35607
- * https://github.com/WordPress/gutenberg/issues/35884
- */
-.wp-site-blocks,
-body > .is-root-container,
-.edit-post-visual-editor__post-title-wrapper,
-.wp-block-group.alignfull,
-.wp-block-cover.alignfull,
-.wp-block-media-text.alignfull,
-.is-root-container .wp-block[data-align=full] > .wp-block-group,
-.is-root-container .wp-block[data-align=full] > .wp-block-cover {
-  padding-left: var(--wp--custom--spacing--outer);
-  padding-right: var(--wp--custom--spacing--outer);
-}
-
-.wp-site-blocks .alignfull,
-.wp-site-blocks > .wp-block-group.has-background,
-.wp-site-blocks > .wp-block-cover,
-.wp-site-blocks > .wp-block-template-part > .wp-block-group.has-background:not(.header-sticky),
-.wp-site-blocks > .wp-block-template-part > .wp-block-cover,
-body > .is-root-container > .wp-block-group.has-background,
-body > .is-root-container > .wp-block-cover,
-body > .is-root-container > .wp-block-template-part > .wp-block-group.has-background,
-body > .is-root-container > .wp-block-template-part > .wp-block-cover,
-.is-root-container .wp-block[data-align=full] {
-  margin-left: calc(-1 * var(--wp--custom--spacing--outer)) !important;
-  margin-right: calc(-1 * var(--wp--custom--spacing--outer)) !important;
-  width: unset;
-}
-
-/* Blocks inside columns don't have negative margins. */
-.wp-site-blocks .wp-block-columns .wp-block-column .alignfull,
-.is-root-container .wp-block-columns .wp-block-column .wp-block[data-align=full],
-.wp-site-blocks .alignfull:not(.wp-block-group) .alignfull,
-.is-root-container .wp-block[data-align=full] > *:not(.wp-block-group) .wp-block[data-align=full] {
-  margin-left: auto !important;
-  margin-right: auto !important;
-  width: inherit;
-}
-
-/*--------------------------------------------------------------
-# CSS Modules
-Used for development
---------------------------------------------------------------*/
-/*--------------------------------------------------------------
-## Beflex Grid
+## Beflex grid
+The bf-grid CSS module of Beflex 4.x, for child themes and content
+that use its classes.
 --------------------------------------------------------------*/
 .bf-grid {
   display: grid;
@@ -781,15 +1192,126 @@ Used for development
 }
 
 /*--------------------------------------------------------------
-## Fonts
+## Sticky header
+Beflex 4.x headers carry the header-sticky class: assets/js/theme.js
+fixes them to the top once the page is scrolled past them.
 --------------------------------------------------------------*/
-/**
- * Lato and Open Sans are installed from the WordPress Font Library
- * (Google Fonts collection), which defines these presets on :root.
- * Until they are installed, fall back to the system sans-serif font.
- * The html selector is less specific than :root, so installed fonts win.
- */
-html {
-  --wp--preset--font-family--lato: sans-serif;
-  --wp--preset--font-family--open-sans: sans-serif;
+header.site-header + * {
+  margin-top: 0;
+}
+header.site-header.has-background {
+  padding: 0;
+}
+header.site-header .wp-block-columns {
+  margin-bottom: 0;
+}
+header.site-header .wp-block-social-links {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+header.site-header .wp-block-spacer {
+  transition: height 0.2s ease-out;
+}
+
+body .wp-site-blocks .header-sticky {
+  left: 0;
+  position: static;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+body.frontend .header-sticky {
+  position: fixed;
+}
+
+body.admin-bar .header-sticky {
+  top: 32px;
+}
+
+.header-sticky.-sticky {
+  box-shadow: 0 0 16px 0 rgba(0, 0, 0, 0.1);
+}
+.header-sticky.-sticky .wp-block-spacer {
+  height: 6px !important;
+}
+
+/*--------------------------------------------------------------
+## Single header
+The "single-header" template part of Beflex 4.x: the post title on its
+featured image.
+--------------------------------------------------------------*/
+.single-header .wp-block-post-featured-image img {
+  height: 100%;
+  left: 0;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: -1;
+}
+.single-header .wp-block-post-terms {
+  text-align: center;
+}
+.single-header .taxonomy-category.wp-block-post-terms a {
+  color: #fff;
+}
+.single-header .taxonomy-post_tag.wp-block-post-terms a {
+  background: rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/*--------------------------------------------------------------
+## Comments
+Comment bubbles of the Comments block in templates customized with
+Beflex 4.x (beflex-comment class), and of the Post Comments block in
+templates customized before Beflex 4.2.
+--------------------------------------------------------------*/
+.wp-block-comments .beflex-comment,
+.wp-block-post-comments .comment .comment-body {
+  background: var(--wp--preset--color--accent-5);
+  border-radius: var(--wp--custom--radius--medium);
+  margin-bottom: 1.5em;
+  padding: 1em;
+}
+
+.wp-block-post-comments .comment .comment-body .comment-author {
+  margin-left: auto;
+}
+.wp-block-post-comments .comment .comment-body .reply {
+  margin-bottom: 0;
+}
+.wp-block-post-comments .commentlist > .comment {
+  padding-left: 0;
+}
+
+/*--------------------------------------------------------------
+## Post Excerpt
+The "Read more" link of Beflex 4.x query patterns (wp-button class),
+shown as a button.
+--------------------------------------------------------------*/
+.wp-block-post-excerpt.wp-button .wp-block-post-excerpt__more-link {
+  background-color: var(--wp--preset--color--primary);
+  border-radius: var(--wp--custom--radius--medium);
+  color: var(--wp--preset--color--base);
+  display: inline-block;
+  font-weight: 600;
+  padding: 0.75rem 1.375rem;
+  text-decoration: none;
+}
+
+/*--------------------------------------------------------------
+## Query background
+Posts written on their featured image, as inserted by the Beflex 4.x
+"query-background" pattern.
+--------------------------------------------------------------*/
+.wp-block-query .wp-block-cover.query-background .wp-block-post-featured-image img {
+  height: 100%;
+  left: 0;
+  object-fit: cover;
+  opacity: 0.6;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: -1;
 }

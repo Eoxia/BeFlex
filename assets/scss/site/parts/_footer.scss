@@ -1,0 +1,12 @@
+/*--------------------------------------------------------------
+## Footer
+--------------------------------------------------------------*/
+
+/**
+ * The footer part follows the page content with no block gap, so a
+ * full-width section at the end of a page touches the footer. Templates
+ * keep their own space with the bottom padding of their main element.
+ */
+.wp-site-blocks > footer.wp-block-template-part {
+  margin-block-start: 0;
+}

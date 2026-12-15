@@ -1,0 +1,14 @@
+/*--------------------------------------------------------------
+## Group
+--------------------------------------------------------------*/
+
+/**
+ * Card block style, registered in functions.php: a bordered box with
+ * rounded corners. Spacing or colors set in the editor take over.
+ */
+.wp-block-group.is-style-card {
+  background-color: var(--wp--preset--color--base);
+  border: 1px solid var(--wp--preset--color--accent-6);
+  border-radius: var(--wp--custom--radius--large);
+  padding: var(--wp--preset--spacing--40);
+}

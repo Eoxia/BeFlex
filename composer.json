@@ -2,7 +2,7 @@
 	"name": "eoxia/beflex",
 	"description": "Beflex block theme by Eoxia.",
 	"type": "wordpress-theme",
-	"license": "AGPL-3.0-or-later",
+	"license": "GPL-2.0-or-later",
 	"require": {
 		"php": ">=7.4"
 	},

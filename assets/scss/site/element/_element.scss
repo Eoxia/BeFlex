@@ -1,9 +1,7 @@
-@use "markup";
-@use "site-container";
-
 /*--------------------------------------------------------------
-# CSS Modules
-Used for development
+# Elements
+HTML elements and form fields, where theme.json cannot reach.
 --------------------------------------------------------------*/
-@use "bf-button";
-@use "bf-grid";
+
+@use "markup";
+@use "form";

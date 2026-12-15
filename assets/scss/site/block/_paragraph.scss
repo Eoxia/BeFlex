@@ -1,0 +1,33 @@
+/*--------------------------------------------------------------
+## Paragraph
+--------------------------------------------------------------*/
+
+/**
+ * Block styles registered in functions.php. Colors set in the editor
+ * (has-*-color) take over.
+ */
+
+// Eyebrow: a small uppercase line above a title.
+.is-style-eyebrow {
+  color: var(--wp--preset--color--primary);
+  font-size: var(--wp--preset--font-size--small);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+// Initials: a round badge with a person's initials, used instead of a portrait.
+p.is-style-initials {
+  align-items: center;
+  aspect-ratio: 1;
+  background-color: var(--wp--preset--color--accent-5);
+  border: 1px solid var(--wp--preset--color--accent-6);
+  border-radius: 50%;
+  color: var(--wp--preset--color--primary);
+  display: flex;
+  font-size: var(--wp--preset--font-size--large);
+  font-weight: 600;
+  justify-content: center;
+  line-height: 1;
+  width: 4.5rem;
+}

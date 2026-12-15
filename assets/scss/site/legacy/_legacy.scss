@@ -1,0 +1,16 @@
+/*--------------------------------------------------------------
+# Beflex 4.x compatibility
+Content, template parts and child themes made with Beflex 4.x use
+presets, classes and markup that Beflex 5 no longer creates: these
+rules keep them looking the same. Nothing made with Beflex 5 needs them.
+--------------------------------------------------------------*/
+
+@use "presets";
+@use "hide-on";
+@use "bf-button";
+@use "bf-grid";
+@use "header-sticky";
+@use "single-header";
+@use "comments";
+@use "post-excerpt";
+@use "query-background";
