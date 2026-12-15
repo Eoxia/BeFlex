@@ -1,9 +1,9 @@
 === Beflex ===
 Contributors: eoxia
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 5.0.0
+Stable tag: 5.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,9 @@ Beflex comes with Figtree, served from your own site. You can install other font
 No. Beflex does not track users, does not store any data and does not load any remote resource.
 
 == Changelog ==
+
+= 5.0.1 =
+* Compatibility: tested up to WordPress 7.2.
 
 = 5.0.0 =
 * Design: new base design, simple and modern: a neutral palette with one accent color, the Figtree font bundled with the theme, fluid font sizes and spacing.
